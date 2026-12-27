@@ -254,7 +254,17 @@
      "file": "img/s03_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/irak1951_porthmeio.mp4",
+     "caption": "Πορθμείο σε ποτάμι του Κουρδιστάν, 1951",
+     "creator": "National Archives των ΗΠΑ (ταινία «Iraq», 1951)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s04",
@@ -302,7 +312,26 @@
      "file": "img/s04_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/giazinti_kawwal.mp4",
+     "caption": "Καουάλ, οι ιεροψάλτες των Γιαζίντι, 2014",
+     "creator": "Eszter Spät («Following the Peacock»)",
+     "license": "CC BY 3.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kadiri_zikr_kourdistan.mp4",
+     "caption": "Ζικρ δερβίσηδων Καντιρί στο Κουρδιστάν, 2019",
+     "creator": "Mohammed Sardar",
+     "license": "CC BY-SA 4.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s05",
@@ -527,7 +556,17 @@
      "file": "img/s09_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/irak1951_kourdiko_xorio.mp4",
+     "caption": "Κουρδικό χωριό στα βουνά, 1951",
+     "creator": "National Archives των ΗΠΑ (ταινία «Iraq», 1951)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
   },
   {
    "id": "s10",
@@ -740,7 +779,17 @@
      "file": "img/s14_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/irak1951_kopadia_xioni.mp4",
+     "caption": "Κοπάδια στο χιόνι, Κουρδιστάν του Ιράκ, 1951",
+     "creator": "National Archives των ΗΠΑ (ταινία «Iraq», 1951)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
   },
   {
    "id": "s15",
@@ -1118,7 +1167,17 @@
      "file": "img/s23_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/armenioi_ethelontes_1919.mp4",
+     "caption": "Αρμένιοι εθελοντές του Α΄ Παγκοσμίου Πολέμου στο Παρίσι, 30/09/1919",
+     "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s24",
@@ -1518,7 +1577,17 @@
      "file": "img/s32_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/ahidous_2023.mp4",
+     "caption": "Αχιντούς, χορός και τραγούδι των Αμαζίγ, Μαρόκο, 2023",
+     "creator": "Mounir Neddi",
+     "license": "CC BY-SA 4.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
   },
   {
    "id": "s33",
@@ -1621,7 +1690,17 @@
      "file": "img/s34_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kahn_balawat_1927.mp4",
+     "caption": "Κοπάδι στο Χορσαμπάντ, την αρχαία ασσυριακή πρωτεύουσα Ντουρ-Σαρουκίν, 1927",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s35",
