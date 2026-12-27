@@ -1,0 +1,2745 @@
+{
+ "title": "Σουφισμός",
+ "sub": "Νόμος, θεολογία και μυστικισμός στο Ισλάμ",
+ "years": "7ος αι. – σήμερα",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Βαγδάτη, 922",
+   "r": "656–922",
+   "hl": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Ο Νόμος",
+   "r": "7ος–10ος αι.",
+   "hl": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Ο λόγος",
+   "r": "7ος–10ος αι.",
+   "hl": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Η εμπειρία: οι πρώτοι μυστικοί",
+   "r": "7ος–10ος αι.",
+   "hl": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Η σύνθεση: ο Γκαζάλι",
+   "r": "11ος–12ος αι.",
+   "hl": [
+    2
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Τα τάγματα",
+   "r": "10ος–15ος αι.",
+   "hl": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Δάσκαλοι της αγάπης και ο αντίλογος",
+   "r": "12ος–14ος αι.",
+   "hl": [
+    3,
+    4
+   ]
+  },
+  {
+   "n": "VII",
+   "t": "Σούφι και αυτοκρατορίες",
+   "r": "14ος–18ος αι.",
+   "hl": [
+    4,
+    5
+   ]
+  },
+  {
+   "n": "VIII",
+   "t": "Αντίσταση και μεταρρύθμιση",
+   "r": "18ος–19ος αι.",
+   "hl": [
+    5,
+    6
+   ]
+  },
+  {
+   "n": "IX",
+   "t": "Ο 20ός αιώνας ως σήμερα",
+   "r": "1900–2026",
+   "hl": [
+    7,
+    8
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Τρεις δρόμοι, μία πίστη",
+   "r": "σήμερα",
+   "hl": [
+    8
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "th",
+   "Θεολογία"
+  ],
+  [
+   "sf",
+   "Σουφισμός"
+  ],
+  [
+   "nm",
+   "Νομικές σχολές"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "922",
+   "y": 922,
+   "t": "Βαγδάτη, 922: «Εγώ είμαι η Αλήθεια»",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 74–75",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Abbasid Palace.jpg",
+     "caption": "Το λεγόμενο «αββασιδικό παλάτι» στη Βαγδάτη, κτίριο του 12ου–13ου αι.",
+     "creator": "Mohammed Qays Kazem",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Abbasid_Palace.jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "7ος–10ος αι.",
+   "y": 640,
+   "t": "Τρεις δρόμοι προς τον Θεό",
+   "place": "Βαγδάτη, Βασόρα, Μεδίνα",
+   "pages": "GD κεφ. 8 · HOU σ. 72",
+   "regs": [
+    "sf",
+    "th",
+    "nm"
+   ],
+   "cc": [
+    368,
+    682
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Abbasid Koran folio from Egypt.jpg",
+     "caption": "Φύλλο Κορανίου της αββασιδικής εποχής, κουφική γραφή",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Abbasid_Koran_folio_from_Egypt.jpg",
+     "file": "img/s02_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "656–661",
+   "y": 656,
+   "t": "Ο πρώτος εμφύλιος: η αφετηρία",
+   "place": "Μεδίνα, Κούφα, Σιφφίν",
+   "pages": "GD κεφ. 3 και 8 · HOU σ. 62–63 · TAU",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    682,
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Σιφφίν",
+     38.95,
+     35.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kufa Mosque, 1915.jpg",
+     "caption": "Το Μεγάλο Τέμενος της Κούφας, 1915",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kufa_Mosque,_1915.jpg",
+     "file": "img/s03_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "7ος–9ος αι.",
+   "y": 700,
+   "t": "Σαρία και φικχ",
+   "place": "Μεδίνα, Κούφα, Βαγδάτη",
+   "pages": "HOU σ. 65–69",
+   "regs": [
+    "nm"
+   ],
+   "cc": [
+    682,
+    368
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Folio from a Koran (8th-9th century).jpg",
+     "caption": "Φύλλο Κορανίου, 8ος–9ος αι.",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Folio_from_a_Koran_(8th-9th_century).jpg",
+     "file": "img/s04_1.jpg"
+    },
+    {
+     "commons": "Medina Grab des Propheten.JPG",
+     "caption": "Το τέμενος του Προφήτη στη Μεδίνα, χαλκογραφία του 19ου αιώνα",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χαλκογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Medina_Grab_des_Propheten.JPG",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/politiko_islam/img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "8ος αι.",
+   "y": 760,
+   "t": "Η γνώμη και η παράδοση",
+   "place": "Κούφα, Μεδίνα",
+   "pages": "HOU σ. 66–67",
+   "regs": [
+    "nm"
+   ],
+   "cc": [
+    368,
+    682
+   ],
+   "pts": [
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Muwatta (Malik ibn Anas) 1326 Salé Morocco Marinid manuscript.png",
+     "caption": "Χειρόγραφο της «Μουβάττα» του Μάλικ, Σαλέ (Μαρόκο), 1326",
+     "creator": "Άγνωστος αντιγραφέας",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Muwatta_(Malik_ibn_Anas)_1326_Salé_Morocco_Marinid_manuscript.png",
+     "file": "img/s05_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "767–820",
+   "y": 800,
+   "t": "Ο Σάφιι και οι πηγές του δικαίου",
+   "place": "Μέκκα, Βαγδάτη, Φουστάτ",
+   "pages": "HOU σ. 67–68",
+   "regs": [
+    "nm"
+   ],
+   "cc": [
+    682,
+    368,
+    818
+   ],
+   "pts": [
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Φουστάτ",
+     31.23,
+     30.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Schafi'i-Mausoleum in Kairo.jpg",
+     "caption": "Το μαυσωλείο του ιμάμη αλ-Σάφιι στο Κάιρο",
+     "creator": "PaFra",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Schafi'i-Mausoleum_in_Kairo.jpg",
+     "file": "img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "9ος–11ος αι.",
+   "y": 900,
+   "t": "Οι τέσσερις σχολές",
+   "place": "Κούφα, Μεδίνα, Κάιρο, Βαγδάτη",
+   "pages": "HOU σ. 68–69 · GD κεφ. 8",
+   "regs": [
+    "nm"
+   ],
+   "cc": [
+    368,
+    682,
+    818
+   ],
+   "pts": [
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+     "caption": "Το τζαμί και το πανεπιστήμιο αλ-Αζχάρ",
+     "creator": "Daniel Mayer",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/aigyptos/img/s05_3.jpg"
+    },
+    {
+     "commons": "Mosque-Madrassa of Sultan Hassan.jpg",
+     "caption": "Το τζαμί-μεντρεσές του σουλτάνου Χασάν, 14ος αι.",
+     "creator": "Mohammed Moussa",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosque-Madrassa_of_Sultan_Hassan.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/aigyptos/img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "8ος–10ος αι.",
+   "y": 870,
+   "t": "Ο Νόμος των σιιτών και η διαφωνία",
+   "place": "Κούφα, Σαναά, Ομάν",
+   "pages": "HOU σ. 69 · GD κεφ. 8",
+   "regs": [
+    "nm"
+   ],
+   "cc": [
+    368,
+    887,
+    512
+   ],
+   "pts": [
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ],
+    [
+     "Ομάν",
+     58.4,
+     23.59
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tahdhib al-Ahkam.jpg",
+     "caption": "Χειρόγραφο του «Ταχζίμπ αλ-Αχκάμ», βιβλίου του σιιτικού δικαίου",
+     "creator": "Βιβλιοθήκη της Ισλαμικής Συμβουλευτικής Συνέλευσης του Ιράν",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Tahdhib_al-Ahkam.jpg",
+     "file": "img/s08_1.jpg"
+    },
+    {
+     "commons": "Great Mosque of Sana'a.jpg",
+     "caption": "Το Μεγάλο Τέμενος της Σαναά, Υεμένη",
+     "creator": "Rick McCharles",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Sana'a.jpg",
+     "file": "img/s08_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "7ος–8ος αι.",
+   "y": 680,
+   "t": "Τα πρώτα ερωτήματα",
+   "place": "Κούφα, Βασόρα, Δαμασκός",
+   "pages": "HOU σ. 62–63 · GD κεφ. 3",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kufa Mosque (4).jpg",
+     "caption": "Το τέμενος της Κούφας σήμερα",
+     "creator": "David Stanley",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kufa_Mosque_(4).jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 2,
+   "d": "8ος–10ος αι.",
+   "y": 800,
+   "t": "Η λογική στα αραβικά",
+   "place": "Βαγδάτη, Δαμασκός",
+   "pages": "HOU σ. 63, 75–77",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "\"Preparing Medicine from Honey\", from a Dispersed Manuscript of an Arabic Translation of De Materia Medica of Dioscorides MET DT11507.jpg",
+     "caption": "Αραβική μετάφραση του Διοσκουρίδη, 1224 (Μητροπολιτικό Μουσείο)",
+     "creator": "Αμπντάλα ιμπν Αμπάς ιμπν αλ-Φαντλ (αντιγραφέας)",
+     "license": "CC0",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:\"Preparing_Medicine_from_Honey\",_from_a_Dispersed_Manuscript_of_an_Arabic_Translation_of_De_Materia_Medica_of_Dioscorides_MET_DT11507.jpg",
+     "file": "img/s10_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "8ος–9ος αι.",
+   "y": 780,
+   "t": "Οι Μουταζιλίτες: ο λόγος κρίνει",
+   "place": "Βασόρα, Βαγδάτη",
+   "pages": "HOU σ. 63–64 · GD κεφ. 6 και 8",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Street Scene in Basra, Iraq.jpg",
+     "caption": "Δρόμος στη Βασόρα, αρχές 20ού αι.",
+     "creator": "Lionel Knox Trezise",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Street_Scene_in_Basra,_Iraq.jpg",
+     "file": "img/s11_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "833–848",
+   "y": 833,
+   "t": "Η μίχνα",
+   "place": "Βαγδάτη, Σαμάρρα",
+   "pages": "TAU μάθημα 3.5 · HOU σ. 64 · GD κεφ. 6",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Σαμάρρα",
+     43.87,
+     34.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Malwiya Minaret (30553349415).jpg",
+     "caption": "Ο ελικοειδής μιναρές του Μεγάλου Τεμένους της Σαμάρρας, 9ος αι.",
+     "creator": "David Stanley",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Malwiya_Minaret_(30553349415).jpg",
+     "file": "img/s12_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "780–855",
+   "y": 840,
+   "t": "Ιμπν Χανμπάλ: το κείμενο πάνω απ' όλα",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 64 · GD κεφ. 8 · TAU 3.5",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Manuscript of Sahih Bukhari containing an Ijazah.jpg",
+     "caption": "Χειρόγραφο της συλλογής χαντίθ του αλ-Μπουχάρι",
+     "creator": "Άγνωστος αντιγραφέας",
+     "license": "CC0",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Manuscript_of_Sahih_Bukhari_containing_an_Ijazah.jpg",
+     "file": "img/s13_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "περ. 912–935",
+   "y": 912,
+   "t": "Ο αλ-Ασαρί και η μέση οδός",
+   "place": "Βασόρα, Βαγδάτη, Σαμαρκάνδη",
+   "pages": "HOU σ. 64–65, 167 · GD κεφ. 8",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    368,
+    860
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Σαμαρκάνδη",
+     66.96,
+     39.65
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Imammaturidi.jpg",
+     "caption": "Μνημείο του αλ-Ματουρίντι στη Σαμαρκάνδη",
+     "creator": "Oltantr",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Imammaturidi.jpg",
+     "file": "img/s14_1.jpg"
+    },
+    {
+     "commons": "المدرسة المستنصرية في بغداد (3).jpg",
+     "caption": "Ο μεντρεσές Μουσταντσιρίγια στη Βαγδάτη, 13ος αι.",
+     "creator": "Taisir Mahdi",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:المدرسة_المستنصرية_في_بغداد_(3).jpg",
+     "file": "img/s14_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 2,
+   "d": "980–1198",
+   "y": 1000,
+   "t": "Οι φιλόσοφοι",
+   "place": "Ισφαχάν, Χαμαντάν, Κόρδοβα",
+   "pages": "HOU σ. 76–77, 172–175",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    364,
+    724
+   ],
+   "pts": [
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Χαμαντάν",
+     48.51,
+     34.8
+    ],
+    [
+     "Κόρδοβα",
+     -4.78,
+     37.88
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Pharmacy, canon of avicenna manuscript.jpg",
+     "caption": "Χειρόγραφο του «Κανόνα της Ιατρικής» του Ιμπν Σίνα",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Pharmacy,_canon_of_avicenna_manuscript.jpg",
+     "file": "img/s15_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "7ος–8ος αι.",
+   "y": 700,
+   "t": "Ο τρίτος δρόμος: μαλλί και προσευχή",
+   "place": "Βασόρα, Δαμασκός",
+   "pages": "HOU σ. 72–73 · GD κεφ. 8",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sufi reunion in the Jami`s Nafahat al-Uns - Google Art Project.jpg",
+     "caption": "Σύναξη σούφι, μινιατούρα από τις «Ανάσες της οικειότητας» του Τζαμί",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sufi_reunion_in_the_Jami`s_Nafahat_al-Uns_-_Google_Art_Project.jpg",
+     "file": "img/s16_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "642–728",
+   "y": 710,
+   "t": "Αλ-Χασάν αλ-Μπασρί",
+   "place": "Βασόρα",
+   "pages": "HOU σ. 73",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bridge over Ashar Creek, Basra, Iraq LCCN2014707718.tif",
+     "caption": "Η Βασόρα, γέφυρα στο κανάλι Ασάρ, αρχές 20ού αι.",
+     "creator": "Bain News Service",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bridge_over_Ashar_Creek,_Basra,_Iraq_LCCN2014707718.tif",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "πέθανε το 801",
+   "y": 780,
+   "t": "Ράμπια: από τον φόβο στην αγάπη",
+   "place": "Βασόρα",
+   "pages": "GD κεφ. 8 · HOU σ. 73 · Encyclopedia of Religion, «Rābiʿah al-ʿAdawīyah»",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.81,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Grave of the Prophetess Hulda - Pelagia 01.jpg",
+     "caption": "Τάφος στο Όρος των Ελαιών που η μουσουλμανική παράδοση αποδίδει στη Ράμπια",
+     "creator": "Hoshvilim",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Grave_of_the_Prophetess_Hulda_-_Pelagia_01.jpg",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 3,
+   "d": "9ος αι.",
+   "y": 870,
+   "t": "Οι νηφάλιοι: Μουχασιμπί και Τζουνάιντ",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 73–74",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Junayd Baghdādī (835-910) invites the Christian youth to accept Islam at the Sufi meeting, witnessed by Saqati, from Breaths of intimacy (Nafaḥāt al-uns), by Jāmī (d. 1492).jpg",
+     "caption": "Ο Τζουνάιντ σε σουφική σύναξη, μινιατούρα από τις «Ανάσες της οικειότητας» του Τζαμί",
+     "creator": "Chester Beatty Library",
+     "license": "Κοινό κτήμα",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Junayd_Baghdādī_(835-910)_invites_the_Christian_youth_to_accept_Islam_at_the_Sufi_meeting,_witnessed_by_Saqati,_from_Breaths_of_intimacy_(Nafaḥāt_al-uns),_by_Jāmī_(d._1492).jpg",
+     "file": "img/s19_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 3,
+   "d": "περ. 875–922",
+   "y": 900,
+   "t": "Οι «μεθυσμένοι»: Μπισταμί και Χαλλάτζ",
+   "place": "Μπισταμ, Βαγδάτη",
+   "pages": "HOU σ. 74–75, 154",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Μπισταμ",
+     54.99,
+     36.48
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bayazid Bastami Shrine by Abdullah Qajar.jpg",
+     "caption": "Το ιερό του Μπαγιαζίντ Μπισταμί, φωτογραφία του 19ου αι.",
+     "creator": "Αμπντολά Μίρζα Κατζάρ",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bayazid_Bastami_Shrine_by_Abdullah_Qajar.jpg",
+     "file": "img/s20_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 4,
+   "d": "1067–1091",
+   "y": 1067,
+   "t": "Νιζαμίγια: η σχολή του βεζίρη",
+   "place": "Βαγδάτη, Νισαπούρ",
+   "pages": "HOU σ. 165–168",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Νισαπούρ",
+     58.8,
+     36.21
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "باحة المدرسة المستنصرية.jpg",
+     "caption": "Η αυλή ενός αββασιδικού μεντρεσέ, της Μουσταντσιρίγια στη Βαγδάτη",
+     "creator": "Mohammed Harith Khalil",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:باحة_المدرسة_المستنصرية.jpg",
+     "file": "img/s21_1.jpg"
+    },
+    {
+     "commons": "Mustansiriya Madrasah gate.jpg",
+     "caption": "Πύλη του μεντρεσέ Μουσταντσιρίγια",
+     "creator": "Mahmoudalrawi",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mustansiriya_Madrasah_gate.jpg",
+     "file": "img/s21_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 4,
+   "d": "1095",
+   "y": 1095,
+   "t": "Η κρίση ενός δασκάλου",
+   "place": "Βαγδάτη, Δαμασκός, Ιερουσαλήμ, Μέκκα",
+   "pages": "HOU σ. 168–169",
+   "regs": [
+    "th",
+    "sf"
+   ],
+   "cc": [
+    368,
+    760,
+    682
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The tomb of Imam Al-Ghazali.jpg",
+     "caption": "Ο χώρος που παραδίδεται ως τάφος του Γκαζάλι, κοντά στην Τους",
+     "creator": "Zirrarali",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Imam_Al-Ghazali.jpg",
+     "file": "img/s22_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "1095–1180",
+   "y": 1095,
+   "t": "«Η αυτοανατροπή των φιλοσόφων»",
+   "place": "Βαγδάτη, Κόρδοβα",
+   "pages": "HOU σ. 173–175",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    368,
+    724
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κόρδοβα",
+     -4.78,
+     37.88
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Avicenna canon 1597.jpg",
+     "caption": "Έκδοση του «Κανόνα» του Ιμπν Σίνα, 1597",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "έντυπο",
+     "url": "https://commons.wikimedia.org/wiki/File:Avicenna_canon_1597.jpg",
+     "file": "img/s23_1.jpg"
+    },
+    {
+     "commons": "Córdoba Calle Averroes seen from Calle Judíos.jpg",
+     "caption": "Η οδός Αβερρόη στην Κόρδοβα",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Córdoba_Calle_Averroes_seen_from_Calle_Judíos.jpg",
+     "file": "img/s23_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 4,
+   "d": "11ος–12ος αι.",
+   "y": 1100,
+   "t": "Η «Αναζωογόνηση»: οι τρεις δρόμοι μαζί",
+   "place": "Τους, Βαγδάτη",
+   "pages": "HOU σ. 167–169 · GD κεφ. 8",
+   "regs": [
+    "th",
+    "sf",
+    "nm"
+   ],
+   "cc": [
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Τους",
+     59.58,
+     36.48
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Illuminated Opening of the Eighth Section of Ihya' `Ulum al-Din (Revivification of the Religious Sciences) by Muhammed al-Ghazali al-Tusi, Endowed by the Mamluk Sultan Abu'l Nasr Qaytbay LACMA M.73.5.516.jpg",
+     "caption": "Διακοσμημένη σελίδα της «Αναζωογόνησης» του Γκαζάλι, δωρεά του σουλτάνου Καϊτμπάι (LACMA)",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Illuminated_Opening_of_the_Eighth_Section_of_Ihya'_`Ulum_al-Din_(Revivification_of_the_Religious_Sciences)_by_Muhammed_al-Ghazali_al-Tusi,_Endowed_by_the_Mamluk_Sultan_Abu'l_Nasr_Qaytbay_LACMA_M.73.5.516.jpg",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 5,
+   "d": "10ος–12ος αι.",
+   "y": 1000,
+   "t": "Ο δρόμος και οι σταθμοί του",
+   "place": "Βαγδάτη, Χορασάν",
+   "pages": "HOU σ. 152–153",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Νισαπούρ",
+     58.8,
+     36.21
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dervishes dancing - Majalis al-'Ushshaq of Sultan Husayn Mirza (1590-1600), f.43 - BL IO Islamic 1138.jpg",
+     "caption": "Δερβίσηδες χορεύουν, μινιατούρα, περ. 1590–1600 (Βρετανική Βιβλιοθήκη)",
+     "creator": "Άγνωστος",
+     "license": "CC0",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Dervishes_dancing_-_Majalis_al-'Ushshaq_of_Sultan_Husayn_Mirza_(1590-1600),_f.43_-_BL_IO_Islamic_1138.jpg",
+     "file": "img/s25_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 5,
+   "d": "11ος–14ος αι.",
+   "y": 1100,
+   "t": "Ταρίκα: η πνευματική οικογένεια",
+   "place": "Βαγδάτη, Κάιρο, Φες",
+   "pages": "HOU σ. 153–155",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368,
+    818,
+    504
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Φες",
+     -5.0,
+     34.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dervishes dancing before a group of Muslim divines (6125090208).jpg",
+     "caption": "Δερβίσηδες χορεύουν μπροστά σε λογίους, μινιατούρα",
+     "creator": "San Diego Museum of Art",
+     "license": "Κοινό κτήμα",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Dervishes_dancing_before_a_group_of_Muslim_divines_(6125090208).jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 5,
+   "d": "12ος–15ος αι.",
+   "y": 1166,
+   "t": "Τα μεγάλα τάγματα",
+   "place": "Βαγδάτη, Κάιρο, Ικόνιο, Μπουχάρα",
+   "pages": "HOU σ. 154, 240",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368,
+    818,
+    792,
+    860,
+    504
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ικόνιο",
+     32.49,
+     37.87
+    ],
+    [
+     "Μπουχάρα",
+     64.42,
+     39.77
+    ],
+    [
+     "Φες",
+     -5.0,
+     34.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "الحضرة القادرية منظر عام.jpg",
+     "caption": "Το ιερό του Αμπντ αλ-Καντίρ αλ-Τζιλάνι στη Βαγδάτη",
+     "creator": "Mustafa Waad Saeed",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:الحضرة_القادرية_منظر_عام.jpg",
+     "file": "img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 5,
+   "d": "12ος–16ος αι.",
+   "y": 1200,
+   "t": "Ποιοι ήταν οι δερβίσηδες",
+   "place": "Ικόνιο, Βαγδάτη, Ισφαχάν",
+   "pages": "Encyclopaedia Iranica, «Darvīš» · HOU σ. 154",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    792,
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Ικόνιο",
+     32.49,
+     37.87
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Galata Mevlevihanesi, semahane 8354 Nevit.jpg",
+     "caption": "Η αίθουσα της σεμά στον τεκέ των Μεβλεβήδων του Γαλατά, Κωνσταντινούπολη",
+     "creator": "Nevit Dilmen",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Galata_Mevlevihanesi,_semahane_8354_Nevit.jpg",
+     "file": "img/s28_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 5,
+   "d": "12ος–15ος αι.",
+   "y": 1250,
+   "t": "Οι φίλοι του Θεού",
+   "place": "Βαγδάτη, Κάιρο, Ιερουσαλήμ",
+   "pages": "HOU σ. 152, 155–157",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    368,
+    818,
+    376
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sale,SidiAbdallah1.jpg",
+     "caption": "Τάφος αγίου στο Σαλέ του Μαρόκου",
+     "creator": "Bertramz",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Sale,SidiAbdallah1.jpg",
+     "file": "img/s29_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 5,
+   "d": "13ος–15ος αι.",
+   "y": 1300,
+   "t": "Σούφι στις στέπες και στο Κάιρο των Μαμελούκων",
+   "place": "Κεντρική Ασία, Κάιρο",
+   "pages": "TAU μαθήματα 4.2 και 4.5 · GD κεφ. 8",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    860,
+    818
+   ],
+   "pts": [
+    [
+     "Μπουχάρα",
+     64.42,
+     39.77
+    ],
+    [
+     "Σαμαρκάνδη",
+     66.96,
+     39.65
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Khanqah of Baybars al-Jashankir (1310) DSCF5884.jpg",
+     "caption": "Η χάνκα του Μπαϊμπάρς αλ-Τζασανκίρ στο Κάιρο, 1310",
+     "creator": "R Prazeres",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Khanqah_of_Baybars_al-Jashankir_(1310)_DSCF5884.jpg",
+     "file": "img/s30_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 6,
+   "d": "1165–1240",
+   "y": 1200,
+   "t": "Ιμπν Αράμπι: η ενότητα του είναι",
+   "place": "Μούρθια, Μέκκα, Ικόνιο, Δαμασκός",
+   "pages": "HOU σ. 176–178",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    724,
+    682,
+    792,
+    760
+   ],
+   "pts": [
+    [
+     "Μούρθια",
+     -1.13,
+     37.99
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Ικόνιο",
+     32.49,
+     37.87
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Das Grab von Ibn al-Arabi.JPG",
+     "caption": "Ο τάφος του Ιμπν Αράμπι στη Δαμασκό",
+     "creator": "Orientalist",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Das_Grab_von_Ibn_al-Arabi.JPG",
+     "file": "img/s31_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 6,
+   "d": "1207–1273",
+   "y": 1244,
+   "t": "Ρουμί και Μεβλεβήδες",
+   "place": "Βαλχ, Ικόνιο",
+   "pages": "HOU σ. 154–155 · Encyclopedia of Religion, «Rumi» · Υπουργείο Πολιτισμού Τουρκίας (Google Arts & Culture)",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    4,
+    792
+   ],
+   "pts": [
+    [
+     "Βαλχ",
+     66.9,
+     36.76
+    ],
+    [
+     "Ικόνιο",
+     32.49,
+     37.87
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mevlana Müzesi 01.jpg",
+     "caption": "Το μαυσωλείο του Ρουμί στο Ικόνιο, σήμερα Μουσείο Μεβλανά",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tourkia/img/s27_1.jpg"
+    },
+    {
+     "commons": "First 18 couplets from a copy of Masnavi-ye-Ma'navi.jpg",
+     "caption": "Οι πρώτοι στίχοι του «Μεσνεβί» σε παλιό χειρόγραφο",
+     "creator": "Μωχάμαντ ιμπν Αμπντάλα αλ-Κουνιαβί (αντιγραφέας)",
+     "license": "Κοινό κτήμα",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:First_18_couplets_from_a_copy_of_Masnavi-ye-Ma'navi.jpg",
+     "file": "img/s32_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 6,
+   "d": "1191",
+   "y": 1191,
+   "t": "Σουχραουαρντί: το φως της Ανατολής",
+   "place": "Χαλέπι",
+   "pages": "HOU σ. 175–176",
+   "regs": [
+    "sf",
+    "th"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Citadel of Aleppo.jpg",
+     "caption": "Η ακρόπολη του Χαλεπιού",
+     "creator": "Memorino",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Citadel_of_Aleppo.jpg",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 6,
+   "d": "1263–1328",
+   "y": 1300,
+   "t": "Ιμπν Ταϊμίγια: ο αντίλογος",
+   "place": "Δαμασκός, Κάιρο",
+   "pages": "HOU σ. 179–181",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    760,
+    818
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Umayyad Mosque.jpg",
+     "caption": "Το τέμενος των Ομεϋαδών στη Δαμασκό",
+     "creator": "Arabist",
+     "license": "CC BY 2.5",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/iran/img/s32_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 7,
+   "d": "1300–1501",
+   "y": 1350,
+   "t": "Γαζήδες και Σαφαβίδες",
+   "place": "Σέγκιουτ, Αρνταμπίλ, Ταμπρίζ",
+   "pages": "GD κεφ. 8 και 10 · TAU μάθημα 4.6",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    792,
+    364
+   ],
+   "pts": [
+    [
+     "Σέγκιουτ",
+     30.18,
+     40.02
+    ],
+    [
+     "Αρνταμπίλ",
+     48.29,
+     38.25
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sheikh Safi al-Din Khānegāh and Shrine Ensemble-Ardabil-ID64- آرامگاه شیخ صفی‌الدین اردبیلی- اردبیل20220628.jpg",
+     "caption": "Το συγκρότημα του σεΐχη Σαφί αλ-Ντιν στο Αρνταμπίλ, αφετηρία των Σαφαβιδών",
+     "creator": "Mhsheikholeslami",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Sheikh_Safi_al-Din_Khānegāh_and_Shrine_Ensemble-Ardabil-ID64-_آرامگاه_شیخ_صفی‌الدین_اردبیلی-_اردبیل20220628.jpg",
+     "file": "img/s35_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 7,
+   "d": "13ος–17ος αι.",
+   "y": 1400,
+   "t": "Μπεκτασήδες, γενίτσαροι, Βαλκάνια",
+   "place": "Χατζή Μπεκτάς, Κωνσταντινούπολη, Αλβανία",
+   "pages": "GD κεφ. 10 · Σταματόπουλος κεφ. 3 και 12",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    792,
+    8,
+    300
+   ],
+   "pts": [
+    [
+     "Χατζή Μπεκτάς",
+     34.56,
+     38.94
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hacibektas-02-superchango.jpg",
+     "caption": "Το συγκρότημα του Χατζή Μπεκτάς στην Ανατολία",
+     "creator": "Maarten from Netherlands",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hacibektas-02-superchango.jpg",
+     "file": "img/s36_1.jpg"
+    },
+    {
+     "commons": "Janissary, 16th century.jpg",
+     "caption": "Γενίτσαρος, 16ος αι.",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "σχέδιο",
+     "url": "https://commons.wikimedia.org/wiki/File:Janissary%2C_16th_century.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tourkia/img/s05_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 7,
+   "d": "1516–1731",
+   "y": 1516,
+   "t": "Ο σουλτάνος και ο τάφος του Ιμπν Αράμπι",
+   "place": "Δαμασκός, Κωνσταντινούπολη, Ιερουσαλήμ",
+   "pages": "HOU σ. 178, 239–240",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    760,
+    792,
+    376
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "صحن جامع محيي الدين بن عربي (4).jpg",
+     "caption": "Η αυλή του τεμένους του Ιμπν Αράμπι στη Δαμασκό",
+     "creator": "Omar.Hafez",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:صحن_جامع_محيي_الدين_بن_عربي_(4).jpg",
+     "file": "img/s37_1.jpg"
+    },
+    {
+     "commons": "Sultan Selim (portrait) writing a letter; Nüzhet, fol. 84b.jpg",
+     "caption": "Ο Σελίμ ο Α΄ γράφει επιστολή, μινιατούρα του 1568–1569",
+     "creator": "Άγνωστος μινιατουρίστας (1568–1569)",
+     "license": "Κοινό κτήμα",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sultan_Selim_%28portrait%29_writing_a_letter%3B_N%C3%BCzhet%2C_fol._84b.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tourkia/img/s04_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 7,
+   "d": "15ος–19ος αι.",
+   "y": 1620,
+   "t": "Η Θεσσαλονίκη των δερβίσηδων",
+   "place": "Θεσσαλονίκη",
+   "pages": "Ch. Texier & R. P. Pullan, Byzantine Architecture (1864) · μελέτες για τον Μεβλεβιχανέ της Θεσσαλονίκης (Dergipark) · Γ. Μαυρομμάτης 2016 · μελέτη του Εβραϊκού Πανεπιστημίου της Ιερουσαλήμ για τον τεκέ του Ζουχουρί Σεΐχ Αχμέτ Εφέντη",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Saint George Rotunda from the Arch of Galerius.jpg",
+     "caption": "Η Ροτόντα της Θεσσαλονίκης, με τον μιναρέ της οθωμανικής εποχής",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Saint_George_Rotunda_from_the_Arch_of_Galerius.jpg",
+     "file": "img/s38_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 7,
+   "d": "17ος αι.",
+   "y": 1650,
+   "t": "Οι Καντιζαντελήδες",
+   "place": "Κωνσταντινούπολη",
+   "pages": "Σταματόπουλος κεφ. 6",
+   "regs": [
+    "sf",
+    "th"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Süleymaniye Mosque February 2013 04.jpg",
+     "caption": "Το Σουλεϊμανιγιέ στην Κωνσταντινούπολη",
+     "creator": "Arild Vågen",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque_February_2013_04.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tourkia/img/s04_3.jpg"
+    },
+    {
+     "commons": "Galata Mevlevi Lodge - Museum - Cemetery - Istanbul, Turkey (10583582753).jpg",
+     "caption": "Το νεκροταφείο του τεκέ των Μεβλεβήδων του Γαλατά",
+     "creator": "David Berkowitz",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Galata_Mevlevi_Lodge_-_Museum_-_Cemetery_-_Istanbul,_Turkey_(10583582753).jpg",
+     "file": "img/s39_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s40",
+   "n": 40,
+   "ch": 8,
+   "d": "1703–1818",
+   "y": 1744,
+   "t": "Ο Ιμπν Αμπντ αλ-Ουαχχάμπ",
+   "place": "Ντιριγίγια, Κερμπαλά, Μέκκα",
+   "pages": "HOU σ. 257–258",
+   "regs": [
+    "th",
+    "sf"
+   ],
+   "cc": [
+    682,
+    368
+   ],
+   "pts": [
+    [
+     "Ντιριγίγια",
+     46.57,
+     24.74
+    ],
+    [
+     "Κερμπαλά",
+     44.03,
+     32.61
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "At-Turaif District in ad-Dir'iyah (12).jpg",
+     "caption": "Η συνοικία Τουράιφ στη Ντιριγίγια",
+     "creator": "Radosław Botev",
+     "license": "CC BY 3.0 pl",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir'iyah_(12).jpg",
+     "file": "img/s40_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s41",
+   "n": 41,
+   "ch": 8,
+   "d": "1826",
+   "y": 1826,
+   "t": "1826: το τέλος των γενιτσάρων",
+   "place": "Κωνσταντινούπολη, Χατζή Μπεκτάς",
+   "pages": "GD κεφ. 10",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Χατζή Μπεκτάς",
+     34.56,
+     38.94
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hacibektas-01-mihalorel.jpg",
+     "caption": "Χατζή Μπεκτάς, η παλιά έδρα του τάγματος",
+     "creator": "Михал Орела",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hacibektas-01-mihalorel.jpg",
+     "file": "img/s41_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s42",
+   "n": 42,
+   "ch": 8,
+   "d": "1832–1860",
+   "y": 1832,
+   "t": "Αμπντ αλ-Καντίρ: Αλγερία και Δαμασκός",
+   "place": "Μασκαρά, Δαμασκός",
+   "pages": "HOU σ. 312 · Encyclopædia Britannica, «Abdelkader» · Πανεπιστήμιο της Ζυρίχης, πρόγραμμα al-Jazāʾirī",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    12,
+    760
+   ],
+   "pts": [
+    [
+     "Μασκαρά",
+     0.14,
+     35.4
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Damascus. General view. Tomb of Saladin - Bonfils. LCCN92513478.jpg",
+     "caption": "Η Δαμασκός, περ. 1870",
+     "creator": "Félix Bonfils · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Damascus._General_view._Tomb_of_Saladin_-_Bonfils._LCCN92513478.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e09/img/b13.jpg"
+    },
+    {
+     "commons": "Ville de Mascara مدينة معسكر - panoramio (1).jpg",
+     "caption": "Η Μασκαρά της Αλγερίας, έδρα του Αμπντ αλ-Καντίρ",
+     "creator": "habib kaki",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ville_de_Mascara_مدينة_معسكر_-_panoramio_(1).jpg",
+     "file": "img/s42_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s43",
+   "n": 43,
+   "ch": 8,
+   "d": "18ος–19ος αι.",
+   "y": 1840,
+   "t": "Σανουσίγια και Τιτζανίγια",
+   "place": "Τζαγκμπούμπ, Φες, Αΐν Μαντί",
+   "pages": "HOU σ. 257, 312–313",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    434,
+    504,
+    12
+   ],
+   "pts": [
+    [
+     "Τζαγκμπούμπ",
+     24.53,
+     29.74
+    ],
+    [
+     "Φες",
+     -5.0,
+     34.03
+    ],
+    [
+     "Αΐν Μαντί",
+     2.3,
+     33.8
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ain Madhi عين ماضي - panoramio.jpg",
+     "caption": "Αΐν Μαντί, η γενέτειρα του ιδρυτή της Τιτζανίγια",
+     "creator": "habib kaki",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ain_Madhi_عين_ماضي_-_panoramio.jpg",
+     "file": "img/s43_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s44",
+   "n": 44,
+   "ch": 8,
+   "d": "1881–1898",
+   "y": 1881,
+   "t": "Ο Μαχντί του Σουδάν",
+   "place": "Ομντουρμάν",
+   "pages": "HOU σ. 313–314",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    729
+   ],
+   "pts": [
+    [
+     "Ομντουρμάν",
+     32.48,
+     15.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Die Kubba in Omm Ferman, das Grabmal des Mahdi.png",
+     "caption": "Ο τάφος του Μαχντί στο Ομντουρμάν, 1896",
+     "creator": "R. Talbot Kelly",
+     "license": "Κοινό κτήμα",
+     "kind": "σχέδιο",
+     "url": "https://commons.wikimedia.org/wiki/File:Die_Kubba_in_Omm_Ferman,_das_Grabmal_des_Mahdi.png",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e10/img/b03.png"
+    },
+    {
+     "commons": "Mahdi's Tomb in Omdurman 001.jpg",
+     "caption": "Ο τάφος του Μαχντί στο Ομντουρμάν σήμερα",
+     "creator": "Petr Adam Dohnálek",
+     "license": "CC BY-SA 3.0 cz",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mahdi's_Tomb_in_Omdurman_001.jpg",
+     "file": "img/s44_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s45",
+   "n": 45,
+   "ch": 8,
+   "d": "1869–1876",
+   "y": 1869,
+   "t": "Ο Νόμος σε κώδικα: ο Μετζέλλε",
+   "place": "Κωνσταντινούπολη",
+   "pages": "TAU (κείμενο για την Οθωμανική Αυτοκρατορία) · TDV İslâm Ansiklopedisi, «Mecelle»",
+   "regs": [
+    "nm"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kara-Keui (Galata) bridge, Constantinople, Turkey-LCCN2001699426.jpg",
+     "caption": "Η Κωνσταντινούπολη στα τέλη του 19ου αι., όταν ίσχυε η Μετζέλλε",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "photochrom",
+     "url": "https://commons.wikimedia.org/wiki/File:Kara-Keui_(Galata)_bridge,_Constantinople,_Turkey-LCCN2001699426.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e10/img/b23_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s46",
+   "n": 46,
+   "ch": 8,
+   "d": "1849–1905",
+   "y": 1890,
+   "t": "Αμπντού: η επιστροφή του λόγου",
+   "place": "Κάιρο",
+   "pages": "HOU σ. 307–308",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Courtyard of Al-Azhar Mosque, Cairo, Egypt.jpg",
+     "caption": "Η αυλή του αλ-Αζχάρ στο Κάιρο, όπου σπούδασε και δίδαξε ο Αμπντού",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Courtyard_of_Al-Azhar_Mosque,_Cairo,_Egypt.jpg",
+     "file": "img/s46_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s47",
+   "n": 47,
+   "ch": 9,
+   "d": "1900–1940",
+   "y": 1920,
+   "t": "Οι μεταρρυθμιστές και τα τάγματα",
+   "place": "Κωνσταντίνη, Φες, Ραμπάτ",
+   "pages": "HOU σ. 312, 346–348",
+   "regs": [
+    "sf",
+    "th"
+   ],
+   "cc": [
+    12,
+    504
+   ],
+   "pts": [
+    [
+     "Κωνσταντίνη",
+     6.61,
+     36.36
+    ],
+    [
+     "Φες",
+     -5.0,
+     34.03
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "In Morocco (1920) (14595726727).jpg",
+     "caption": "Μαρόκο, από βιβλίο του 1920",
+     "creator": "Internet Archive Book Images",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:In_Morocco_(1920)_(14595726727).jpg",
+     "file": "img/s47_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s48",
+   "n": 48,
+   "ch": 9,
+   "d": "1911–1951",
+   "y": 1911,
+   "t": "Λιβύη: οι Σανουσί",
+   "place": "Τζαγκμπούμπ, Βεγγάζη",
+   "pages": "HOU σ. 313, 348, 358",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    434
+   ],
+   "pts": [
+    [
+     "Τζαγκμπούμπ",
+     24.53,
+     29.74
+    ],
+    [
+     "Βεγγάζη",
+     20.07,
+     32.12
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "ISS014-E-12916 - View of Libya.jpg",
+     "caption": "Η έρημος της Λιβύης από τον Διεθνή Διαστημικό Σταθμό",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:ISS014-E-12916_-_View_of_Libya.jpg",
+     "file": "img/s48_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s49",
+   "n": 49,
+   "ch": 9,
+   "d": "1925–1930",
+   "y": 1925,
+   "t": "Τουρκία 1925: κλείνουν οι τεκέδες",
+   "place": "Άγκυρα, Χατζή Μπεκτάς, Τίρανα",
+   "pages": "ταινία «Τουρκία», ενότ. 27 (RAND σ. 33–34) · Wikipedia, «World Headquarters of the Bektashi» (με παραπομπή σε R. Elsie 2019) · ταινία «Τουρκία», για το Μουσείο Μεβλανά",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    792,
+    8
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ],
+    [
+     "Χατζή Μπεκτάς",
+     34.56,
+     38.94
+    ],
+    [
+     "Τίρανα",
+     19.82,
+     41.33
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mevlana Müzesi 01.jpg",
+     "caption": "Το μαυσωλείο του Ρουμί στο Ικόνιο, μουσείο μετά το 1925",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tourkia/img/s27_1.jpg"
+    },
+    {
+     "commons": "Kryegjyshata (centre mondial Bektashi).jpg",
+     "caption": "Η Παγκόσμια Έδρα των Μπεκτασήδων στα Τίρανα",
+     "creator": "Marmontel",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kryegjyshata_(centre_mondial_Bektashi).jpg",
+     "file": "img/s49_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s50",
+   "n": 50,
+   "ch": 9,
+   "d": "1992–1996",
+   "y": 1992,
+   "t": "Τακφίρ: όταν ο πιστός ανακηρύσσεται άπιστος",
+   "place": "Κάιρο",
+   "pages": "Human Rights Watch, 2005 · Majalla, 2010 · IFEX, 1996",
+   "regs": [
+    "th",
+    "nm"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "CairoUniv.jpg",
+     "caption": "Το Πανεπιστήμιο του Καΐρου",
+     "creator": "Citadelite",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:CairoUniv.jpg",
+     "file": "img/s50_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s51",
+   "n": 51,
+   "ch": 9,
+   "d": "2004–2005",
+   "y": 2004,
+   "t": "Το Μήνυμα του Αμμάν",
+   "place": "Αμμάν, Μέκκα",
+   "pages": "ammanmessage.com · Royal Islamic Strategic Studies Centre (rissc.jo)",
+   "regs": [
+    "th",
+    "nm",
+    "sf"
+   ],
+   "cc": [
+    400,
+    682
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "King Abdullah I Mosque, Amman, Jordan3.jpg",
+     "caption": "Το τέμενος του βασιλιά Αμπντάλα Α΄ στο Αμμάν",
+     "creator": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Abdullah_I_Mosque,_Amman,_Jordan3.jpg",
+     "file": "img/s51_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s52",
+   "n": 52,
+   "ch": 9,
+   "d": "2016",
+   "y": 2016,
+   "t": "Γκρόζνι 2016: ποιοι είναι οι σουνίτες;",
+   "place": "Γκρόζνι",
+   "pages": "Jamestown Foundation, 2016 · AFP / The Daily Star, 2016 · AGSIW, 2016",
+   "regs": [
+    "th",
+    "sf"
+   ],
+   "cc": [
+    643,
+    682
+   ],
+   "pts": [
+    [
+     "Γκρόζνι",
+     45.69,
+     43.32
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Akhmad Kadyrov Mosque, Grozny, Chechnya, Russia.jpg",
+     "caption": "Το μεγάλο τέμενος του Γκρόζνι",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Akhmad_Kadyrov_Mosque,_Grozny,_Chechnya,_Russia.jpg",
+     "file": "img/s52_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s53",
+   "n": 53,
+   "ch": 9,
+   "d": "2003–σήμερα",
+   "y": 2003,
+   "t": "Ο σουφισμός ως κρατική πολιτική",
+   "place": "Καζαμπλάνκα, Ραμπάτ, Γκρόζνι",
+   "pages": "Carnegie Endowment (Sada) · IEMed, 2018 · MDPI Religions, 2024 · Jamestown Foundation, 2016",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    504,
+    643
+   ],
+   "pts": [
+    [
+     "Καζαμπλάνκα",
+     -7.59,
+     33.57
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Γκρόζνι",
+     45.69,
+     43.32
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sunshine on mosque Hassan II in Casablanca, Morocco - Flickr - Milamber's portfolio.jpg",
+     "caption": "Το τέμενος Χασάν Β΄ στην Καζαμπλάνκα",
+     "creator": "Milamber's portfolio",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber's_portfolio.jpg",
+     "file": "img/s53_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s54",
+   "n": 54,
+   "ch": 9,
+   "d": "2012–2017",
+   "y": 2012,
+   "t": "Όταν οι σούφι γίνονται στόχος",
+   "place": "Τιμπουκτού, Βόρειο Σινά",
+   "pages": "Διεθνές Ποινικό Δικαστήριο, 27/09/2016 · Human Rights Watch, 2017 · TIMEP, 2017",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    466,
+    818
+   ],
+   "pts": [
+    [
+     "Τιμπουκτού",
+     -3.0,
+     16.77
+    ],
+    [
+     "Μπιρ αλ-Αμπντ",
+     33.02,
+     31.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Djinguereber Mosque, Timbuktu, Mali.jpg",
+     "caption": "Το τέμενος Τζινγκερεμπέρ στο Τιμπουκτού",
+     "creator": "Ondřej Havelka",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Djinguereber_Mosque,_Timbuktu,_Mali.jpg",
+     "file": "img/s54_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s55",
+   "n": 55,
+   "ch": 10,
+   "d": "σήμερα",
+   "y": 2025,
+   "t": "Ο τεκές της Ρούσσας",
+   "place": "Ρούσσα Έβρου",
+   "pages": "Γ. Μαυρομμάτης 2016 · Neos Kosmos, 02/08/2025 · Travel.gr",
+   "regs": [
+    "sf"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Ρούσσα",
+     26.0,
+     41.29
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "20100328 Seyyid Ali Sultan Tekke Dervish Lodge Evros 8.jpg",
+     "caption": "Ο τεκές του Σεγίτ Αλή Σουλτάν στη Ρούσσα του Έβρου",
+     "creator": "Ggia",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:20100328_Seyyid_Ali_Sultan_Tekke_Dervish_Lodge_Evros_8.jpg",
+     "file": "img/s55_1.jpg"
+    },
+    {
+     "commons": "20100328 Seyyid Ali Sultan Tekke Dervish Lodge Evros 2.jpg",
+     "caption": "Κτίρια του τεκέ της Ρούσσας",
+     "creator": "Ggia",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:20100328_Seyyid_Ali_Sultan_Tekke_Dervish_Lodge_Evros_2.jpg",
+     "file": "img/s55_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s56",
+   "n": 56,
+   "ch": 10,
+   "d": "7ος αι. – σήμερα",
+   "y": 2026,
+   "t": "Τρεις δρόμοι, μία πίστη",
+   "place": "Βαγδάτη, Ικόνιο, Ρούσσα",
+   "pages": "Σύνθεση της ταινίας",
+   "regs": [
+    "sf",
+    "th",
+    "nm"
+   ],
+   "cc": [
+    368,
+    792,
+    300
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ικόνιο",
+     32.49,
+     37.87
+    ],
+    [
+     "Ρούσσα",
+     26.0,
+     41.29
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mevlana Müzesi 02.jpg",
+     "caption": "Το Μουσείο Μεβλανά στο Ικόνιο",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mevlana_Müzesi_02.jpg",
+     "file": "img/s56_1.jpg"
+    },
+    {
+     "commons": "Mevlana Müzesi 01.jpg",
+     "caption": "Το Μουσείο Μεβλανά στην Κόνια, έδρα του τάγματος των Μεβλεβήδων",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tourkia/img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "A. Hourani, A History of the Arab Peoples, με επίμετρο του M. Ruthven, Belknap Press of Harvard University Press, 2002",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview Press, 2010",
+  "«Arab-Islamic History: From Tribes to Empires», Πανεπιστήμιο του Τελ Αβίβ (edX)",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος",
+  "Encyclopaedia Iranica, «Darvīš» · Encyclopedia of Religion, «Rābiʿah al-ʿAdawīyah» και «Rumi» (encyclopedia.com) · TDV İslâm Ansiklopedisi, «Mecelle»",
+  "Επίσημος ιστότοπος του Μηνύματος του Αμμάν (ammanmessage.com) · Διεθνές Ποινικό Δικαστήριο, απόφαση Al Mahdi, 27/09/2016",
+  "Human Rights Watch · Carnegie Endowment · IEMed · Jamestown Foundation · AGSIW · TIMEP · ειδησεογραφία (AFP, Majalla, IFEX, Neos Kosmos)"
+ ],
+ "music": {
+  "start": "echobrainz_624218.mp3",
+  "ch": [
+   "echobrainz_624218.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_391974.mp3",
+   "echobrainz_626081.mp3",
+   "echobrainz_624218.mp3",
+   "echobrainz_624236.mp3",
+   "echobrainz_626081.mp3",
+   "echobrainz_624236.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_648414.mp3",
+   "echobrainz_637050.mp3"
+  ],
+  "end": "echobrainz_624218.mp3",
+  "quiet": [
+   "s50",
+   "s54"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 624218, 637050, 626081, 624236 (echobrainz) · 391974, 400916, 648414 (ikoliks_aj)"
+  ]
+ }
+}
