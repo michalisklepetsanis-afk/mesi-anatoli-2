@@ -1,0 +1,1985 @@
+{
+ "title": "Μειονότητες της Μέσης Ανατολής",
+ "sub": "Κούρδοι, Αρμένιοι, Βέρβεροι, Ασσύριοι",
+ "years": "αρχαιότητα – σήμερα",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Λαοί χωρίς κράτος",
+   "r": "19ος αι. – σήμερα",
+   "hl": [
+    3,
+    4
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Κούρδοι",
+   "r": "10ος αι. – σήμερα",
+   "hl": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Αρμένιοι",
+   "r": "301 – σήμερα",
+   "hl": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Βέρβεροι – Αμαζίγ",
+   "r": "αρχαιότητα – σήμερα",
+   "hl": [
+    0,
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Ασσύριοι",
+   "r": "αρχαιότητα – σήμερα",
+   "hl": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Άλλοι λαοί",
+   "r": "1864 – σήμερα",
+   "hl": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Ταυτότητες που επιβιώνουν",
+   "r": "σήμερα",
+   "hl": [
+    6
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "ku",
+   "Κούρδοι"
+  ],
+  [
+   "ar",
+   "Αρμένιοι"
+  ],
+  [
+   "am",
+   "Βέρβεροι"
+  ],
+  [
+   "as",
+   "Ασσύριοι"
+  ],
+  [
+   "al",
+   "Άλλοι λαοί"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "σήμερα",
+   "y": 1900,
+   "t": "Ποιοι είναι «μειονότητα»",
+   "place": "Μέση Ανατολή",
+   "pages": "GD κεφ. 1, 12 · Britannica",
+   "regs": [
+    "ku",
+    "ar",
+    "am",
+    "as"
+   ],
+   "cc": [
+    792,
+    368,
+    364,
+    760,
+    51,
+    504,
+    12
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Ερεβάν",
+     44.51,
+     40.18
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Diyarbakir city walls 2008.jpg",
+     "caption": "Τα τείχη του Ντιγιαρμπακίρ",
+     "creator": "Hedda Gabler",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Diyarbakir_city_walls_2008.jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "19ος–20ός αι.",
+   "y": 1880,
+   "t": "Γλώσσα, θρησκεία, έθνος",
+   "place": "Κωνσταντινούπολη",
+   "pages": "GD κεφ. 12 · ΣΤΑΜ",
+   "regs": [
+    "ku",
+    "ar",
+    "am",
+    "as"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "C. Bertrand - Dolmabahce Palace on the Bosphorus in Constantinople (ca. 1850 51.5 MP engraving, Polona G.13890-I).jpg",
+     "caption": "Ο Βόσπορος στην Κωνσταντινούπολη, περ. 1850",
+     "creator": "C. Bertrand",
+     "license": "Κοινό κτήμα",
+     "kind": "χαλκογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:C._Bertrand_-_Dolmabahce_Palace_on_the_Bosphorus_in_Constantinople_(ca._1850_51.5_MP_engraving,_Polona_G.13890-I).jpg",
+     "file": "img/s02_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 1,
+   "d": "σήμερα",
+   "y": 1990,
+   "t": "Οι Κούρδοι: η χώρα και οι γλώσσες",
+   "place": "Κουρδιστάν",
+   "pages": "Britannica · Encyclopaedia Iranica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792,
+    368,
+    364,
+    760
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ],
+    [
+     "Μαχαμπάντ",
+     45.72,
+     36.76
+    ],
+    [
+     "Καμισλί",
+     41.23,
+     37.05
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "IMG Panoramic landscape of Kovli village, nestled among the rugged mountains of Kurdistan, featuring scattered houses, winding rural roads and a vast mountainous backdrop.jpg",
+     "caption": "Χωριό στα βουνά του Κουρδιστάν",
+     "creator": "Sherko Kovli",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:IMG_Panoramic_landscape_of_Kovli_village,_nestled_among_the_rugged_mountains_of_Kurdistan,_featuring_scattered_houses,_winding_rural_roads_and_a_vast_mountainous_backdrop.jpg",
+     "file": "img/s03_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "σήμερα",
+   "y": 1991,
+   "t": "Οι θρησκείες των Κούρδων",
+   "place": "Λαλίς, Ντερσίμ, Κερμανσάχ",
+   "pages": "Encyclopaedia Iranica · Britannica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792,
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Λαλίς",
+     43.35,
+     36.77
+    ],
+    [
+     "Ντερσίμ",
+     39.55,
+     39.11
+    ],
+    [
+     "Κερμανσάχ",
+     47.07,
+     34.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Lalish the whole view.jpg",
+     "caption": "Το Λαλίς, το ιερό των Γιαζίντι",
+     "creator": "Ger Al Hamud Ser bahger",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lalish_the_whole_view.jpg",
+     "file": "img/s04_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "10ος–13ος αι.",
+   "y": 1171,
+   "t": "Μεσαιωνικές κουρδικές δυναστείες και ο Σαλαντίν",
+   "place": "Σιλβάν, Γκάντζα, Κάιρο, Δαμασκός",
+   "pages": "HOU σ. 84 · GD κεφ. 7 · Encyclopaedia of Islam",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792,
+    51,
+    818,
+    760
+   ],
+   "pts": [
+    [
+     "Σιλβάν",
+     41.01,
+     38.14
+    ],
+    [
+     "Γκάντζα",
+     46.36,
+     40.68
+    ],
+    [
+     "Τικρίτ",
+     43.68,
+     34.61
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Flickr - HuTect ShOts - Citadel of Salah El.Din and Masjid Muhammad Ali قلعة صلاح الدين الأيوبي ومسجد محمد علي - Cairo - Egypt - 17 04 2010 (4).jpg",
+     "caption": "Η Ακρόπολη του Σαλαντίν στο Κάιρο",
+     "creator": "Ahmed Al.Badawy",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_قلعة_صلاح_الدين_الأيوبي_ومسجد_محمد_علي_-_Cairo_-_Egypt_-_17_04_2010_(4).jpg",
+     "file": "img/s05_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1514 – 18ος αι.",
+   "y": 1514,
+   "t": "Μεταξύ Σαφαβιδών και Οθωμανών",
+   "place": "Τσαλντιράν, Μπιτλίς",
+   "pages": "HOU σ. 220 · GD κεφ. 9 · Encyclopaedia Iranica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792,
+    364
+   ],
+   "pts": [
+    [
+     "Τσαλντιράν",
+     44.18,
+     39.08
+    ],
+    [
+     "Μπιτλίς",
+     42.11,
+     38.4
+    ],
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "\"Shah Ismail at the Battle of Chaldiran\", from Bijan’s Tarikh-i Jahangusha-yi Khaqan Sahibqiran.jpg",
+     "caption": "Ο σάχης Ισμαήλ στη μάχη του Τσαλντιράν, περσική μικρογραφία",
+     "creator": "Μουίν Μουσαββίρ",
+     "license": "Κοινό κτήμα",
+     "kind": "μικρογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:\"Shah_Ismail_at_the_Battle_of_Chaldiran\",_from_Bijan’s_Tarikh-i_Jahangusha-yi_Khaqan_Sahibqiran.jpg",
+     "file": "img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1597",
+   "y": 1597,
+   "t": "Το «Σαραφναμέ»",
+   "place": "Μπιτλίς",
+   "pages": "Encyclopaedia Iranica · Britannica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Μπιτλίς",
+     42.11,
+     38.4
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Shah Tahmasp in 1531 at Akhlath near Bitlis, at a reception by Sharafkhan I, grandfather of Sharafkhan Bidlisi. A History of the Kurds, 1597 (Bodleian Library Oxford, MS Elliott 332, folios 144-145).jpg",
+     "caption": "Μικρογραφία από χειρόγραφο του «Σαραφναμέ», 1597 (Βιβλιοθήκη Bodleian)",
+     "creator": "Άγνωστος καλλιτέχνης, 1597",
+     "license": "Κοινό κτήμα",
+     "kind": "μικρογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Shah_Tahmasp_in_1531_at_Akhlath_near_Bitlis,_at_a_reception_by_Sharafkhan_I,_grandfather_of_Sharafkhan_Bidlisi._A_History_of_the_Kurds,_1597_(Bodleian_Library_Oxford,_MS_Elliott_332,_folios_144-145).jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1830 – 1847",
+   "y": 1847,
+   "t": "Το τέλος των εμιράτων: ο Μπεντιρχάν",
+   "place": "Τζίζρε, Μποτάν",
+   "pages": "GD κεφ. 11 · Encyclopaedia Iranica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Τζίζρε",
+     42.19,
+     37.33
+    ],
+    [
+     "Χακκάρι",
+     43.74,
+     37.58
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Carved Zodiac panels on the Tigris bridge near Ayn Dīwār as they appeared shortly before the outbreak of the First World War (The Gertrude Bell Archive, Newcastle University).jpg",
+     "caption": "Η μεσαιωνική γέφυρα του Τίγρη κοντά στο Τζίζρε, λίγο πριν από το 1914",
+     "creator": "Gertrude Bell",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Carved_Zodiac_panels_on_the_Tigris_bridge_near_Ayn_Dīwār_as_they_appeared_shortly_before_the_outbreak_of_the_First_World_War_(The_Gertrude_Bell_Archive,_Newcastle_University).jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 1,
+   "d": "1880 – 1891",
+   "y": 1880,
+   "t": "Σεΐχης Ουμπεϊντουλάχ και τα συντάγματα Χαμιντιγιέ",
+   "place": "Χακκάρι, Ουρμία",
+   "pages": "Encyclopaedia Iranica · GD κεφ. 11",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792,
+    364
+   ],
+   "pts": [
+    [
+     "Χακκάρι",
+     43.74,
+     37.58
+    ],
+    [
+     "Ουρμία",
+     45.07,
+     37.55
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mountains of Kurdistan in Erbil and Hakkari provinces.jpg",
+     "caption": "Τα βουνά του Χακκάρι",
+     "creator": "Khoshhat",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mountains_of_Kurdistan_in_Erbil_and_Hakkari_provinces.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 1,
+   "d": "1898 – 1914",
+   "y": 1908,
+   "t": "Νεότουρκοι και κουρδικός εθνικισμός",
+   "place": "Κωνσταντινούπολη",
+   "pages": "GD κεφ. 12 · Encyclopaedia Iranica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bitlis Kalesi, Bitlis.jpg",
+     "caption": "Το κάστρο του Μπιτλίς",
+     "creator": "Sabri76",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bitlis_Kalesi,_Bitlis.jpg",
+     "file": "img/s10_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 1,
+   "d": "1920 – 1923",
+   "y": 1920,
+   "t": "Σεβρών και Λωζάνη",
+   "place": "Σεβρ, Λωζάνη",
+   "pages": "GD κεφ. 13 · Συνθήκη των Σεβρών, άρθρα 62–64 · Συνθήκη της Λωζάνης",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792,
+    368,
+    250,
+    756
+   ],
+   "pts": [
+    [
+     "Σεβρ",
+     2.21,
+     48.82
+    ],
+    [
+     "Λωζάνη",
+     6.63,
+     46.52
+    ],
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Map of Treaty of Sevres 1 - Anatolia - Neon Armenian Cartographer.png",
+     "caption": "Η Ανατολία κατά τη Συνθήκη των Σεβρών, 1920",
+     "creator": "NeonArmenianCartographer",
+     "license": "CC BY 4.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_of_Treaty_of_Sevres_1_-_Anatolia_-_Neon_Armenian_Cartographer.png",
+     "file": "img/s11_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 1,
+   "d": "1925 – 1938",
+   "y": 1925,
+   "t": "Εξεγέρσεις στην Τουρκική Δημοκρατία",
+   "place": "Ντιγιαρμπακίρ, Αραράτ, Ντερσίμ",
+   "pages": "GD κεφ. 14 · Britannica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Αραράτ",
+     44.3,
+     39.7
+    ],
+    [
+     "Ντερσίμ",
+     39.55,
+     39.11
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mount Ararat and the Yerevan skyline.jpg",
+     "caption": "Το όρος Αραράτ",
+     "creator": "Serouj Ourishian",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline.jpg",
+     "file": "img/s12_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 1,
+   "d": "1946",
+   "y": 1946,
+   "t": "Μαχαμπάντ: η βραχύβια δημοκρατία",
+   "place": "Μαχαμπάντ",
+   "pages": "GD κεφ. 15 · Encyclopaedia Iranica",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Μαχαμπάντ",
+     45.72,
+     36.76
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mahabad-Dec 2006.JPG",
+     "caption": "Η Μαχαμπάντ",
+     "creator": "Simko",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mahabad-Dec_2006.JPG",
+     "file": "img/s13_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 1,
+   "d": "1961 – 1988",
+   "y": 1975,
+   "t": "Οι Κούρδοι του Ιράκ: από τον Μπαρζανί στη Χαλάμπτζα",
+   "place": "Σουλεϊμανίγια, Χαλάμπτζα",
+   "pages": "GD κεφ. 17, 19 · Human Rights Watch, «Genocide in Iraq: The Anfal Campaign» (1993)",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ],
+    [
+     "Σουλεϊμανίγια",
+     45.43,
+     35.56
+    ],
+    [
+     "Χαλάμπτζα",
+     45.98,
+     35.18
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Halabja.jpg",
+     "caption": "Η Χαλάμπτζα σήμερα",
+     "creator": "Halabja",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Halabja.jpg",
+     "file": "img/s14_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 1,
+   "d": "1991 – 2017",
+   "y": 1991,
+   "t": "Η Περιφερειακή Κυβέρνηση του Κουρδιστάν",
+   "place": "Ερμπίλ, Κιρκούκ",
+   "pages": "GD κεφ. 20–21 · Σύνταγμα του Ιράκ (2005), άρθρα 117, 140 · ειδησεογραφία",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ],
+    [
+     "Σουλεϊμανίγια",
+     45.43,
+     35.56
+    ],
+    [
+     "Κιρκούκ",
+     44.39,
+     35.47
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Citadel (old city) of Hewlêr (Erbil).jpg",
+     "caption": "Η ακρόπολη της Ερμπίλ",
+     "creator": "Jim Gordon",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Citadel_(old_city)_of_Hewlêr_(Erbil).jpg",
+     "file": "img/s15_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 1,
+   "d": "1978 – σήμερα",
+   "y": 1984,
+   "t": "Τουρκία: το PKK και η αναζήτηση ειρήνης",
+   "place": "Ντιγιαρμπακίρ, Χακκάρι",
+   "pages": "GD κεφ. 19, 21 · Britannica · ειδησεογραφία",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Χακκάρι",
+     43.74,
+     37.58
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dicle Bridge, 2016.jpg",
+     "caption": "Η γέφυρα του Τίγρη στο Ντιγιαρμπακίρ",
+     "creator": "Hedda Gabler",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Dicle_Bridge,_2016.jpg",
+     "file": "img/s16_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 1,
+   "d": "2012 – σήμερα",
+   "y": 2012,
+   "t": "Συρία: Ροζάβα και Βορειοανατολική Συρία",
+   "place": "Καμισλί, Κομπάνι",
+   "pages": "ειδησεογραφία · εκθέσεις διεθνών οργανισμών",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Καμισλί",
+     41.23,
+     37.05
+    ],
+    [
+     "Κομπάνι",
+     38.4,
+     36.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Siege of Kobani frontline progression, from October 2014 to January 2015.jpg",
+     "caption": "Η πολιορκία του Κομπάνι, 2014–15",
+     "creator": "Agathocle de Syracuse",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Kobani_frontline_progression,_from_October_2014_to_January_2015.jpg",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 2,
+   "d": "301 – 5ος αι.",
+   "y": 301,
+   "t": "Αρχαία Αρμενία και ο εκχριστιανισμός",
+   "place": "Εντσμιατζίν, Αραράτ",
+   "pages": "HOU σ. 32 · GD κεφ. 2 · Britannica",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    51,
+    792
+   ],
+   "pts": [
+    [
+     "Εντσμιατζίν",
+     44.29,
+     40.16
+    ],
+    [
+     "Αραράτ",
+     44.3,
+     39.7
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Monasterio Khor Virap, Armenia, 2016-10-01, DD 25.jpg",
+     "caption": "Η μονή Χορ Βιράπ κάτω από το Αραράτ",
+     "creator": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 2,
+   "d": "7ος–14ος αι.",
+   "y": 1080,
+   "t": "Ανάμεσα σε αυτοκρατορίες· το βασίλειο της Κιλικίας",
+   "place": "Ανί, Σις",
+   "pages": "HOU σ. 216 · GD κεφ. 7 · Britannica",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    792,
+    51
+   ],
+   "pts": [
+    [
+     "Ανί",
+     43.57,
+     40.51
+    ],
+    [
+     "Σις (Κοζάν)",
+     35.82,
+     37.45
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Cathedral of Ani.jpg",
+     "caption": "Ο καθεδρικός ναός της Ανί",
+     "creator": "Antonio",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Cathedral_of_Ani.jpg",
+     "file": "img/s19_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 2,
+   "d": "1461 – 19ος αι.",
+   "y": 1461,
+   "t": "Το αρμενικό μιλλέτ και οι Αμιράδες",
+   "place": "Κωνσταντινούπολη, Ισφαχάν",
+   "pages": "HOU σ. 236, 242 · GD κεφ. 9 · Britannica",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    792,
+    364
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Catedral Vank, Isfahán, Irán, 2016-09-20, DD 115-117 HDR.jpg",
+     "caption": "Ο καθεδρικός ναός Βανκ στη Νέα Τζούλφα του Ισφαχάν",
+     "creator": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Catedral_Vank,_Isfahán,_Irán,_2016-09-20,_DD_115-117_HDR.jpg",
+     "file": "img/s20_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 2,
+   "d": "1878 – 1896",
+   "y": 1894,
+   "t": "Το «Αρμενικό ζήτημα»",
+   "place": "Ανατολική Ανατολία",
+   "pages": "GD κεφ. 11–12 · Britannica",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Βαν",
+     43.38,
+     38.5
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Lake Van and cathedral of the Holy Cross.jpg",
+     "caption": "Ο αρμενικός ναός του Τιμίου Σταυρού στο Αχταμάρ, λίμνη Βαν",
+     "creator": "Armenak Margarian",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+     "file": "img/s21_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 2,
+   "d": "1915 – 1916",
+   "y": 1915,
+   "t": "1915: η Αρμενική Γενοκτονία",
+   "place": "Ανατολία, Ντέιρ εζ-Ζορ",
+   "pages": "GD κεφ. 12 · Britannica · Suny, «They Can Live in the Desert but Nowhere Else» (Princeton University Press, 2015)",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    792,
+    760
+   ],
+   "pts": [
+    [
+     "Βαν",
+     43.38,
+     38.5
+    ],
+    [
+     "Ντέιρ εζ-Ζορ",
+     40.14,
+     35.33
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yerevan Tsitsernakaberd Armenian Genocide Museum Memorial msu-2018-3008.jpg",
+     "caption": "Το μνημείο του Τσιτσερνακαμπέρτ στο Ερεβάν",
+     "creator": "Matthias Süßen",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Yerevan_Tsitsernakaberd_Armenian_Genocide_Museum_Memorial_msu-2018-3008.jpg",
+     "file": "img/s22_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 2,
+   "d": "1918 – 1991",
+   "y": 1918,
+   "t": "Πρώτη Δημοκρατία και σοβιετική Αρμενία",
+   "place": "Ερεβάν",
+   "pages": "GD κεφ. 13 · Britannica",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    51
+   ],
+   "pts": [
+    [
+     "Ερεβάν",
+     44.51,
+     40.18
+    ],
+    [
+     "Εντσμιατζίν",
+     44.29,
+     40.16
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yerevan, Government House, Government of Armenia, Republic Square, Armenia.jpg",
+     "caption": "Η πλατεία της Δημοκρατίας στο Ερεβάν",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Yerevan,_Government_House,_Government_of_Armenia,_Republic_Square,_Armenia.jpg",
+     "file": "img/s23_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 2,
+   "d": "1915 – σήμερα",
+   "y": 1939,
+   "t": "Οι Αρμένιοι της Μέσης Ανατολής",
+   "place": "Βηρυτός, Άντζαρ, Ισφαχάν, Ιερουσαλήμ",
+   "pages": "Britannica · GD κεφ. 15",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    422,
+    760,
+    364,
+    376
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Άντζαρ",
+     35.93,
+     33.73
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Anjar, Lebanon, Ancient ruins of the city of Anjar.jpg",
+     "caption": "Τα ομεϋαδικά ερείπια του Άντζαρ, όπου εγκαταστάθηκαν οι Αρμένιοι του Μούσα Νταγ",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Anjar,_Lebanon,_Ancient_ruins_of_the_city_of_Anjar.jpg",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 2,
+   "d": "1988 – 2023",
+   "y": 1991,
+   "t": "Ανεξάρτητη Αρμενία και το Καραμπάχ",
+   "place": "Ερεβάν, Στεπανακέρτ",
+   "pages": "Britannica · ειδησεογραφία",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    51,
+    31
+   ],
+   "pts": [
+    [
+     "Ερεβάν",
+     44.51,
+     40.18
+    ],
+    [
+     "Στεπανακέρτ",
+     46.75,
+     39.82
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2014 Górski Karabach, Widoki spod klasztoru Gandzasar (01).jpg",
+     "caption": "Τα βουνά του Καραμπάχ από τη μονή Γκαντζασάρ",
+     "creator": "Marcin Konsek",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:2014_Górski_Karabach,_Widoki_spod_klasztoru_Gandzasar_(01).jpg",
+     "file": "img/s25_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 2,
+   "d": "1923 – σήμερα",
+   "y": 2007,
+   "t": "Οι Αρμένιοι της Τουρκίας σήμερα",
+   "place": "Κωνσταντινούπολη",
+   "pages": "Συνθήκη της Λωζάνης · Britannica · ειδησεογραφία",
+   "regs": [
+    "ar"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Istanbul photos by J.Lubbock 2015 620.jpg",
+     "caption": "Αρμενικός ναός στην Κωνσταντινούπολη",
+     "creator": "Jwslubbock",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Istanbul_photos_by_J.Lubbock_2015_620.jpg",
+     "file": "img/s26_1.jpg"
+    },
+    {
+     "commons": "Lake Van and cathedral of the Holy Cross.jpg",
+     "caption": "Το Αχταμάρ, όπου γίνεται λειτουργία κάθε χρόνο από το 2010",
+     "creator": "Armenak Margarian",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+     "file": "img/s26_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 3,
+   "d": "αρχαιότητα – 7ος αι.",
+   "y": -200,
+   "t": "Οι Αμαζίγ πριν από τους Άραβες",
+   "place": "Βόρεια Αφρική",
+   "pages": "Britannica · M. Brett & E. Fentress, The Berbers (Blackwell, 1996)",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    504,
+    12,
+    788,
+    434
+   ],
+   "pts": [
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Όρη Αουρές",
+     6.5,
+     35.2
+    ],
+    [
+     "Ταμανρασέτ",
+     5.52,
+     22.79
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tifinagh Algeria.jpg",
+     "caption": "Επιγραφή σε αλφάβητο τιφινάγκ, Αλγερία",
+     "creator": "Patrick Gruban",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Tifinagh_Algeria.jpg",
+     "file": "img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 3,
+   "d": "670 – 8ος αι.",
+   "y": 690,
+   "t": "Αραβική κατάκτηση: Κουσάιλα, Καχίνα, Ιμπαντί",
+   "place": "Καϊρουάν, όρη Αουρές",
+   "pages": "HOU σ. 28–29, 45–46 · GD κεφ. 5",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    788,
+    12,
+    504
+   ],
+   "pts": [
+    [
+     "Καϊρουάν",
+     10.1,
+     35.68
+    ],
+    [
+     "Όρη Αουρές",
+     6.5,
+     35.2
+    ],
+    [
+     "Γκαρνταΐα",
+     3.67,
+     32.49
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Great Mosque of Kairouan mihrab view.jpg",
+     "caption": "Το Μεγάλο Τέμενος του Καϊρουάν",
+     "creator": "IssamBarhoumi",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_mihrab_view.jpg",
+     "file": "img/s28_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 3,
+   "d": "1040 – 1269",
+   "y": 1147,
+   "t": "Οι βερβερικές αυτοκρατορίες",
+   "place": "Μαρακές, Ραμπάτ",
+   "pages": "HOU σ. 83–85 · GD κεφ. 7",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    504,
+    12,
+    724
+   ],
+   "pts": [
+    [
+     "Μαρακές",
+     -7.99,
+     31.63
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kutubiyya Mosque, Marrakesh, Morocco, 20250124 1834 7027.jpg",
+     "caption": "Το τέμενος Κουτουμπία στο Μαρακές, έργο των Αλμοχάδων",
+     "creator": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kutubiyya_Mosque,_Marrakesh,_Morocco,_20250124_1834_7027.jpg",
+     "file": "img/s29_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 3,
+   "d": "1930",
+   "y": 1930,
+   "t": "Το «βερβερικό διάταγμα»",
+   "place": "Ραμπάτ",
+   "pages": "GD κεφ. 15 · Britannica",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    504
+   ],
+   "pts": [
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hassan Tower, Rabat (صومعة حسان).jpg",
+     "caption": "Ο πύργος Χασάν στο Ραμπάτ",
+     "creator": "Petar Milošević",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hassan_Tower,_Rabat_(صومعة_حسان).jpg",
+     "file": "img/s30_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 3,
+   "d": "1980 – 2001",
+   "y": 1980,
+   "t": "Οι «άνοιξεις» της Καβυλίας",
+   "place": "Τίζι Ουζού",
+   "pages": "Britannica · ειδησεογραφία",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    12
+   ],
+   "pts": [
+    [
+     "Τίζι Ουζού",
+     4.05,
+     36.71
+    ],
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Versant nord du Djurdjura et la Kabylie sous la neige.jpg",
+     "caption": "Η Καβυλία και το όρος Τζουρτζούρα",
+     "creator": "Claivers",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Versant_nord_du_Djurdjura_et_la_Kabylie_sous_la_neige.jpg",
+     "file": "img/s31_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 3,
+   "d": "2001 – 2016",
+   "y": 2011,
+   "t": "Αναγνώριση: η ταμαζίγτ επίσημη γλώσσα",
+   "place": "Ραμπάτ, Αλγέρι",
+   "pages": "Σύνταγμα του Μαρόκου (2011), άρθρο 5 · Σύνταγμα της Αλγερίας (αναθ. 2016), άρθρο 4",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    504,
+    12
+   ],
+   "pts": [
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Road Sign for Rommani in Arabic and Tifinagh Scripts - October 2025.jpg",
+     "caption": "Οδική πινακίδα στα αραβικά και σε τιφινάγκ, Μαρόκο",
+     "creator": "Anass Sedrati",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Road_Sign_for_Rommani_in_Arabic_and_Tifinagh_Scripts_-_October_2025.jpg",
+     "file": "img/s32_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 3,
+   "d": "σήμερα",
+   "y": 2012,
+   "t": "Τουαρέγκ: η Σαχάρα και το Σαχέλ",
+   "place": "Ταμανρασέτ, Αγκαντές, Τιμπουκτού",
+   "pages": "Britannica · ειδησεογραφία",
+   "regs": [
+    "am"
+   ],
+   "cc": [
+    12,
+    466,
+    562,
+    434
+   ],
+   "pts": [
+    [
+     "Ταμανρασέτ",
+     5.52,
+     22.79
+    ],
+    [
+     "Αγκαντές",
+     7.99,
+     16.97
+    ],
+    [
+     "Τιμπουκτού",
+     -3.0,
+     16.77
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Caravane de Méharis dans le Hoggar.jpg",
+     "caption": "Καραβάνι στο Χογκάρ της Σαχάρας",
+     "creator": "Yelles C.M.A.",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Caravane_de_Méharis_dans_le_Hoggar.jpg",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 4,
+   "d": "αρχαιότητα – 1914",
+   "y": 1800,
+   "t": "Οι «Σύροι» της Μεσοποταμίας",
+   "place": "Μοσούλη, Τουρ Αμπντίν, Ουρμία, Χακκάρι",
+   "pages": "HOU σ. 32, 59 · GD κεφ. 2 · Britannica",
+   "regs": [
+    "as"
+   ],
+   "cc": [
+    368,
+    792,
+    364,
+    760
+   ],
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Τουρ Αμπντίν",
+     41.45,
+     37.4
+    ],
+    [
+     "Ουρμία",
+     45.07,
+     37.55
+    ],
+    [
+     "Χακκάρι",
+     43.74,
+     37.58
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Rabban Hormizd monastery in the cliff, Alqosh, Iraq, 2019.jpg",
+     "caption": "Η μονή Ραμπάν Χορμίζντ πάνω από την Αλκός",
+     "creator": "Middle East Minorities",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Rabban_Hormizd_monastery_in_the_cliff,_Alqosh,_Iraq,_2019.jpg",
+     "file": "img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 4,
+   "d": "1914 – 1918",
+   "y": 1915,
+   "t": "Σάιφο: το «σπαθί»",
+   "place": "Χακκάρι, Ουρμία, Τουρ Αμπντίν",
+   "pages": "Britannica · Encyclopaedia Iranica",
+   "regs": [
+    "as"
+   ],
+   "cc": [
+    792,
+    364
+   ],
+   "pts": [
+    [
+     "Χακκάρι",
+     43.74,
+     37.58
+    ],
+    [
+     "Ουρμία",
+     45.07,
+     37.55
+    ],
+    [
+     "Τουρ Αμπντίν",
+     41.45,
+     37.4
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "ISS-49 Lake Urmia, northwestern Iran.jpg",
+     "caption": "Η λίμνη Ουρμία από τον Διεθνή Διαστημικό Σταθμό",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:ISS-49_Lake_Urmia,_northwestern_Iran.jpg",
+     "file": "img/s35_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 4,
+   "d": "1933",
+   "y": 1933,
+   "t": "Σιμέλε 1933",
+   "place": "Σιμέλε",
+   "pages": "GD κεφ. 15 · Britannica",
+   "regs": [
+    "as"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Σιμέλε",
+     42.85,
+     36.86
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Landscape-dohuk-dam.jpg",
+     "caption": "Το τοπίο του Ντοχούκ, κοντά στη Σιμέλε",
+     "creator": "RaghadAmjed",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Landscape-dohuk-dam.jpg",
+     "file": "img/s36_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 4,
+   "d": "1933 – σήμερα",
+   "y": 2014,
+   "t": "Νινευή, Χαμπούρ και διασπορά",
+   "place": "Πεδιάδα της Νινευή, Χαμπούρ",
+   "pages": "Britannica · ειδησεογραφία",
+   "regs": [
+    "as"
+   ],
+   "cc": [
+    368,
+    760,
+    752,
+    840
+   ],
+   "pts": [
+    [
+     "Πεδιάδα της Νινευή",
+     43.35,
+     36.45
+    ],
+    [
+     "Χαμπούρ",
+     40.88,
+     36.55
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Monastery courtyard, Alqosh, Iraq, 2019.jpg",
+     "caption": "Αυλή μοναστηριού στην Αλκός, πεδιάδα της Νινευή",
+     "creator": "Middle East Minorities",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Monastery_courtyard,_Alqosh,_Iraq,_2019.jpg",
+     "file": "img/s37_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 5,
+   "d": "11ος αι. – σήμερα",
+   "y": 1959,
+   "t": "Τουρκμένοι του Ιράκ και της Συρίας",
+   "place": "Κιρκούκ, Ταλ Αφάρ",
+   "pages": "GD κεφ. 17 · Britannica",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Κιρκούκ",
+     44.39,
+     35.47
+    ],
+    [
+     "Ταλ Αφάρ",
+     42.45,
+     36.37
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kirkuk citadel.jpg",
+     "caption": "Η ακρόπολη του Κιρκούκ",
+     "creator": "Chad.r.hill",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kirkuk_citadel.jpg",
+     "file": "img/s38_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 5,
+   "d": "1864 – σήμερα",
+   "y": 1864,
+   "t": "Κιρκάσιοι και Τσετσένοι: οι πρόσφυγες του Καυκάσου",
+   "place": "Αμμάν, Ανατολία",
+   "pages": "Britannica · GD κεφ. 11",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    400,
+    792,
+    760
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Καισάρεια",
+     35.49,
+     38.73
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Wady Sha'ib Es-Salt, Amman, etc. Amman from acropolis hill. Showing Roman theatre and Hotel Philadelphia LOC matpc.00209.tif",
+     "caption": "Το Αμμάν από την ακρόπολη, με το ρωμαϊκό θέατρο, δεκαετία 1920",
+     "creator": "Matson Collection · Βιβλιοθήκη του Κογκρέσου",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Wady_Sha'ib_Es-Salt,_Amman,_etc._Amman_from_acropolis_hill._Showing_Roman_theatre_and_Hotel_Philadelphia_LOC_matpc.00209.tif",
+     "file": "img/s39_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s40",
+   "n": 40,
+   "ch": 5,
+   "d": "1902 – 1970",
+   "y": 1964,
+   "t": "Νούβιοι: το φράγμα του Ασουάν",
+   "place": "Ασουάν, Αμπού Σίμπελ",
+   "pages": "GD κεφ. 17 · UNESCO · Britannica",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    818,
+    729
+   ],
+   "pts": [
+    [
+     "Ασουάν",
+     32.9,
+     24.09
+    ],
+    [
+     "Αμπού Σίμπελ",
+     31.63,
+     22.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 03.jpg",
+     "caption": "Ο ναός του Ραμσή Β΄ στο Αμπού Σίμπελ, μεταφερμένος τη δεκαετία του 1960",
+     "creator": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Templo_de_Ramsés_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg",
+     "file": "img/s40_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s41",
+   "n": 41,
+   "ch": 6,
+   "d": "σήμερα",
+   "y": 2026,
+   "t": "Ταυτότητες που επιβιώνουν",
+   "place": "Μέση Ανατολή",
+   "pages": "σύνθεση",
+   "regs": [
+    "ku",
+    "ar",
+    "am",
+    "as",
+    "al"
+   ],
+   "cc": [
+    792,
+    368,
+    364,
+    760,
+    51,
+    504,
+    12
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Ερεβάν",
+     44.51,
+     40.18
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mount Ararat and Khor Virap, Sunrise, Ararat Plain, Armenia.jpg",
+     "caption": "Το Αραράτ με την ανατολή του ήλιου",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_Khor_Virap,_Sunrise,_Ararat_Plain,_Armenia.jpg",
+     "file": "img/s41_1.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "A. Hourani, A History of the Arab Peoples, με επίμετρο του M. Ruthven, Belknap Press of Harvard University Press, 2002",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview Press, 2010",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος",
+  "Encyclopaedia Iranica (Kurds and Kurdistan, Sharafnama, Mahabad, Assyrians in Iran) · Encyclopaedia Britannica · Encyclopaedia of Islam",
+  "R. G. Suny, «They Can Live in the Desert but Nowhere Else»: A History of the Armenian Genocide, Princeton University Press, 2015 · M. Brett & E. Fentress, The Berbers, Blackwell, 1996",
+  "Human Rights Watch, Genocide in Iraq: The Anfal Campaign Against the Kurds, 1993",
+  "Συνθήκες των Σεβρών (1920) και της Λωζάνης (1923) · Σύνταγμα του Ιράκ (2005) · Σύνταγμα του Μαρόκου (2011) · Σύνταγμα της Αλγερίας (αναθ. 2016) · UNESCO",
+  "Ειδησεογραφία και εκθέσεις διεθνών οργανισμών για τα γεγονότα μετά το 2000"
+ ],
+ "music": {
+  "start": "echobrainz_626081.mp3",
+  "ch": [
+   "echobrainz_626081.mp3",
+   "echobrainz_624236.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_391974.mp3",
+   "echobrainz_624218.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_648414.mp3"
+  ],
+  "end": "echobrainz_626081.mp3",
+  "quiet": [
+   "s14",
+   "s22",
+   "s35",
+   "s36"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 624218, 637050, 626081, 624236 (echobrainz) · 391974, 400916, 648414 (ikoliks_aj)"
+  ]
+ }
+}
