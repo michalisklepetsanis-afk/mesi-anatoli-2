@@ -1,0 +1,2289 @@
+{
+ "title": "Ιράκ",
+ "sub": "Από τη Βαγδάτη των Αββασιδών ως σήμερα",
+ "years": "762 – 2026",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Η χώρα ανάμεσα στα ποτάμια",
+   "r": "αρχαιότητα – 680",
+   "hl": [
+    0
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Η Βαγδάτη των Αββασιδών",
+   "r": "750 – 1258",
+   "hl": [
+    1
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Ανάμεσα σε αυτοκρατορίες",
+   "r": "1258 – 1914",
+   "hl": [
+    2,
+    3
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Η βρετανική εντολή και η μοναρχία",
+   "r": "1914 – 1958",
+   "hl": [
+    4
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Δημοκρατία και Μπάαθ",
+   "r": "1958 – 1988",
+   "hl": [
+    5
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Από τον Κόλπο στην κατοχή",
+   "r": "1990 – 2011",
+   "hl": [
+    5,
+    6
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Από το Ισλαμικό Κράτος ως σήμερα",
+   "r": "2014 – 2026",
+   "hl": [
+    6
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Τα ποτάμια και η πόλη",
+   "r": "σήμερα",
+   "hl": [
+    6
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "bg",
+   "Βαγδάτη και κέντρο"
+  ],
+  [
+   "ku",
+   "Βορράς και Κουρδιστάν"
+  ],
+  [
+   "no",
+   "Νότος: Βασόρα, Νατζάφ, Κερμπαλά"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "4ης χιλιετία π.Χ. – 3ος αι.",
+   "y": -1750,
+   "t": "Μεσοποταμία: η χώρα ανάμεσα στα ποτάμια",
+   "place": "Ουρ, Βαβυλώνα, Νινευή",
+   "pages": "Britannica (Mesopotamia, history of) · GD κεφ. 2",
+   "regs": [
+    "bg",
+    "ku",
+    "no"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Ουρ",
+     46.1,
+     30.96
+    ],
+    [
+     "Ουρούκ",
+     45.64,
+     31.32
+    ],
+    [
+     "Βαβυλώνα",
+     44.42,
+     32.54
+    ],
+    [
+     "Νινευή",
+     43.15,
+     36.36
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ziggarat of Ur 001.jpg",
+     "caption": "Το ζιγκουράτ της Ουρ, 21ος αι. π.Χ., αναστηλωμένο",
+     "creator": "Tla2006",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "636 – 680",
+   "y": 636,
+   "t": "Από τους Σασσανίδες στους Άραβες: Κούφα και Βασόρα",
+   "place": "Καντισίγια, Κούφα, Βασόρα, Κερμπαλά",
+   "pages": "GD κεφ. 4–5 · Encyclopaedia of Islam (al-Kufa, al-Basra)",
+   "regs": [
+    "bg",
+    "no"
+   ],
+   "cc": [
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Καντισίγια",
+     44.45,
+     31.7
+    ],
+    [
+     "Κτησιφών",
+     44.58,
+     33.09
+    ],
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Κερμπαλά",
+     44.02,
+     32.61
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sandor Alexander Svoboda - The Ctesiphon Arch, Iraq.jpg",
+     "caption": "Η καμάρα της Κτησιφώντας, πίνακας του 19ου αι.",
+     "creator": "Sándor Alexander Svoboda (1826–1896)",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:Sandor_Alexander_Svoboda_-_The_Ctesiphon_Arch,_Iraq.jpg",
+     "file": "img/s02_1.jpg"
+    },
+    {
+     "commons": "The Arch of Ctesiphon (Taq Kasra), capital of the Sassanids.jpg",
+     "caption": "Η καμάρα της Κτησιφώντας (Ταγκ-ε Κασρά)",
+     "creator": "Tesiyeyodish",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Arch_of_Ctesiphon_%28Taq_Kasra%29%2C_capital_of_the_Sassanids.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/iran/img/s03_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 1,
+   "d": "750 – 766",
+   "y": 762,
+   "t": "762: η Στρογγυλή Πόλη του αλ-Μανσούρ",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 33 · GD κεφ. 6 · Encyclopaedia of Islam (Baghdad)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κτησιφών",
+     44.58,
+     33.09
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baghdad 150 to 300 AH.png",
+     "caption": "Η Βαγδάτη των Αββασιδών, με τη Στρογγυλή Πόλη, 8ος–10ος αι. (χάρτης του 19ου αι.)",
+     "creator": "William Muir",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad_150_to_300_AH.png",
+     "file": "img/s03_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "786 – 813",
+   "y": 800,
+   "t": "Χαρούν αλ-Ρασίντ και ο κόσμος των «Χιλίων και μίας νυχτών»",
+   "place": "Βαγδάτη",
+   "pages": "GD κεφ. 6 · Britannica (Harun al-Rashid) · Encyclopaedia of Islam",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Harun al-Rashid receives envoys from Charlemagne.jpg",
+     "caption": "Ο Χαρούν αλ-Ρασίντ δέχεται πρέσβεις του Καρλομάγνου, πίνακας του 1864 (φανταστική αναπαράσταση)",
+     "creator": "Julius Köckert, 1864",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:Harun_al-Rashid_receives_envoys_from_Charlemagne.jpg",
+     "file": "img/s04_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "8ος – 10ος αι.",
+   "y": 830,
+   "t": "Ο Οίκος της Σοφίας και οι μεταφράσεις",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 200 · GD κεφ. 6 · D. Gutas, Greek Thought, Arabic Culture (1998)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Maqamat hariri.jpg",
+     "caption": "Βιβλιοθήκη στη Βαγδάτη, μικρογραφία από τις «Μακαμάτ» του αλ-Χαρίρι, 1237",
+     "creator": "Γιαχιά αλ-Ουασιτί, 1237",
+     "license": "Κοινό κτήμα",
+     "kind": "μικρογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg",
+     "file": "img/s05_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "836 – 892",
+   "y": 850,
+   "t": "Σαμάρρα: η πρωτεύουσα των Τούρκων στρατιωτών",
+   "place": "Σαμάρρα",
+   "pages": "HOU σ. 35 · GD κεφ. 6 · UNESCO (Samarra Archaeological City, 2007)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Σαμάρρα",
+     43.88,
+     34.2
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Malwiya Minaret (30553349415) (2).jpg",
+     "caption": "Ο σπειροειδής μιναρές Μαλουίγια της Σαμάρρας, 9ος αι.",
+     "creator": "David Stanley",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Malwiya_Minaret_(30553349415)_(2).jpg",
+     "file": "img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "945 – 1250",
+   "y": 1055,
+   "t": "Μπουγίδες και Σελτζούκοι στη Βαγδάτη",
+   "place": "Βαγδάτη, Τικρίτ",
+   "pages": "GD κεφ. 7 · Encyclopaedia of Islam (Buwayhids, Saldjukids)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τικρίτ",
+     43.68,
+     34.61
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "المدرسة المستنصرية في بغداد (3) cropped edited.jpg",
+     "caption": "Η Μουστανσιρίγια της Βαγδάτης, 1233",
+     "creator": "Taisir Mahdi",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:المدرسة_المستنصرية_في_بغداد_(3)_cropped_edited.jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1258",
+   "y": 1258,
+   "t": "1258: οι Μογγόλοι και το τέλος του χαλιφάτου",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 85 · GD κεφ. 8 · Britannica (Hülegü)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "India del nord, periodo mogul, la presa di baghdad da parte di hulagu kahn, da un manoscritto di jami' al tawarikh, 1596, 01.jpg",
+     "caption": "Η άλωση της Βαγδάτης το 1258, μικρογραφία από χειρόγραφο του «Τζαμί αλ-Ταουαρίχ», 1596",
+     "creator": "Sailko (φωτογραφία)· μικρογραφία Μογγόλων της Ινδίας, 1596",
+     "license": "CC BY 3.0",
+     "kind": "μικρογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:India_del_nord,_periodo_mogul,_la_presa_di_baghdad_da_parte_di_hulagu_kahn,_da_un_manoscritto_di_jami'_al_tawarikh,_1596,_01.jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "1258 – 1508",
+   "y": 1393,
+   "t": "Ιλχανίδες, Τζαλαγιρίδες και Ταμερλάνος",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 85 · GD κεφ. 8 · Encyclopaedia Iranica (Jalayerids)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Khan Murjan.jpg",
+     "caption": "Το Χαν Μιρτζάν, χάνι της εποχής των Τζαλαγιριδών, 1359",
+     "creator": "David Stanley",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Khan_Murjan.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 2,
+   "d": "1534 – 1639",
+   "y": 1534,
+   "t": "Οθωμανοί και Σαφαβίδες: 1534, 1623, 1638",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 220, 227 · GD κεφ. 10 · Britannica (Treaty of Zuhab)",
+   "regs": [
+    "bg",
+    "ku"
+   ],
+   "cc": [
+    368,
+    364,
+    792
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baghdad, Folios 47b-48a, Beyan-ı Menazil by Matrakçı Nasuh, 944 AH 1537 CE. Istanbul University Library, Ms. No. 5964.jpg",
+     "caption": "Η Βαγδάτη στο «Βιβλίο των σταθμών» του Ματρακτσί Νασούχ, από την εκστρατεία του Σουλεϊμάν, 1537",
+     "creator": "Ματρακτσί Νασούχ, 1537",
+     "license": "Κοινό κτήμα",
+     "kind": "μικρογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad,_Folios_47b-48a,_Beyan-ı_Menazil_by_Matrakçı_Nasuh,_944_AH_1537_CE._Istanbul_University_Library,_Ms._No._5964.jpg",
+     "file": "img/s10_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "16ος – 19ος αι.",
+   "y": 1800,
+   "t": "Τα ιερά των σιιτών: Νατζάφ και Κερμπαλά",
+   "place": "Νατζάφ, Κερμπαλά, Καζιμίγια, Σαμάρρα",
+   "pages": "HOU σ. 227 · Y. Nakash, The Shi'is of Iraq (1994) · Encyclopaedia Iranica (Najaf, Karbala)",
+   "regs": [
+    "no",
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Νατζάφ",
+     44.33,
+     32.03
+    ],
+    [
+     "Κερμπαλά",
+     44.02,
+     32.61
+    ],
+    [
+     "Καζιμίγια",
+     44.34,
+     33.38
+    ],
+    [
+     "Σαμάρρα",
+     43.88,
+     34.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Imam Ali Shrine, Najaf.jpg",
+     "caption": "Το ιερό του ιμάμη Αλί στη Νατζάφ",
+     "creator": "Abdullah Fayad",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Imam_Ali_Shrine%2C_Najaf.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/iran/img/s34_1.jpg"
+    },
+    {
+     "commons": "Imam Husayn Shrine in Karbala 2.jpg",
+     "caption": "Το ιερό του ιμάμη Χουσεΐν στην Κερμπαλά",
+     "creator": "Τμήμα Ενημέρωσης του ιερού του Χουσεΐν",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Imam_Husayn_Shrine_in_Karbala_2.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/iran/img/s34_2.jpg"
+    },
+    {
+     "commons": "Entrance to the Kadhimayn Shrine, Baghdad, 1958.png",
+     "caption": "Η είσοδος του ιερού της Καζιμίγια, Βαγδάτη, 1958",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Kadhimayn_Shrine,_Baghdad,_1958.png",
+     "file": "img/s11_3.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "1747 – 1831",
+   "y": 1780,
+   "t": "Οι Μαμελούκοι πασάδες της Βαγδάτης",
+   "place": "Βαγδάτη, Βασόρα",
+   "pages": "HOU σ. 251 · GD κεφ. 11 · Encyclopaedia of Islam (Mamluks of Iraq)",
+   "regs": [
+    "bg",
+    "no"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Le Tour du monde-04-p056.jpg",
+     "caption": "Η Βαγδάτη, χαρακτικό από το «Le Tour du monde», 19ος αι.",
+     "creator": "Eugène Flandin",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-04-p056.jpg",
+     "file": "img/s12_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1869 – 1872",
+   "y": 1869,
+   "t": "Ο Μιτχάτ πασάς και οι μεταρρυθμίσεις",
+   "place": "Βαγδάτη",
+   "pages": "GD κεφ. 12 · Britannica (Midhat Paşa) · H. Batatu, The Old Social Classes and the Revolutionary Movements of Iraq (1978)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Καζιμίγια",
+     44.34,
+     33.38
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Lottin-Baghdad.jpg",
+     "caption": "Η Βαγδάτη, πίνακας του P.-V. Lottin, 19ος αι.",
+     "creator": "Pierre-Victorien Lottin (1810–1903)",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:Lottin-Baghdad.jpg",
+     "file": "img/s13_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "1879 – 1914",
+   "y": 1903,
+   "t": "Οι τρεις επαρχίες: Μοσούλη, Βαγδάτη, Βασόρα",
+   "place": "Μοσούλη, Βαγδάτη, Βασόρα",
+   "pages": "GD κεφ. 12 · Britannica (Baghdad Railway)",
+   "regs": [
+    "bg",
+    "ku",
+    "no"
+   ],
+   "cc": [
+    368,
+    792
+   ],
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The River Tigris at Mosul Art.IWMART2673.jpg",
+     "caption": "Ο Τίγρης στη Μοσούλη, 1919",
+     "creator": "Richard Carline · Imperial War Museum",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:The_River_Tigris_at_Mosul_Art.IWMART2673.jpg",
+     "file": "img/s14_1.jpg"
+    },
+    {
+     "commons": "BASRA, FROM THE SHAT-EL-ARAB. H.M.S. Espiegle in the foreground (1915).png",
+     "caption": "Η Βασόρα από τον Σατ αλ-Αράμπ, 1915",
+     "creator": "Έντυπο εποχής",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:BASRA,_FROM_THE_SHAT-EL-ARAB._H.M.S._Espiegle_in_the_foreground_(1915).png",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e11/img/b02.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 3,
+   "d": "1914 – 1918",
+   "y": 1916,
+   "t": "Ο Α΄ Παγκόσμιος: Κουτ και Βαγδάτη",
+   "place": "Φάο, Βασόρα, Κουτ, Βαγδάτη",
+   "pages": "GD κεφ. 13 · Britannica (Mesopotamian campaign)",
+   "regs": [
+    "no",
+    "bg"
+   ],
+   "cc": [
+    368,
+    826
+   ],
+   "pts": [
+    [
+     "Φάο",
+     48.48,
+     29.97
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Κουτ",
+     45.83,
+     32.5
+    ],
+    [
+     "Κτησιφών",
+     44.58,
+     33.09
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Siege of Kut-el-amara Seen From the Air, 1919. British Maurice-farman Aeroplane Approaching, Attacked by Enemy Fokker Art.IWMART6349.jpg",
+     "caption": "Η πολιορκία του Κουτ από αέρος (πίνακας, 1919)",
+     "creator": "Imperial War Museum",
+     "license": "Κοινό κτήμα",
+     "kind": "ζωγραφική",
+     "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Kut-el-amara_Seen_From_the_Air,_1919._British_Maurice-farman_Aeroplane_Approaching,_Attacked_by_Enemy_Fokker_Art.IWMART6349.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e11/img/b08.jpg"
+    },
+    {
+     "commons": "British troops in Baghdad, Iraq on March 11, 1917 during World War I LOC 28800080870.jpg",
+     "caption": "Βρετανικά στρατεύματα στη Βαγδάτη, 11/03/1917",
+     "creator": "Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:British_troops_in_Baghdad,_Iraq_on_March_11,_1917_during_World_War_I_LOC_28800080870.jpg",
+     "file": "img/s15_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "1920",
+   "y": 1920,
+   "t": "Η εξέγερση του 1920",
+   "place": "Ρουμάιθα, Μέσος Ευφράτης",
+   "pages": "HOU σ. 318 · GD κεφ. 15 · Britannica (Iraq: the mandate)",
+   "regs": [
+    "no",
+    "bg"
+   ],
+   "cc": [
+    368,
+    826
+   ],
+   "pts": [
+    [
+     "Ρουμάιθα",
+     45.2,
+     31.52
+    ],
+    [
+     "Νατζάφ",
+     44.33,
+     32.03
+    ],
+    [
+     "Κερμπαλά",
+     44.02,
+     32.61
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baghdad. Looking down on houses in the heart of the old city of Haroun El-Rashid LCCN2007675857.jpg",
+     "caption": "Η παλιά Βαγδάτη από ψηλά, 1920–1934",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad._Looking_down_on_houses_in_the_heart_of_the_old_city_of_Haroun_El-Rashid_LCCN2007675857.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e11/img/b19.jpg"
+    },
+    {
+     "commons": "Baghdad. Looking down on houses in the heart of the old city of Haroun El-Rashid LCCN2007675857.tif",
+     "caption": "Οι στέγες της παλιάς Βαγδάτης, δεκαετία 1930",
+     "creator": "American Colony Photo Department · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad._Looking_down_on_houses_in_the_heart_of_the_old_city_of_Haroun_El-Rashid_LCCN2007675857.tif",
+     "file": "img/s16_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "1921 – 1926",
+   "y": 1921,
+   "t": "Η Διάσκεψη του Καΐρου και ο βασιλιάς Φεϊσάλ Α΄",
+   "place": "Κάιρο, Βαγδάτη, Μοσούλη",
+   "pages": "HOU σ. 318–319 · GD κεφ. 15 · Britannica (Faisal I)",
+   "regs": [
+    "bg",
+    "ku"
+   ],
+   "cc": [
+    368,
+    818,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Rashid street-baghad-c.1920s.jpg",
+     "caption": "Η οδός αλ-Ρασίντ στη Βαγδάτη, δεκαετία 1920",
+     "creator": "American Colony Photo Department",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Rashid_street-baghad-c.1920s.jpg",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "1927 – 1934",
+   "y": 1927,
+   "t": "Το πετρέλαιο: Κιρκούκ 1927",
+   "place": "Μπάμπα Γκουργκούρ, Κιρκούκ",
+   "pages": "HOU σ. 320–321 · GD κεφ. 15 · Britannica (Iraq Petroleum Company)",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368,
+    826
+   ],
+   "pts": [
+    [
+     "Μπάμπα Γκουργκούρ",
+     44.36,
+     35.53
+    ],
+    [
+     "Κιρκούκ",
+     44.39,
+     35.47
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Eternal Fire of Baba Gurgur, Kirkuk, Iraq - P3110004.jpg",
+     "caption": "Οι «αιώνιες φωτιές» του Μπάμπα Γκουργκούρ, κοντά στο Κιρκούκ",
+     "creator": "Chad.r.hill",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Eternal_Fire_of_Baba_Gurgur,_Kirkuk,_Iraq_-_P3110004.jpg",
+     "file": "img/s18_1.jpg"
+    },
+    {
+     "commons": "Iraq. Oil wells and camp of the Iraq Petroleum Company. (5 miles S. of Kirkuk). Kirkuk District. A corked oil well LOC matpc.16254.jpg",
+     "caption": "Πετρελαιοπηγή της Iraq Petroleum Company νότια του Κιρκούκ, δεκαετία 1930",
+     "creator": "Matson Collection · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Iraq._Oil_wells_and_camp_of_the_Iraq_Petroleum_Company._(5_miles_S._of_Kirkuk)._Kirkuk_District._A_corked_oil_well_LOC_matpc.16254.jpg",
+     "file": "img/s18_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 3,
+   "d": "1932 – 1933",
+   "y": 1932,
+   "t": "Ανεξαρτησία και Κοινωνία των Εθνών",
+   "place": "Γενεύη, Βαγδάτη",
+   "pages": "HOU σ. 319 · GD κεφ. 15 · Britannica (Iraq)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368,
+    756
+   ],
+   "pts": [
+    [
+     "Γενεύη",
+     6.14,
+     46.2
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "UN-Palais-WoodrowWilson Geneva 15112020.jpg",
+     "caption": "Το Palais Wilson στη Γενεύη, πρώτη έδρα της Κοινωνίας των Εθνών",
+     "creator": "RomanDeckert",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:UN-Palais-WoodrowWilson_Geneva_15112020.jpg",
+     "file": "img/s19_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 3,
+   "d": "1936 – 1951",
+   "y": 1941,
+   "t": "Πραξικοπήματα, 1941 και το Φαρχούντ",
+   "place": "Βαγδάτη",
+   "pages": "GD κεφ. 15 · Britannica (Rashid Ali al-Gaylani) · United States Holocaust Memorial Museum (Farhud)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368,
+    826
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Al-Oqab Newspaper (Baghdad) - Issue 128 (11 November 1936).jpg",
+     "caption": "Η εφημερίδα Al-Oqab της Βαγδάτης, 11/11/1936",
+     "creator": "يونس بحري / Younis Bahri",
+     "license": "Κοινό κτήμα",
+     "kind": "εφημερίδα",
+     "url": "https://commons.wikimedia.org/wiki/File:Al-Oqab_Newspaper_(Baghdad)_-_Issue_128_(11_November_1936).jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e12/img/b18_2.jpg"
+    },
+    {
+     "commons": "Great Synagogue of Baghdad.jpg",
+     "caption": "Η Μεγάλη Συναγωγή της Βαγδάτης",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_Synagogue_of_Baghdad.jpg",
+     "file": "img/s20_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 3,
+   "d": "1948 – 1958",
+   "y": 1955,
+   "t": "Νούρι ας-Σαΐντ και το Σύμφωνο της Βαγδάτης",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 367–368 · GD κεφ. 17 · Britannica (Baghdad Pact)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368,
+    792,
+    826,
+    364,
+    586
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dukan Dam. Shooting from Lake Dukan, Sulaymaniyah, Iraqi Kurdistan, showing the arch dam.jpg",
+     "caption": "Το φράγμα του Ντουκάν, έργο του Συμβουλίου Ανάπτυξης (1954–59)",
+     "creator": "Osama Shukir Muhammed Amin",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Dukan_Dam._Shooting_from_Lake_Dukan,_Sulaymaniyah,_Iraqi_Kurdistan,_showing_the_arch_dam.jpg",
+     "file": "img/s21_1.jpg"
+    },
+    {
+     "commons": "Al-Sa’dun Street, Battawiyin, Baghdad, 1950s.png",
+     "caption": "Η οδός ας-Σαντούν στη Βαγδάτη, δεκαετία 1950",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Al-Sa’dun_Street,_Battawiyin,_Baghdad,_1950s.png",
+     "file": "img/s21_2.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 3,
+   "d": "δεκαετία 1950",
+   "y": 1957,
+   "t": "Η Βαγδάτη της δεκαετίας του 1950",
+   "place": "Βαγδάτη",
+   "pages": "Britannica (Iraq: cultural life) · Encyclopaedia of Islam (Baghdad) · Samir al-Khalil, The Monument (1991)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tigris in Baghdad 1958 02.jpg",
+     "caption": "Ο Τίγρης στη Βαγδάτη, 1958",
+     "creator": "Don Christie",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Tigris_in_Baghdad_1958_02.jpg",
+     "file": "img/tigris_1958.jpg"
+    },
+    {
+     "commons": "Postcard of Al Rasheed Street, Baghdad, 1950s.png",
+     "caption": "Η οδός αλ-Ρασίντ, καρτ ποστάλ της δεκαετίας 1950",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Postcard_of_Al_Rasheed_Street,_Baghdad,_1950s.png",
+     "file": "img/s22_2.png"
+    },
+    {
+     "commons": "The Zawraa Cinema, Al-Rashid street, Baghdad, 1942.jpg",
+     "caption": "Ο κινηματογράφος Ζάουραα στην οδό αλ-Ρασίντ, 1942",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Zawraa_Cinema,_Al-Rashid_street,_Baghdad,_1942.jpg",
+     "file": "img/s22_3.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "video/tigris_1958_kin.mp4",
+     "caption": "Ο Τίγρης στη Βαγδάτη, 1958 · κινούμενη αναπαράσταση με ΤΝ, όχι αρχειακό φιλμ",
+     "creator": "Don Christie (φωτογραφία-πηγή)",
+     "license": "CC BY-SA 4.0",
+     "note": "Κινούμενη εκδοχή με τεχνητή νοημοσύνη από τη φωτογραφία «Tigris in Baghdad 1958 02.jpg»",
+     "arx": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "14/07/1958",
+   "y": 1958,
+   "t": "Η επανάσταση του Ιουλίου 1958",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 368 · GD κεφ. 17 · Britannica (14 July Revolution)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Crowd in Al-Rashid Street supporting Iraq’s new leader Abd al-Karim Qasim, Baghdad, 1958.jpg",
+     "caption": "Πλήθος στην οδό αλ-Ρασίντ υπέρ του Κασέμ, Βαγδάτη, 1958",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Crowd_in_Al-Rashid_Street_supporting_Iraq’s_new_leader_Abd_al-Karim_Qasim,_Baghdad,_1958.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e13/img/b31.jpg"
+    },
+    {
+     "commons": "Alwiya Palace Hotel Baghdad 1958.jpg",
+     "caption": "Το ξενοδοχείο Αλουίγια Πάλας στη Βαγδάτη, 1958",
+     "creator": "Don Christie",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Alwiya_Palace_Hotel_Baghdad_1958.jpg",
+     "file": "img/s23_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 4,
+   "d": "1958 – 1963",
+   "y": 1961,
+   "t": "Ο Κάσεμ και η αριστερά",
+   "place": "Βαγδάτη, Μοσούλη, Κουβέιτ",
+   "pages": "HOU σ. 368 · GD κεφ. 17 · Batatu (1978)",
+   "regs": [
+    "bg",
+    "ku"
+   ],
+   "cc": [
+    368,
+    414
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Newly finished “Open Mind” gate to the University of Baghdad, 1960s.png",
+     "caption": "Η πύλη «Ανοιχτό Μυαλό» του Πανεπιστημίου της Βαγδάτης, σχέδιο του Βάλτερ Γκρόπιους, δεκαετία 1960",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Newly_finished_“Open_Mind”_gate_to_the_University_of_Baghdad,_1960s.png",
+     "file": "img/s24_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 4,
+   "d": "1963 – 1968",
+   "y": 1968,
+   "t": "Μπάαθ: 1963 και 1968",
+   "place": "Βαγδάτη, Τικρίτ",
+   "pages": "HOU σ. 404–405 · GD κεφ. 18 · Britannica (Baʿth Party)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τικρίτ",
+     43.68,
+     34.61
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baghdad 1966.jpg",
+     "caption": "Δρόμος της Βαγδάτης, 1966",
+     "creator": "Wilford Peloquin",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad_1966.jpg",
+     "file": "img/s25_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 4,
+   "d": "1970 – 1979",
+   "y": 1972,
+   "t": "Η εθνικοποίηση του πετρελαίου και η δεκαετία της ευημερίας",
+   "place": "Κιρκούκ, Βαγδάτη",
+   "pages": "HOU σ. 417 · GD κεφ. 18 · Britannica (Iraq Petroleum Company)",
+   "regs": [
+    "bg",
+    "ku"
+   ],
+   "cc": [
+    368,
+    364,
+    12
+   ],
+   "pts": [
+    [
+     "Κιρκούκ",
+     44.39,
+     35.47
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The-modern-Baghdad-with-the-Tigris-in-the-foreground-352041839815.jpg",
+     "caption": "Η σύγχρονη Βαγδάτη με τον Τίγρη",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The-modern-Baghdad-with-the-Tigris-in-the-foreground-352041839815.jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 4,
+   "d": "1979",
+   "y": 1979,
+   "t": "Ο Σαντάμ Χουσεΐν στην εξουσία",
+   "place": "Βαγδάτη",
+   "pages": "HOU σ. 461–462 · GD κεφ. 19 · Samir al-Khalil, Republic of Fear (1989)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baghdad 150 to 300 AH.png",
+     "caption": "Χάρτης της Βαγδάτης των Αββασιδών· το καθεστώς προέβαλλε τη συνέχεια με το ένδοξο παρελθόν",
+     "creator": "William Muir",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad_150_to_300_AH.png",
+     "file": "img/s03_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 4,
+   "d": "1980 – 1988",
+   "y": 1984,
+   "t": "Ο πόλεμος Ιράν–Ιράκ",
+   "place": "Σατ αλ-Αράμπ, Βασόρα",
+   "pages": "GD κεφ. 19 · Britannica (Iran-Iraq War) · Απόφαση 598 του Συμβουλίου Ασφαλείας του ΟΗΕ (1987)",
+   "regs": [
+    "no",
+    "ku"
+   ],
+   "cc": [
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Αλ-Φάου",
+     48.48,
+     29.97
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Shatt Al Arab-Basra.jpg",
+     "caption": "Ο Σατ αλ-Αράμπ στη Βασόρα",
+     "creator": "Abdulsalam Al Dabbagh",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Shatt_Al_Arab-Basra.jpg",
+     "file": "img/s28_1.jpg"
+    },
+    {
+     "commons": "Field Service Officers raising UN flag.jpg",
+     "caption": "Υπάλληλοι του ΟΗΕ υψώνουν τη σημαία (UNIIMOG, 1988)",
+     "creator": "Danielmartineckhart",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Field_Service_Officers_raising_UN_flag.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e16/img/b20.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 4,
+   "d": "1986 – 1989",
+   "y": 1988,
+   "t": "Ανφάλ και Χαλάμπτζα",
+   "place": "Κουρδιστάν, Χαλάμπτζα",
+   "pages": "Human Rights Watch, Genocide in Iraq: The Anfal Campaign Against the Kurds (1993) · Ανώτατο Ιρακινό Ποινικό Δικαστήριο (2007)",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Χαλάμπτζα",
+     45.98,
+     35.18
+    ],
+    [
+     "Σουλεϊμανίγια",
+     45.43,
+     35.56
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Halabja monuments.jpg",
+     "caption": "Το μνημείο της Χαλάμπτζα",
+     "creator": "Aya sh.yusuf",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Halabja_monuments.jpg",
+     "file": "img/s29_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 5,
+   "d": "1990 – 1991",
+   "y": 1991,
+   "t": "Κουβέιτ και ο Πόλεμος του Κόλπου",
+   "place": "Κουβέιτ, Βασόρα",
+   "pages": "GD κεφ. 20 · Britannica (Persian Gulf War) · Αποφάσεις 660 και 678 του Συμβουλίου Ασφαλείας",
+   "regs": [
+    "no"
+   ],
+   "cc": [
+    368,
+    414,
+    682,
+    840
+   ],
+   "pts": [
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Oil well fires, south of Kuwait City, 1991.jpg",
+     "caption": "Φλεγόμενες πετρελαιοπηγές νότια της πόλης του Κουβέιτ, 1991",
+     "creator": "EdJF",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Oil_well_fires,_south_of_Kuwait_City,_1991.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e16/img/b27.jpg"
+    },
+    {
+     "commons": "Kuwait oil fires (5622559654).jpg",
+     "caption": "Οι φωτιές των πετρελαιοπηγών του Κουβέιτ, 1991",
+     "creator": "USEPA Environmental-Protection-Agency",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kuwait_oil_fires_(5622559654).jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e16/img/b27_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 5,
+   "d": "1991 – 1992",
+   "y": 1991,
+   "t": "Οι εξεγέρσεις του 1991 και οι ζώνες απαγόρευσης πτήσεων",
+   "place": "Βασόρα, Κερμπαλά, Ερμπίλ, Σουλεϊμανίγια",
+   "pages": "GD κεφ. 20 · Britannica · Απόφαση 688 του Συμβουλίου Ασφαλείας (1991)",
+   "regs": [
+    "no",
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Κερμπαλά",
+     44.02,
+     32.61
+    ],
+    [
+     "Νατζάφ",
+     44.33,
+     32.03
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ],
+    [
+     "Σουλεϊμανίγια",
+     45.43,
+     35.56
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "IraqNoFlyZones.png",
+     "caption": "Οι ζώνες απαγόρευσης πτήσεων στο Ιράκ, 1991–2003",
+     "creator": "TerraM25",
+     "license": "CC0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:IraqNoFlyZones.png",
+     "file": "img/s31_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 5,
+   "d": "1990 – 2003",
+   "y": 1996,
+   "t": "Κυρώσεις και «Πετρέλαιο έναντι τροφίμων»",
+   "place": "Βαγδάτη, έλη του νότου",
+   "pages": "GD κεφ. 20 · Απόφαση 986 του Συμβουλίου Ασφαλείας (1995) · UNEP, The Mesopotamian Marshlands (2001)",
+   "regs": [
+    "bg",
+    "no"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Έλη της Μεσοποταμίας",
+     47.2,
+     31.0
+    ],
+    [
+     "Αμάρα",
+     47.15,
+     31.84
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "IraqMarshesAnnotated.jpg",
+     "caption": "Τα έλη της Μεσοποταμίας από δορυφόρο, μετά την αποξήρανση",
+     "creator": "NASA · MODIS",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:IraqMarshesAnnotated.jpg",
+     "file": "img/s32_1.jpg"
+    },
+    {
+     "commons": "اهوار العراق . الجبايش 15.jpg",
+     "caption": "Τα έλη στο Τσιμπαγίς σήμερα",
+     "creator": "Radeef Bilal",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:اهوار_العراق_._الجبايش_15.jpg",
+     "file": "img/s32_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 5,
+   "d": "2003",
+   "y": 2003,
+   "t": "2003: η εισβολή και η πτώση της Βαγδάτης",
+   "place": "Βαγδάτη, Βασόρα",
+   "pages": "GD κεφ. 21 · Britannica (Iraq War) · Iraq Survey Group, Comprehensive Report (2004)",
+   "regs": [
+    "bg",
+    "no"
+   ],
+   "cc": [
+    368,
+    840,
+    826
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Τικρίτ",
+     43.68,
+     34.61
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Courtyard of the Iraq Museum in Baghdad, Iraq.jpg",
+     "caption": "Η αυλή του Εθνικού Μουσείου του Ιράκ",
+     "creator": "Osama Shukir Muhammed Amin",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Iraq_Museum_in_Baghdad,_Iraq.jpg",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 5,
+   "d": "2005",
+   "y": 2005,
+   "t": "Το Σύνταγμα του 2005 και οι εκλογές",
+   "place": "Βαγδάτη, Ερμπίλ",
+   "pages": "Σύνταγμα της Δημοκρατίας του Ιράκ (2005) · GD κεφ. 21 · Britannica",
+   "regs": [
+    "bg",
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Iraq-election2005-V.jpg",
+     "caption": "Βαμμένο δάχτυλο ψηφοφόρου μετά τις εκλογές του 2005",
+     "creator": "Υπουργείο Άμυνας των ΗΠΑ",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Iraq-election2005-V.jpg",
+     "file": "img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 5,
+   "d": "2006 – 2008",
+   "y": 2006,
+   "t": "Ο εμφύλιος πόλεμος 2006–07",
+   "place": "Σαμάρρα, Βαγδάτη, Ανμπάρ",
+   "pages": "GD κεφ. 21 · Britannica (Iraq War) · Iraq Body Count",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Σαμάρρα",
+     43.88,
+     34.2
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Φαλούτζα",
+     43.78,
+     33.35
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Excavation of Samarra (Iraq), Shiite Shrine Complex, View of the Domes of Shrine of Imam al-Hadi and Imam al-Askari, and of Ghaibat al-Mahdi.jpg",
+     "caption": "Το ιερό αλ-Ασκαρί της Σαμάρρας στις αρχές του 20ού αι.",
+     "creator": "Ernst Herzfeld",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Excavation_of_Samarra_(Iraq),_Shiite_Shrine_Complex,_View_of_the_Domes_of_Shrine_of_Imam_al-Hadi_and_Imam_al-Askari,_and_of_Ghaibat_al-Mahdi.jpg",
+     "file": "img/s35_1.jpg"
+    },
+    {
+     "commons": "Al-Askari Mosque 2006.jpg",
+     "caption": "Ο κατεστραμμένος θόλος του αλ-Ασκαρί στη Σαμάρρα, 2006",
+     "creator": "U.S. Army photo",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Al-Askari_Mosque_2006.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/img/b10.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 5,
+   "d": "2008 – 2011",
+   "y": 2011,
+   "t": "Η αποχώρηση των αμερικανικών δυνάμεων",
+   "place": "Βαγδάτη",
+   "pages": "Συμφωνία ΗΠΑ–Ιράκ για το καθεστώς των δυνάμεων (2008) · Britannica",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368,
+    840
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Last US convoy crosses into Kuwait.jpg",
+     "caption": "Η τελευταία αμερικανική φάλαγγα περνά στο Κουβέιτ, 18/12/2011",
+     "creator": "U.S. Army",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Last_US_convoy_crosses_into_Kuwait.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/img/b18.jpg"
+    },
+    {
+     "commons": "2011 Baghdad 6525779031.jpg",
+     "caption": "Η Βαγδάτη το 2011",
+     "creator": "ainudil",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:2011_Baghdad_6525779031.jpg",
+     "file": "img/s36_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 6,
+   "d": "2014",
+   "y": 2014,
+   "t": "2014: η Μοσούλη και το «χαλιφάτο»",
+   "place": "Μοσούλη",
+   "pages": "GD κεφ. 21 · Britannica (Islamic State in Iraq and the Levant)",
+   "regs": [
+    "ku",
+    "bg"
+   ],
+   "cc": [
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Τικρίτ",
+     43.68,
+     34.61
+    ],
+    [
+     "Φαλούτζα",
+     43.78,
+     33.35
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mosul - Iraq.jpg",
+     "caption": "Η Μοσούλη",
+     "creator": "museebfoto",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosul_-_Iraq.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/img/b30.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 6,
+   "d": "03/08/2014",
+   "y": 2014,
+   "t": "Σιντζάρ και οι Γιαζίντι",
+   "place": "Σιντζάρ",
+   "pages": "Επιτροπή Έρευνας του ΟΗΕ για τη Συρία, «They came to destroy» (2016) · UNITAD (2021)",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Σιντζάρ",
+     41.87,
+     36.32
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kursi village in Mount Sinjar.jpg",
+     "caption": "Χωριό στο όρος Σιντζάρ",
+     "creator": "Avdel Amo",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kursi_village_in_Mount_Sinjar.jpg",
+     "file": "img/s38_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 6,
+   "d": "2016 – 2017",
+   "y": 2017,
+   "t": "Η ανακατάληψη της Μοσούλης",
+   "place": "Μοσούλη",
+   "pages": "Britannica (Battle of Mosul) · UNESCO, Revive the Spirit of Mosul (2025)",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Views around the old city of Mosul in 2019 during the summer, following war with the Islamic State 13.jpg",
+     "caption": "Η Παλιά Πόλη της Μοσούλης το 2019",
+     "creator": "Levi Clancy",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Views_around_the_old_city_of_Mosul_in_2019_during_the_summer,_following_war_with_the_Islamic_State_13.jpg",
+     "file": "img/s39_1.jpg"
+    },
+    {
+     "commons": "Habda Minaret Mosul Dec 2025.jpg",
+     "caption": "Ο ξαναχτισμένος μιναρές αλ-Χάντμπα, Δεκέμβριος 2025",
+     "creator": "الدبوني",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Habda_Minaret_Mosul_Dec_2025.jpg",
+     "file": "img/s39_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s40",
+   "n": 40,
+   "ch": 6,
+   "d": "2017",
+   "y": 2017,
+   "t": "Δημοψήφισμα στο Κουρδιστάν και Κιρκούκ",
+   "place": "Ερμπίλ, Κιρκούκ",
+   "pages": "Britannica (Kurdistan Region) · Ειδησεογραφία 2017",
+   "regs": [
+    "ku"
+   ],
+   "cc": [
+    368,
+    792,
+    364
+   ],
+   "pts": [
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ],
+    [
+     "Κιρκούκ",
+     44.39,
+     35.47
+    ],
+    [
+     "Σουλεϊμανίγια",
+     45.43,
+     35.56
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Erbil Citadel 2024.jpg",
+     "caption": "Η ακρόπολη της Ερμπίλ, 2024",
+     "creator": "Jihan Shirko",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Erbil_Citadel_2024.jpg",
+     "file": "img/s40_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s41",
+   "n": 41,
+   "ch": 6,
+   "d": "2019 – 2021",
+   "y": 2019,
+   "t": "Οι διαδηλώσεις του Τισρίν",
+   "place": "Βαγδάτη, Νασιρίγια, Βασόρα",
+   "pages": "Αποστολή του ΟΗΕ για το Ιράκ (UNAMI), εκθέσεις 2020 · Ειδησεογραφία",
+   "regs": [
+    "bg",
+    "no"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Νασιρίγια",
+     46.26,
+     31.04
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "1 Liberation Square 01.jpg",
+     "caption": "Η πλατεία Ταχρίρ και το Μνημείο της Ελευθερίας στη Βαγδάτη",
+     "creator": "Ayat Jaryan",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:1_Liberation_Square_01.jpg",
+     "file": "img/s41_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s42",
+   "n": 42,
+   "ch": 6,
+   "d": "2021 – 2026",
+   "y": 2026,
+   "t": "Το Ιράκ σήμερα",
+   "place": "Βαγδάτη",
+   "pages": "Ειδησεογραφία 2025–2026 (Al Jazeera, Reuters, The National, Arab News) · Ιρακινή απογραφή 2024 · Konrad-Adenauer-Stiftung, έκθεση χώρας 2026",
+   "regs": [
+    "bg",
+    "ku",
+    "no"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baghdad Green Zone.jpg",
+     "caption": "Η Βαγδάτη από ψηλά",
+     "creator": "Bobsmith040689",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Baghdad_Green_Zone.jpg",
+     "file": "img/s42_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s43",
+   "n": 43,
+   "ch": 7,
+   "d": "σήμερα",
+   "y": 2026,
+   "t": "Ο Τίγρης και ο Ευφράτης: ποτάμια που στερεύουν",
+   "place": "Κούρνα, έλη της Μεσοποταμίας, Βασόρα",
+   "pages": "UNESCO (The Ahwar of Southern Iraq, 2016) · UNEP · Human Rights Watch, «Basra is Thirsty» (2019)",
+   "regs": [
+    "no"
+   ],
+   "cc": [
+    368,
+    792,
+    760,
+    364
+   ],
+   "pts": [
+    [
+     "Κούρνα",
+     47.43,
+     31.01
+    ],
+    [
+     "Έλη της Μεσοποταμίας",
+     47.2,
+     31.0
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Φράγμα του Ιλισού",
+     41.85,
+     37.53
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Shatt Al Arab.jpg",
+     "caption": "Ο Σατ αλ-Αράμπ",
+     "creator": "Mohammed Abdul Hussein",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Shatt_Al_Arab.jpg",
+     "file": "img/s43_1.jpg"
+    },
+    {
+     "commons": "اهوار العراق . الجبايش 15.jpg",
+     "caption": "Τα έλη της Μεσοποταμίας, Τσιμπαγίς",
+     "creator": "Radeef Bilal",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:اهوار_العراق_._الجبايش_15.jpg",
+     "file": "img/s32_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s44",
+   "n": 44,
+   "ch": 7,
+   "d": "σήμερα",
+   "y": 2026,
+   "t": "Η Βαγδάτη ξανά",
+   "place": "Βαγδάτη",
+   "pages": "Britannica (Baghdad) · Encyclopaedia of Islam (Baghdad)",
+   "regs": [
+    "bg"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "مشهد من شارع المتنبي.jpg",
+     "caption": "Η οδός αλ-Μουτανάμπι στη Βαγδάτη",
+     "creator": "Mondalawy",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:مشهد_من_شارع_المتنبي.jpg",
+     "file": "img/s44_1.jpg"
+    },
+    {
+     "commons": "المدرسة المستنصرية في بغداد (3) cropped edited.jpg",
+     "caption": "Η Μουστανσιρίγια",
+     "creator": "Taisir Mahdi",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:المدرسة_المستنصرية_في_بغداد_(3)_cropped_edited.jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "A. Hourani, A History of the Arab Peoples, με επίμετρο του M. Ruthven, Belknap Press of Harvard University Press, 2002",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview Press, 2010",
+  "H. Batatu, The Old Social Classes and the Revolutionary Movements of Iraq, Princeton University Press, 1978 · Y. Nakash, The Shi'is of Iraq, Princeton University Press, 1994",
+  "D. Gutas, Greek Thought, Arabic Culture, Routledge, 1998 · Samir al-Khalil (K. Makiya), Republic of Fear (1989) και The Monument (1991)",
+  "Encyclopaedia of Islam · Encyclopaedia Iranica · Encyclopaedia Britannica",
+  "Human Rights Watch, Genocide in Iraq: The Anfal Campaign Against the Kurds (1993) και «Basra is Thirsty» (2019) · Επιτροπή Έρευνας του ΟΗΕ (2016) · UNITAD (2021)",
+  "Αποφάσεις του Συμβουλίου Ασφαλείας του ΟΗΕ 598, 660, 678, 688, 986 · Σύνταγμα του Ιράκ (2005) · UNEP (2001) · UNESCO (Σαμάρρα 2007, Αχουάρ 2016, Revive the Spirit of Mosul 2025)",
+  "Ειδησεογραφία και εκθέσεις για τα γεγονότα μετά το 2003 (Reuters, AP, Al Jazeera, The National, Konrad-Adenauer-Stiftung)"
+ ],
+ "music": {
+  "start": "echobrainz_626081.mp3",
+  "ch": [
+   "echobrainz_626081.mp3",
+   "echobrainz_624236.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_391974.mp3",
+   "echobrainz_624218.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_648414.mp3",
+   "echobrainz_626081.mp3"
+  ],
+  "end": "echobrainz_626081.mp3",
+  "quiet": [
+   "s08",
+   "s20",
+   "s28",
+   "s29",
+   "s35",
+   "s37",
+   "s38"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 624218, 637050, 626081, 624236 (echobrainz) · 391974, 400916, 648414 (ikoliks_aj)"
+  ]
+ }
+}
