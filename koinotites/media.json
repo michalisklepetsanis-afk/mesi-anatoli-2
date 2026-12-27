@@ -1,0 +1,2223 @@
+{
+ "title": "Θρησκευτικές κοινότητες",
+ "sub": "Το θρησκευτικό μωσαϊκό της Μέσης Ανατολής",
+ "years": "αρχαιότητα – σήμερα",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Ένα μωσαϊκό",
+   "r": "αρχαιότητα – 19ος αι.",
+   "hl": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Οι αρχαίες θρησκείες",
+   "r": "αρχαιότητα – σήμερα",
+   "hl": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Οι εβραϊκές κοινότητες",
+   "r": "586 π.Χ. – 1970",
+   "hl": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Οι χριστιανοί της Ανατολής",
+   "r": "1ος αι. – 1923",
+   "hl": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Η πρώτη διάσπαση του Ισλάμ",
+   "r": "657 – σήμερα",
+   "hl": [
+    1
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Σουνίτες και σιίτες",
+   "r": "680 – σήμερα",
+   "hl": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Κοινότητες που προήλθαν από το σιιτικό Ισλάμ",
+   "r": "9ος αι. – σήμερα",
+   "hl": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "n": "VII",
+   "t": "Το τέλος της αυτοκρατορίας",
+   "r": "1839 – 1923",
+   "hl": [
+    4
+   ]
+  },
+  {
+   "n": "VIII",
+   "t": "Ο 20ός αιώνας ως σήμερα",
+   "r": "1923 – σήμερα",
+   "hl": [
+    5,
+    6
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Ζωντανό μωσαϊκό",
+   "r": "σήμερα",
+   "hl": [
+    6
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "is",
+   "Ισλάμ"
+  ],
+  [
+   "xr",
+   "Χριστιανισμός"
+  ],
+  [
+   "ev",
+   "Ιουδαϊσμός"
+  ],
+  [
+   "al",
+   "Άλλες θρησκείες"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "αρχαιότητα – σήμερα",
+   "y": -1000,
+   "t": "Μια περιοχή, πολλές πίστεις",
+   "place": "Ιερουσαλήμ, Βαγδάτη, Κάιρο",
+   "pages": "HOU σ. 31–32 · GD κεφ. 2",
+   "regs": [
+    "al",
+    "is",
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    376,
+    275,
+    368,
+    818,
+    760,
+    422
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "From the Mount of Olives, general view, Jerusalem, Holy Land-LCCN2002725017.jpg",
+     "caption": "Η Ιερουσαλήμ από το Όρος των Ελαιών, περ. 1890–1900",
+     "creator": "Photoglob · Βιβλιοθήκη του Κογκρέσου",
+     "license": "Κοινό κτήμα",
+     "kind": "επιχρωματισμένη φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:From_the_Mount_of_Olives,_general_view,_Jerusalem,_Holy_Land-LCCN2002725017.jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "7ος αι. κ.ε.",
+   "y": 634,
+   "t": "Οι «λαοί της Βίβλου»",
+   "place": "Δαμασκός, Βαγδάτη",
+   "pages": "HOU σ. 19, 117–119 · GD κεφ. 6, 8",
+   "regs": [
+    "is",
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    760,
+    368,
+    818
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Damascus, Syria, The Umayyad Mosque, The Courtyard, Islamic Art.jpg",
+     "caption": "Η αυλή του Ομεϋαδικού Τεμένους της Δαμασκού, χτισμένου στη θέση του ναού του Αγίου Ιωάννη",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_The_Umayyad_Mosque,_The_Courtyard,_Islamic_Art.jpg",
+     "file": "img/s02_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "15ος–19ος αι.",
+   "y": 1454,
+   "t": "Το οθωμανικό σύστημα των μιλλέτ",
+   "place": "Κωνσταντινούπολη",
+   "pages": "HOU σ. 242 · GD κεφ. 9 · ΣΤΑΜ",
+   "regs": [
+    "is",
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    792,
+    300
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ecumenical Patriarchate of Constantinople.JPG",
+     "caption": "Το Οικουμενικό Πατριαρχείο στο Φανάρι, 2012",
+     "creator": "Φιλίπ Ρομάνσκι",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ecumenical_Patriarchate_of_Constantinople.JPG",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/ellinotourkika/img/s22_2.jpg"
+    },
+    {
+     "commons": "C. Bertrand - Dolmabahce Palace on the Bosphorus in Constantinople (ca. 1850 51.5 MP engraving, Polona G.13890-I).jpg",
+     "caption": "Ο Βόσπορος στην Κωνσταντινούπολη, χαλκογραφία, περ. 1850",
+     "creator": "C. Bertrand",
+     "license": "Κοινό κτήμα",
+     "kind": "χαλκογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:C._Bertrand_-_Dolmabahce_Palace_on_the_Bosphorus_in_Constantinople_(ca._1850_51.5_MP_engraving,_Polona_G.13890-I).jpg",
+     "file": "img/s03_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "περ. 1000 π.Χ. – 651",
+   "y": -600,
+   "t": "Ζωροαστρισμός: η θρησκεία των Σασσανιδών",
+   "place": "Κτησιφών, Ιράν",
+   "pages": "HOU σ. 31–32 · GD κεφ. 2 · Encyclopaedia Iranica",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Κτησιφών",
+     44.58,
+     33.09
+    ],
+    [
+     "Γιαζντ",
+     54.37,
+     31.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Templo zoroastrista, Yazd, Irán, 2016-09-21, DD 45.jpg",
+     "caption": "Ο ναός της φωτιάς (Ατές Μπαχράμ) στη Γιαζντ",
+     "creator": "Diego Delso",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Templo_zoroastrista,_Yazd,_Irán,_2016-09-21,_DD_45.jpg",
+     "file": "img/s04_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "10ος αι. – σήμερα",
+   "y": 936,
+   "t": "Ζωροαστρικοί του Ιράν και Πάρσοι της Ινδίας",
+   "place": "Γιαζντ, Βομβάη",
+   "pages": "Encyclopaedia Iranica · Britannica",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    364,
+    356
+   ],
+   "pts": [
+    [
+     "Γιαζντ",
+     54.37,
+     31.9
+    ],
+    [
+     "Βομβάη",
+     72.88,
+     19.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "20110102 Zoroastrian Towers of Silence Yazd Iran.jpg",
+     "caption": "Οι «πύργοι της σιωπής» έξω από τη Γιαζντ",
+     "creator": "Ggia",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:20110102_Zoroastrian_Towers_of_Silence_Yazd_Iran.jpg",
+     "file": "img/s05_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "αρχαιότητα – σήμερα",
+   "y": -100,
+   "t": "Μανδαίοι: οι «Σαβαίοι» των ποταμών",
+   "place": "Νότιο Ιράκ, Χουζεστάν",
+   "pages": "HOU σ. 96 · Encyclopaedia Iranica",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    368,
+    364
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Αχβάζ",
+     48.67,
+     31.32
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mandaean baptism ritual in the Karun River (2).jpg",
+     "caption": "Μανδαϊκό βάπτισμα στον ποταμό Καρούν, Αχβάζ",
+     "creator": "Morteza Jaberian",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mandaean_baptism_ritual_in_the_Karun_River_(2).jpg",
+     "file": "img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "12ος αι. – σήμερα",
+   "y": 1162,
+   "t": "Γιαζίντι: το Λαλίς και ο Σεΐχης Αντί",
+   "place": "Λαλίς, Σιντζάρ",
+   "pages": "HOU σ. 96, 185 · GD κεφ. 15 · Encyclopaedia Iranica",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    368,
+    760,
+    792
+   ],
+   "pts": [
+    [
+     "Λαλίς",
+     43.35,
+     36.77
+    ],
+    [
+     "Σιντζάρ",
+     41.87,
+     36.32
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Lalish the whole view.jpg",
+     "caption": "Το Λαλίς, το ιερό κέντρο των Γιαζίντι",
+     "creator": "Ger Al Hamud Ser bahger",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lalish_the_whole_view.jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "14ος αι. – σήμερα",
+   "y": 1350,
+   "t": "Γιαρσάν και οι θρησκείες των Κούρδων",
+   "place": "Κερμανσάχ, Ζάγρος",
+   "pages": "Encyclopaedia Iranica",
+   "regs": [
+    "al",
+    "is"
+   ],
+   "cc": [
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Κερμανσάχ",
+     47.07,
+     34.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Heshilan, a thousand-year-old mirror of nature in the heart of Zagros 14 Mehr.jpg",
+     "caption": "Το τοπίο του Ζάγρου κοντά στο Κερμανσάχ",
+     "creator": "Sara Babaei",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Heshilan,_a_thousand-year-old_mirror_of_nature_in_the_heart_of_Zagros_14_Mehr.jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "6ος αι. π.Χ. – 11ος αι.",
+   "y": -586,
+   "t": "Η Βαβυλώνα και το Ταλμούδ",
+   "place": "Βαβυλωνία (Ιράκ)",
+   "pages": "GD κεφ. 2 · Britannica",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Σούρα",
+     44.28,
+     32.08
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Babylonian Talmud, 1342.jpg",
+     "caption": "Χειρόγραφο του Βαβυλωνιακού Ταλμούδ, 1342",
+     "creator": "Sodabottle",
+     "license": "CC BY-SA 3.0",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Babylonian_Talmud,_1342.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 2,
+   "d": "10ος–12ος αι.",
+   "y": 1170,
+   "t": "Οι Εβραίοι στον κόσμο του Ισλάμ",
+   "place": "Φουστάτ (Κάιρο), Βαγδάτη",
+   "pages": "HOU σ. 117–119 · GD κεφ. 8 · Britannica",
+   "regs": [
+    "ev",
+    "is"
+   ],
+   "cc": [
+    818,
+    368
+   ],
+   "pts": [
+    [
+     "Φουστάτ",
+     31.23,
+     30.01
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ben Ezra Synagogue-1.jpg",
+     "caption": "Η συναγωγή Μπεν Έζρα στο Φουστάτ του Καΐρου",
+     "creator": "Faris knight",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue-1.jpg",
+     "file": "img/s10_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "1492 – 1943",
+   "y": 1492,
+   "t": "Οι Σεφαραδίτες στην Οθωμανική Αυτοκρατορία",
+   "place": "Θεσσαλονίκη, Κωνσταντινούπολη, Σμύρνη",
+   "pages": "GD κεφ. 9 · Britannica",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    792,
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ],
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Vue de Salonique (port de Salonique, Grèce) (vue relative à l'amerrissage d'un aéronef dans la rade) - btv1b69089028.jpg",
+     "caption": "Το λιμάνι της Θεσσαλονίκης, 1915",
+     "creator": "Agence Rol · BnF",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Vue_de_Salonique_(port_de_Salonique,_Grèce)_(vue_relative_à_l'amerrissage_d'un_aéronef_dans_la_rade)_-_btv1b69089028.jpg",
+     "file": "img/s11_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "16ος–20ός αι.",
+   "y": 1600,
+   "t": "Ιράν, Υεμένη, Μαγκρέμπ",
+   "place": "Ισφαχάν, Σαναά, Φες",
+   "pages": "Britannica · Encyclopaedia Iranica",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    364,
+    887,
+    504,
+    12,
+    788
+   ],
+   "pts": [
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ],
+    [
+     "Φες",
+     -4.98,
+     34.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hamadan - Mausoleum of Esther and Mordechai.jpg",
+     "caption": "Ο τάφος που η παράδοση αποδίδει στην Εσθήρ και τον Μαρδοχαίο, Χαμαντάν",
+     "creator": "Philippe Chavin (Simorg)",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hamadan_-_Mausoleum_of_Esther_and_Mordechai.jpg",
+     "file": "img/s12_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1948 – 1970",
+   "y": 1948,
+   "t": "Η μεγάλη έξοδος μετά το 1948",
+   "place": "Βαγδάτη, Τελ Αβίβ",
+   "pages": "GD κεφ. 16–17 · Britannica",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    368,
+    376,
+    818,
+    504,
+    887
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yemenites go to Aden.jpg",
+     "caption": "Εβραίοι της Υεμένης στον δρόμο προς το Άντεν, 1949",
+     "creator": "Zoltan Kluger",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Yemenites_go_to_Aden.jpg",
+     "file": "img/s13_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 3,
+   "d": "451",
+   "y": 451,
+   "t": "Μετά τη Χαλκηδόνα: οι Εκκλησίες χωρίζουν",
+   "place": "Χαλκηδόνα, Αλεξάνδρεια, Αντιόχεια",
+   "pages": "HOU σ. 32, 59–60 · GD κεφ. 2 · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    792,
+    818,
+    760
+   ],
+   "pts": [
+    [
+     "Χαλκηδόνα",
+     29.03,
+     40.99
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Αντιόχεια",
+     36.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Fourth ecumenical council of chalcedon - 1876.jpg",
+     "caption": "Η Σύνοδος της Χαλκηδόνας, πίνακας του Β. Σούρικοφ, 1876",
+     "creator": "Βασίλι Σούρικοφ",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:Fourth_ecumenical_council_of_chalcedon_-_1876.jpg",
+     "file": "img/s14_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 3,
+   "d": "1ος αι. – σήμερα",
+   "y": 640,
+   "t": "Κόπτες: η Εκκλησία της Αιγύπτου",
+   "place": "Αλεξάνδρεια, Ουάντι Νατρούν",
+   "pages": "HOU σ. 32, 96–97, 117 · GD κεφ. 2, 5 · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Ουάντι Νατρούν",
+     30.33,
+     30.32
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Coptic monastery in Wadi El Natrun, Egypt.jpg",
+     "caption": "Κοπτικό μοναστήρι στο Ουάντι Νατρούν",
+     "creator": "The Eloquent Peasant",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Coptic_monastery_in_Wadi_El_Natrun,_Egypt.jpg",
+     "file": "img/s15_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "5ος–14ος αι.",
+   "y": 781,
+   "t": "Η Εκκλησία της Ανατολής: από τη Βαγδάτη ως την Κίνα",
+   "place": "Βαγδάτη, Σιάν",
+   "pages": "HOU σ. 32, 59, 118–119 · GD κεφ. 7–8 · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    368,
+    364,
+    156
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Σιάν",
+     108.94,
+     34.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Xian Stele (detail).jpg",
+     "caption": "Η στήλη της Σιάν, 781 (λεπτομέρεια)",
+     "creator": "Gary Todd",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Xian_Stele_(detail).jpg",
+     "file": "img/s16_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "6ος αι. – σήμερα",
+   "y": 550,
+   "t": "Συροϊακωβίτες και Τουρ Αμπντίν",
+   "place": "Τουρ Αμπντίν, Χαλέπι",
+   "pages": "HOU σ. 97, 187 · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    792,
+    760,
+    368
+   ],
+   "pts": [
+    [
+     "Τουρ Αμπντίν",
+     41.45,
+     37.4
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mor Gabriel Manastırı.jpg",
+     "caption": "Η μονή Μορ Γκαμπριέλ στο Τουρ Αμπντίν",
+     "creator": "Kaya Elifnur 72",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mor_Gabriel_Manastırı.jpg",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "7ος αι. – σήμερα",
+   "y": 1180,
+   "t": "Μαρωνίτες: το Όρος Λίβανος και η Ρώμη",
+   "place": "Όρος Λίβανος, Κοιλάδα Καντίσα",
+   "pages": "HOU σ. 97, 242, 256 · GD κεφ. 10, 13 · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    422
+   ],
+   "pts": [
+    [
+     "Κοιλάδα Καντίσα",
+     35.95,
+     34.24
+    ],
+    [
+     "Μπκερκέ",
+     35.65,
+     33.95
+    ],
+    [
+     "Όρος Λίβανος",
+     35.75,
+     33.85
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Road to the Monastery of Qozhaya, Kadisha-Qadisha Holy Valley, Lebanon.jpg",
+     "caption": "Ο δρόμος προς τη μονή Κοζχάγια στην κοιλάδα Καντίσα",
+     "creator": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Road_to_the_Monastery_of_Qozhaya,_Kadisha-Qadisha_Holy_Valley,_Lebanon.jpg",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 3,
+   "d": "1453 – 1923",
+   "y": 1454,
+   "t": "Οι Ορθόδοξοι: τα Πατριαρχεία της Ανατολής",
+   "place": "Κωνσταντινούπολη, Αντιόχεια, Ιερουσαλήμ, Αλεξάνδρεια",
+   "pages": "HOU σ. 97, 242, 268 · GD κεφ. 9 · ΣΤΑΜ · ec-patr.org",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    792,
+    760,
+    376,
+    818,
+    300
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Church of St. George, Istanbul (August 2010).jpg",
+     "caption": "Ο πατριαρχικός ναός του Αγίου Γεωργίου στο Φανάρι",
+     "creator": "Klearchos Kapoutsis",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Church_of_St._George,_Istanbul_(August_2010).jpg",
+     "file": "img/s19_1.jpg"
+    },
+    {
+     "commons": "Ecumenical Patriarchate of Constantinople.JPG",
+     "caption": "Το Οικουμενικό Πατριαρχείο στο Φανάρι, 2012",
+     "creator": "Φιλίπ Ρομάνσκι",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ecumenical_Patriarchate_of_Constantinople.JPG",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/ellinotourkika/img/s22_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 3,
+   "d": "11ος αι. – 1923",
+   "y": 1700,
+   "t": "Ρωμιοί της Μικράς Ασίας: Καππαδοκία, Καραμανλήδες, Πόντος",
+   "place": "Καισάρεια, Σινασός, Τραπεζούντα",
+   "pages": "Vryonis, The Decline of Medieval Hellenism in Asia Minor · Dawkins, Modern Greek in Asia Minor (1916) · Balta, μελέτες για τα καραμανλίδικα · ΣΤΑΜ",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Καισάρεια",
+     35.49,
+     38.73
+    ],
+    [
+     "Σινασός",
+     34.98,
+     38.54
+    ],
+    [
+     "Τραπεζούντα",
+     39.72,
+     41.0
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Konstantinos ve Eleni Kilisesi (Mustafapaşa) Sütun Başlığı.jpg",
+     "caption": "Κιονόκρανο στον ναό των Αγίων Κωνσταντίνου και Ελένης στη Σινασό (Μουσταφαπασά)",
+     "creator": "Gözde Kuzu Dinçbaş",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Konstantinos_ve_Eleni_Kilisesi_(Mustafapaşa)_Sütun_Başlığı.jpg",
+     "file": "img/s20_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 3,
+   "d": "301 – σήμερα",
+   "y": 301,
+   "t": "Η Αρμενική Εκκλησία",
+   "place": "Εντσμιατζίν, Ανί, Κωνσταντινούπολη",
+   "pages": "HOU σ. 216, 236, 242 · GD κεφ. 2, 9 · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    51,
+    792,
+    422
+   ],
+   "pts": [
+    [
+     "Εντσμιατζίν",
+     44.29,
+     40.16
+    ],
+    [
+     "Ανί",
+     43.57,
+     40.51
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Echmiadzin-cathedral.jpg",
+     "caption": "Ο καθεδρικός ναός του Εντσμιατζίν",
+     "creator": "Heretiq",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Echmiadzin-cathedral.jpg",
+     "file": "img/s21_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 4,
+   "d": "657",
+   "y": 657,
+   "t": "Σίφφιν και οι Χαριτζίτες",
+   "place": "Σίφφιν, Κούφα",
+   "pages": "HOU σ. 23, 45 · GD κεφ. 5 · TAU",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    760,
+    368
+   ],
+   "pts": [
+    [
+     "Σίφφιν",
+     38.88,
+     35.95
+    ],
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "ISS056-E-5971 - View of Syria - upper Euphrates in Syria and Turkey - reservoirs - side river Belich - Ar-Raqqa - Aleppo - wetlands (cropped).jpg",
+     "caption": "Ο άνω Ευφράτης από τον Διεθνή Διαστημικό Σταθμό· στην περιοχή του Σίφφιν",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:ISS056-E-5971_-_View_of_Syria_-_upper_Euphrates_in_Syria_and_Turkey_-_reservoirs_-_side_river_Belich_-_Ar-Raqqa_-_Aleppo_-_wetlands_(cropped).jpg",
+     "file": "img/s22_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "8ος αι. – σήμερα",
+   "y": 750,
+   "t": "Οι Ιμπαντί: Ομάν, Μζαμπ, Τζέρμπα",
+   "place": "Ομάν, Γκαρνταΐα, Τζέρμπα, Ζανζιβάρη",
+   "pages": "HOU σ. 45–46, 96, 138, 243, 319 · Encyclopaedia of Islam",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    512,
+    12,
+    788,
+    434,
+    834
+   ],
+   "pts": [
+    [
+     "Μασκάτ",
+     58.41,
+     23.59
+    ],
+    [
+     "Γκαρνταΐα",
+     3.67,
+     32.49
+    ],
+    [
+     "Τζέρμπα",
+     10.86,
+     33.81
+    ],
+    [
+     "Ζανζιβάρη",
+     39.2,
+     -6.16
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mzab Ghardaïa.jpg",
+     "caption": "Η Γκαρνταΐα στην κοιλάδα του Μζαμπ",
+     "creator": "PhR61",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mzab_Ghardaïa.jpg",
+     "file": "img/s23_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 5,
+   "d": "680",
+   "y": 680,
+   "t": "Κερμπαλά και η γέννηση του σιισμού",
+   "place": "Κερμπαλά",
+   "pages": "HOU σ. 23–24, 45 · GD κεφ. 5 · TAU",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Κερμπαλά",
+     44.02,
+     32.62
+    ],
+    [
+     "Κούφα",
+     44.4,
+     32.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Imam Husayn Shrine 1850.jpg",
+     "caption": "Το ιερό του ιμάμη Χουσεΐν στην Κερμπαλά, 1850",
+     "creator": "Robert Clive",
+     "license": "Κοινό κτήμα",
+     "kind": "σχέδιο",
+     "url": "https://commons.wikimedia.org/wiki/File:Imam_Husayn_Shrine_1850.jpg",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 5,
+   "d": "8ος–11ος αι.",
+   "y": 900,
+   "t": "Το σουνιτικό Ισλάμ",
+   "place": "Μεδίνα, Βαγδάτη",
+   "pages": "HOU σ. 63–69 · GD κεφ. 8",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    682,
+    368
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Medina Grab des Propheten.JPG",
+     "caption": "Το τέμενος του Προφήτη στη Μεδίνα, χαλκογραφία του 19ου αιώνα",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χαλκογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Medina_Grab_des_Propheten.JPG",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/politiko_islam/img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 5,
+   "d": "9ος αι. – σήμερα",
+   "y": 874,
+   "t": "Οι Δωδεκάτοι: ιμάμηδες, Νατζάφ, Κομ",
+   "place": "Νατζάφ, Κερμπαλά, Κομ",
+   "pages": "HOU σ. 45–46, 181, 256 · GD κεφ. 7, 9",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    368,
+    364,
+    422,
+    48
+   ],
+   "pts": [
+    [
+     "Νατζάφ",
+     44.32,
+     32.0
+    ],
+    [
+     "Κερμπαλά",
+     44.02,
+     32.62
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Meshed ali usnavy (PD).jpg",
+     "caption": "Το ιερό του Αλή στη Νατζάφ",
+     "creator": "U.S. Navy",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Meshed_ali_usnavy_(PD).jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 5,
+   "d": "897 – σήμερα",
+   "y": 897,
+   "t": "Οι Ζαϊδίτες της Υεμένης",
+   "place": "Σάαντα, Σαναά",
+   "pages": "HOU σ. 23–24, 45–46, 228, 319, 427 · GD κεφ. 7, 14",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    887
+   ],
+   "pts": [
+    [
+     "Σάαντα",
+     43.76,
+     16.94
+    ],
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mountains of Razeh (9730066571).jpg",
+     "caption": "Τα βουνά της βόρειας Υεμένης, κοντά στη Σάαντα",
+     "creator": "Julien Harneis",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mountains_of_Razeh_(9730066571).jpg",
+     "file": "img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 5,
+   "d": "765 – σήμερα",
+   "y": 909,
+   "t": "Οι Ισμαηλίτες: Φατιμίδες, Αλαμούτ, Αγά Χαν",
+   "place": "Κάιρο, Αλαμούτ",
+   "pages": "HOU σ. 24, 46, 63, 84, 184 · GD κεφ. 7",
+   "regs": [
+    "is"
+   ],
+   "cc": [
+    818,
+    364,
+    760
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλαμούτ",
+     50.59,
+     36.44
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Karoleen Eckerbert - Al-Hakim Mosque Cairo Egypt 2012 03.JPG",
+     "caption": "Το τέμενος του αλ-Χακίμ, του Φατιμίδη χαλίφη, στο Κάιρο",
+     "creator": "Jinxey",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Karoleen_Eckerbert_-_Al-Hakim_Mosque_Cairo_Egypt_2012_03.JPG",
+     "file": "img/s28_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 6,
+   "d": "11ος αι. – σήμερα",
+   "y": 1017,
+   "t": "Δρούζοι",
+   "place": "Όρος Λίβανος, Τζεμπέλ αλ-Αράμπ, Γαλιλαία",
+   "pages": "HOU σ. 96, 185–186, 277, 445–448 · GD κεφ. 7, 13, 15",
+   "regs": [
+    "al",
+    "is"
+   ],
+   "cc": [
+    422,
+    760,
+    376
+   ],
+   "pts": [
+    [
+     "Όρος Λίβανος",
+     35.75,
+     33.85
+    ],
+    [
+     "Σουέιντα",
+     36.57,
+     32.71
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Deir el qamar square.jpg",
+     "caption": "Η πλατεία του Ντέιρ αλ-Καμάρ, παλιάς έδρας των εμίρηδων",
+     "creator": "Elie plus",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Deir_el_qamar_square.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/levante/img/s02_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 6,
+   "d": "9ος αι. – σήμερα",
+   "y": 860,
+   "t": "Αλαουίτες",
+   "place": "Λαττάκεια, βουνά των Αλαουιτών",
+   "pages": "HOU σ. 86, 185–186, 245, 420, 452 · GD κεφ. 13, 15, 17",
+   "regs": [
+    "is",
+    "al"
+   ],
+   "cc": [
+    760,
+    792
+   ],
+   "pts": [
+    [
+     "Λαττάκεια",
+     35.78,
+     35.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mountain landscape in the countryside of Latakia Governorate, Syria.jpg",
+     "caption": "Τα βουνά πάνω από τη Λαττάκεια",
+     "creator": "Abd Alsattar Ardati",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mountain_landscape_in_the_countryside_of_Latakia_Governorate,_Syria.jpg",
+     "file": "img/s30_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 6,
+   "d": "13ος αι. – σήμερα",
+   "y": 1501,
+   "t": "Αλεβίτες, Κιζιλμπάς, Μπεκτασήδες",
+   "place": "Χατζή Μπεκτάς, Ανατολία",
+   "pages": "HOU σ. 194 · GD κεφ. 9 · Britannica",
+   "regs": [
+    "is",
+    "al"
+   ],
+   "cc": [
+    792,
+    8
+   ],
+   "pts": [
+    [
+     "Χατζή Μπεκτάς",
+     34.56,
+     38.94
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hacibektas-02-superchango.jpg",
+     "caption": "Το συγκρότημα του Χατζή Μπεκτάς στην Ανατολία",
+     "creator": "Maarten from Netherlands",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hacibektas-02-superchango.jpg",
+     "file": "img/s31_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 6,
+   "d": "1844 – σήμερα",
+   "y": 1844,
+   "t": "Από τον Μπαμπ στον Μπαχαουλλάχ: η θρησκεία Μπαχάι",
+   "place": "Σιράζ, Άκρα, Χάιφα",
+   "pages": "GD κεφ. 11 · Encyclopaedia Iranica · bahai.org",
+   "regs": [
+    "al"
+   ],
+   "cc": [
+    364,
+    376
+   ],
+   "pts": [
+    [
+     "Σιράζ",
+     52.53,
+     29.59
+    ],
+    [
+     "Άκρα",
+     35.07,
+     32.93
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bahai Garden in Haifa Israel.jpg",
+     "caption": "Οι κήποι των Μπαχάι στο όρος Κάρμηλος, Χάιφα",
+     "creator": "Dani Lavi",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bahai_Garden_in_Haifa_Israel.jpg",
+     "file": "img/s32_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 7,
+   "d": "1839 – 1876",
+   "y": 1856,
+   "t": "Τανζιμάτ: ισότητα και αντιδράσεις",
+   "place": "Κωνσταντινούπολη, Δαμασκός",
+   "pages": "HOU σ. 268, 276–277 · GD κεφ. 11 · ΣΤΑΜ",
+   "regs": [
+    "xr",
+    "is",
+    "ev"
+   ],
+   "cc": [
+    792,
+    760
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "C. Bertrand - Dolmabahce Palace on the Bosphorus in Constantinople (ca. 1850 51.5 MP engraving, Polona G.13890-I).jpg",
+     "caption": "Το παλάτι Ντολμάμπαχτσε στον Βόσπορο, περ. 1850",
+     "creator": "C. Bertrand",
+     "license": "Κοινό κτήμα",
+     "kind": "χαλκογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:C._Bertrand_-_Dolmabahce_Palace_on_the_Bosphorus_in_Constantinople_(ca._1850_51.5_MP_engraving,_Polona_G.13890-I).jpg",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 7,
+   "d": "1860 – 1915",
+   "y": 1861,
+   "t": "Λίβανος 1860 και το Μουτεσαριφάτο",
+   "place": "Όρος Λίβανος, Ντέιρ αλ-Καμάρ",
+   "pages": "HOU σ. 277 · GD κεφ. 10–11",
+   "regs": [
+    "xr",
+    "al"
+   ],
+   "cc": [
+    422
+   ],
+   "pts": [
+    [
+     "Ντέιρ αλ-Καμάρ",
+     35.56,
+     33.7
+    ],
+    [
+     "Όρος Λίβανος",
+     35.75,
+     33.85
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Courtyard at Beiteddine Palace - 2009.jpg",
+     "caption": "Η αυλή του παλατιού του Μπέιτ ελ-Ντιν, έδρας των εμίρηδων του Λιβάνου",
+     "creator": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Beiteddine_Palace_-_2009.jpg",
+     "file": "img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 7,
+   "d": "1914 – 1918",
+   "y": 1915,
+   "t": "Ο Α΄ Παγκόσμιος Πόλεμος και οι χριστιανικοί πληθυσμοί",
+   "place": "Ανατολική Ανατολία, Πόντος",
+   "pages": "GD κεφ. 12–13 · Encyclopaedia Iranica · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Βαν",
+     43.38,
+     38.5
+    ],
+    [
+     "Τραπεζούντα",
+     39.72,
+     41.0
+    ],
+    [
+     "Τουρ Αμπντίν",
+     41.45,
+     37.4
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Lake Van and cathedral of the Holy Cross.jpg",
+     "caption": "Ο αρμενικός ναός του Τιμίου Σταυρού στο Αχταμάρ της λίμνης Βαν",
+     "creator": "Armenak Margarian",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+     "file": "img/s35_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 7,
+   "d": "1923",
+   "y": 1923,
+   "t": "Λωζάνη 1923: η ανταλλαγή των πληθυσμών",
+   "place": "Λωζάνη, Σμύρνη",
+   "pages": "GD κεφ. 13–14 · ΣΤΑΜ · Συνθήκη της Λωζάνης",
+   "regs": [
+    "xr",
+    "is"
+   ],
+   "cc": [
+    792,
+    300
+   ],
+   "pts": [
+    [
+     "Λωζάνη",
+     6.63,
+     46.52
+    ],
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Treaty of Lausanne 1923 (Greek).jpg",
+     "caption": "Η ελληνική έκδοση των πράξεων της Λωζάνης, 1923",
+     "creator": "Υπουργείο Εξωτερικών της Ελλάδας",
+     "license": "Κοινό κτήμα",
+     "kind": "έντυπο",
+     "url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Lausanne_1923_(Greek).jpg",
+     "file": "img/s36_1.jpg"
+    },
+    {
+     "commons": "Conférence de Lausanne - Ouchy, vue générale de la salle - btv1b9053952f.jpg",
+     "caption": "Η αίθουσα της Συνδιάσκεψης στο Ουσί της Λωζάννης, 1922",
+     "creator": "Agence Meurisse (BnF)",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_Lausanne_-_Ouchy%2C_vue_g%C3%A9n%C3%A9rale_de_la_salle_-_btv1b9053952f.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/ellinotourkika/img/s02_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 8,
+   "d": "1943 – σήμερα",
+   "y": 1943,
+   "t": "Λίβανος: το Εθνικό Σύμφωνο",
+   "place": "Βηρυτός",
+   "pages": "GD κεφ. 15, 17 · Britannica",
+   "regs": [
+    "xr",
+    "is",
+    "al"
+   ],
+   "cc": [
+    422
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "BeirutParliament.jpg",
+     "caption": "Το κοινοβούλιο του Λιβάνου στη Βηρυτό",
+     "creator": "Heretiq",
+     "license": "CC BY-SA 2.5",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:BeirutParliament.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e16/img/b24.jpg"
+    },
+    {
+     "commons": "Aerial panoramic view of Beirut) - Bonfils LCCN2004668095.jpg",
+     "caption": "Πανόραμα της Βηρυτού, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_panoramic_view_of_Beirut)_-_Bonfils_LCCN2004668095.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e09/img/b04_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 8,
+   "d": "2003 – 2024",
+   "y": 2003,
+   "t": "Ιράκ και Συρία μετά το 2003 και το 2011",
+   "place": "Βαγδάτη, Μοσούλη, Χαλέπι",
+   "pages": "GD κεφ. 21 · εκθέσεις ΟΗΕ · ειδησεογραφία",
+   "regs": [
+    "xr",
+    "is",
+    "al"
+   ],
+   "cc": [
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mosul - Iraq.jpg",
+     "caption": "Η Μοσούλη",
+     "creator": "museebfoto",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosul_-_Iraq.jpg",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/img/b30.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 8,
+   "d": "2014 – 2017",
+   "y": 2014,
+   "t": "2014: Σιντζάρ, Μοσούλη και η πεδιάδα της Νινευή",
+   "place": "Σιντζάρ, Μοσούλη",
+   "pages": "Επιτροπή Έρευνας του ΟΗΕ για τη Συρία (2016) · UNITAD (2021) · ειδησεογραφία",
+   "regs": [
+    "al",
+    "xr"
+   ],
+   "cc": [
+    368
+   ],
+   "pts": [
+    [
+     "Σιντζάρ",
+     41.87,
+     36.32
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Πεδιάδα της Νινευή",
+     43.35,
+     36.45
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sinjar ISS011-E-10554.jpg",
+     "caption": "Το όρος Σιντζάρ από τον Διεθνή Διαστημικό Σταθμό",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Sinjar_ISS011-E-10554.jpg",
+     "file": "img/s39_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s40",
+   "n": 40,
+   "ch": 8,
+   "d": "20ός–21ος αι.",
+   "y": 1990,
+   "t": "Οι χριστιανοί της Μέσης Ανατολής σήμερα",
+   "place": "Κάιρο, Βηρυτός, Ερμπίλ",
+   "pages": "Britannica · εκθέσεις διεθνών οργανισμών · ειδησεογραφία",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    818,
+    422,
+    368,
+    760,
+    400,
+    376
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Ερμπίλ",
+     44.01,
+     36.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Coptic Orthodox Cathedral, Abbasyia, Cairo.JPG",
+     "caption": "Ο κοπτικός καθεδρικός ναός του Αγίου Μάρκου στην Αμπασίγια του Καΐρου",
+     "creator": "Ashashyou",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Coptic_Orthodox_Cathedral,_Abbasyia,_Cairo.JPG",
+     "file": "img/s40_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s41",
+   "n": 41,
+   "ch": 8,
+   "d": "1923 – σήμερα",
+   "y": 1971,
+   "t": "Το Φανάρι σήμερα: Πόλη, Ίμβρος, Χάλκη, Σουμελά",
+   "place": "Κωνσταντινούπολη, Ίμβρος, Παναγία Σουμελά",
+   "pages": "ec-patr.org · Α. Αλεξανδρής, «Το κλείσιμο της Θεολογικής Σχολής Χάλκης», Καθημερινή, 11/03/2019 · ειδησεογραφία",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ],
+    [
+     "Ίμβρος",
+     25.85,
+     40.17
+    ],
+    [
+     "Παναγία Σουμελά",
+     39.66,
+     40.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Halki seminary (cropped).jpg",
+     "caption": "Η Θεολογική Σχολή της Χάλκης",
+     "creator": "Darwinek",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Halki_seminary_(cropped).jpg",
+     "file": "img/s41_1.jpg"
+    },
+    {
+     "commons": "Ecumenical Patriarchate of Constantinople.JPG",
+     "caption": "Το Οικουμενικό Πατριαρχείο στο Φανάρι, 2012",
+     "creator": "Φιλίπ Ρομάνσκι",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ecumenical_Patriarchate_of_Constantinople.JPG",
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/ellinotourkika/img/s22_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s42",
+   "n": 42,
+   "ch": 8,
+   "d": "19ος αι. – σήμερα",
+   "y": 1956,
+   "t": "Αλεξάνδρεια: το Πατριαρχείο και οι Έλληνες της Αιγύπτου",
+   "place": "Αλεξάνδρεια, Κάιρο, Σινά",
+   "pages": "Britannica · patriarchateofalexandria.com · UNESCO",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Μονή Αγίας Αικατερίνης",
+     33.98,
+     28.56
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Katharinenkloster Sinai BW 2.jpg",
+     "caption": "Η Μονή της Αγίας Αικατερίνης στο Σινά",
+     "creator": "Berthold Werner",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg",
+     "file": "img/s42_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s43",
+   "n": 43,
+   "ch": 8,
+   "d": "19ος αι. – σήμερα",
+   "y": 1899,
+   "t": "Αντιόχεια και Ιεροσόλυμα: οι Ρουμ της Ανατολής",
+   "place": "Δαμασκός, Ιερουσαλήμ",
+   "pages": "Britannica · antiochpatriarchate.org · jerusalem-patriarchate.info",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    760,
+    422,
+    376,
+    275,
+    400
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Αντιόχεια",
+     36.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "ISR-2013-Jerusalem-Holy Sepulchre-dome.jpg",
+     "caption": "Ο τρούλος του Ναού της Αναστάσεως στην Ιερουσαλήμ",
+     "creator": "Godot13",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:ISR-2013-Jerusalem-Holy_Sepulchre-dome.jpg",
+     "file": "img/s43_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s44",
+   "n": 44,
+   "ch": 9,
+   "d": "σήμερα",
+   "y": 2026,
+   "t": "Ζωντανό μωσαϊκό",
+   "place": "Μέση Ανατολή",
+   "pages": "σύνθεση",
+   "regs": [
+    "al",
+    "is",
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    376,
+    275,
+    368,
+    818,
+    760,
+    422,
+    364,
+    792
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.95,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "General view, Jerusalem, Holy Land-LCCN2002724996.jpg",
+     "caption": "Γενική άποψη της Ιερουσαλήμ, περ. 1890–1900",
+     "creator": "Photoglob · Βιβλιοθήκη του Κογκρέσου",
+     "license": "Κοινό κτήμα",
+     "kind": "επιχρωματισμένη φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:General_view,_Jerusalem,_Holy_Land-LCCN2002724996.jpg",
+     "file": "img/s44_1.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "A. Hourani, A History of the Arab Peoples, με επίμετρο του M. Ruthven, Belknap Press of Harvard University Press, 2002",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview Press, 2010",
+  "«Arab-Islamic History: From Tribes to Empires», Πανεπιστήμιο του Τελ Αβίβ (edX)",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος",
+  "Encyclopaedia Iranica (Zoroastrianism, Parsis, Mandaeans, Yazidis, Ahl-e Haqq, Bahai Faith) · Encyclopaedia Britannica · Encyclopaedia of Islam",
+  "Sp. Vryonis, The Decline of Medieval Hellenism in Asia Minor, University of California Press, 1971 · R. M. Dawkins, Modern Greek in Asia Minor, Cambridge University Press, 1916 · μελέτες της Ε. Μπαλτά για τα καραμανλίδικα",
+  "Συνθήκη και Σύμβαση της Λωζάνης (1923) · Επιτροπή Έρευνας του ΟΗΕ για τη Συρία, «They came to destroy» (2016) · UNITAD (2021)",
+  "Ιστότοποι: Οικουμενικό Πατριαρχείο (ec-patr.org), Πατριαρχεία Αλεξανδρείας, Αντιοχείας, Ιεροσολύμων, Παγκόσμιο Κέντρο Μπαχάι (bahai.org) · Α. Αλεξανδρής, «Το κλείσιμο της Θεολογικής Σχολής Χάλκης», Καθημερινή, 11/03/2019 · ειδησεογραφία"
+ ],
+ "music": {
+  "start": "echobrainz_624218.mp3",
+  "ch": [
+   "echobrainz_624218.mp3",
+   "echobrainz_626081.mp3",
+   "echobrainz_637050.mp3",
+   "echobrainz_624236.mp3",
+   "ikoliks_391974.mp3",
+   "echobrainz_626081.mp3",
+   "echobrainz_624236.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_648414.mp3",
+   "echobrainz_624218.mp3"
+  ],
+  "end": "echobrainz_624218.mp3",
+  "quiet": [
+   "s35",
+   "s38",
+   "s39"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 624218, 637050, 626081, 624236 (echobrainz) · 391974, 400916, 648414 (ikoliks_aj)"
+  ]
+ }
+}
