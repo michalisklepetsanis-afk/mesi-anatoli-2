@@ -1,1 +1,158 @@
-[]
+[
+ {
+  "film": "irak_mesopotamia",
+  "t0": 180,
+  "t1": 194,
+  "out": "video/kahn_kazimigia_1927.mp4"
+ },
+ {
+  "film": "irak_mesopotamia",
+  "t0": 264,
+  "t1": 276,
+  "out": "video/kahn_kerbala_1927.mp4"
+ },
+ {
+  "film": "irak_mesopotamia",
+  "t0": 448,
+  "t1": 462,
+  "out": "video/kahn_koufa_1927.mp4"
+ },
+ {
+  "film": "irak_mesopotamia",
+  "t0": 808,
+  "t1": 822,
+  "out": "video/kahn_tigris_voubalia_1927.mp4"
+ },
+ {
+  "film": "irak_mesopotamia",
+  "t0": 620,
+  "t1": 630,
+  "out": "video/kahn_balawat_1927.mp4"
+ },
+ {
+  "film": "irak_1951",
+  "t0": 158,
+  "t1": 172,
+  "out": "video/irak1951_karavani.mp4"
+ },
+ {
+  "film": "irak_1951",
+  "t0": 736,
+  "t1": 750,
+  "out": "video/irak1951_orgoma.mp4"
+ },
+ {
+  "film": "irak_1951",
+  "t0": 1004,
+  "t1": 1018,
+  "out": "video/irak1951_porthmeio.mp4"
+ },
+ {
+  "film": "irak_1951",
+  "t0": 1168,
+  "t1": 1184,
+  "out": "video/irak1951_kourdiko_xorio.mp4"
+ },
+ {
+  "film": "irak_1951",
+  "t0": 1342,
+  "t1": 1358,
+  "out": "video/irak1951_kopadia_xioni.mp4"
+ },
+ {
+  "film": "koin_hebron1913",
+  "t0": 58,
+  "t1": 70,
+  "out": "video/hevron1913_haram.mp4"
+ },
+ {
+  "film": "koin_hebron1913",
+  "t0": 94,
+  "t1": 104,
+  "out": "video/hevron1913_proseuxi.mp4"
+ },
+ {
+  "film": "giazinti_kourdistan",
+  "t0": 30,
+  "t1": 39,
+  "out": "video/lalis_kandilia_2014.mp4"
+ },
+ {
+  "film": "giazinti_paon",
+  "t0": 602,
+  "t1": 616,
+  "out": "video/giazinti_kawwal.mp4"
+ },
+ {
+  "film": "et_thraki1922",
+  "t0": 280,
+  "t1": 294,
+  "out": "video/thraki1922_prosfyges.mp4"
+ },
+ {
+  "film": "soufi_istanbul",
+  "t0": 115,
+  "t1": 129,
+  "out": "video/mevlevi_sema.mp4"
+ },
+ {
+  "film": "soufi_istanbul",
+  "t0": 35,
+  "t1": 45,
+  "out": "video/mevlevi_ney.mp4"
+ },
+ {
+  "film": "soufi_kourdoi",
+  "t0": 16,
+  "t1": 30,
+  "out": "video/kadiri_zikr_kourdistan.mp4"
+ },
+ {
+  "film": "meion_ahidous",
+  "t0": 48,
+  "t1": 60,
+  "out": "video/ahidous_2023.mp4"
+ },
+ {
+  "film": "meion_armenioi",
+  "t0": 56,
+  "t1": 66,
+  "out": "video/armenioi_ethelontes_1919.mp4"
+ },
+ {
+  "film": "et_s01",
+  "t0": 10,
+  "t1": 24,
+  "out": "video/galatas_1922.mp4"
+ },
+ {
+  "film": "et_s07",
+  "t0": 84,
+  "t1": 95,
+  "out": "video/ataturk_agroktima_1930.mp4"
+ },
+ {
+  "film": "et_s37d",
+  "t0": 72,
+  "t1": 88,
+  "out": "video/anitkabir_1999.mp4"
+ },
+ {
+  "film": "et_s40b",
+  "t0": 36,
+  "t1": 44,
+  "out": "video/syntagma_ee_2004.mp4"
+ },
+ {
+  "film": "et_s47a",
+  "t0": 84,
+  "t1": 100,
+  "out": "video/varosia_2022.mp4"
+ },
+ {
+  "film": "et_s47b",
+  "t0": 88,
+  "t1": 102,
+  "out": "video/pyla_2022.mp4"
+ }
+]
