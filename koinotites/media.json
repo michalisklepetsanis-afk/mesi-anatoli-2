@@ -1872,7 +1872,17 @@
      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/img/b30.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/video/arx_e18_b01a.mp4",
+     "caption": "Ιρακινοί στους δρόμους της Βαγδάτης, 09/04/2003",
+     "creator": "Mike Scotti (USMC)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s39",
@@ -2121,7 +2131,25 @@
      "file": "img/s43_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e10/video/arx_e10_b08.mp4",
+     "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, Απρίλιος 1897",
+     "creator": "Alexandre Promio (Lumière)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e10/video/e10_b11_1.mp4",
+     "caption": "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ",
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s44",
