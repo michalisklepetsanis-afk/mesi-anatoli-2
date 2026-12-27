@@ -172,7 +172,17 @@
      "file": "img/s01_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/hevron1913_haram.mp4",
+     "caption": "Το Σπήλαιο των Πατριαρχών (Χαράμ αλ-Ιμπραχίμι) στη Χεβρώνα, 1913",
+     "creator": "Noah Sokolovsky («The Life of the Jews in Palestine»)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
   },
   {
    "id": "s02",
@@ -439,7 +449,17 @@
      "file": "img/s07_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/lalis_kandilia_2014.mp4",
+     "caption": "Λυχνάρια στο Λαλίς, το ιερό των Γιαζίντι, 2014",
+     "creator": "Voice of America",
+     "license": "Κοινό κτήμα",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 9.0
+    }
+   ]
   },
   {
    "id": "s08",
@@ -608,7 +628,17 @@
      "file": "img/s11_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/hevron1913_proseuxi.mp4",
+     "caption": "Εβραίοι προσεύχονται κοντά στο Σπήλαιο των Πατριαρχών, Χεβρώνα, 1913",
+     "creator": "Noah Sokolovsky («The Life of the Jews in Palestine»)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s12",
@@ -1235,7 +1265,17 @@
      "file": "img/s24_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kahn_kerbala_1927.mp4",
+     "caption": "Ο δρόμος προς το ιερό της Κερμπαλά, 1927",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
   },
   {
    "id": "s25",
@@ -1776,7 +1816,17 @@
      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/ellinotourkika/img/s02_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/thraki1922_prosfyges.mp4",
+     "caption": "Πρόσφυγες με τα υπάρχοντά τους στην Ανατολική Θράκη, Νοέμβριος 1922",
+     "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s37",
