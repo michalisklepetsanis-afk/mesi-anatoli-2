@@ -1371,7 +1371,17 @@
      "file": "img/s27_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kadiri_zikr_kourdistan.mp4",
+     "caption": "Ζικρ δερβίσηδων Καντιρί στο Κουρδιστάν, 2019",
+     "creator": "Mohammed Sardar",
+     "license": "CC BY-SA 4.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s28",
@@ -1419,7 +1429,17 @@
      "file": "img/s28_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/mevlevi_ney.mp4",
+     "caption": "Το νέι στη σεμά των Μεβλεβήδων, Κωνσταντινούπολη, 2010",
+     "creator": "Kamil Pınarcı",
+     "license": "CC BY-SA 3.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s29",
@@ -1619,7 +1639,17 @@
      "file": "img/s32_2.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/mevlevi_sema.mp4",
+     "caption": "Σεμά των Μεβλεβήδων στην Κωνσταντινούπολη, 2010",
+     "creator": "Kamil Pınarcı",
+     "license": "CC BY-SA 3.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s33",
