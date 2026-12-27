@@ -731,7 +731,17 @@
      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e11/img/b02.png"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e10/video/arx_e10_b31.mp4",
+     "caption": "Οθωμανική παρέλαση στη Βαγδάτη (χρωματισμένο αντίγραφο), 1912",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
   },
   {
    "id": "s15",
@@ -860,7 +870,16 @@
      "file": "img/s16_2.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e11/video/e11_b19_1.mp4",
+     "caption": "Η παλιά Βαγδάτη από ψηλά, 1920–1934",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1920–1934 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s17",
@@ -909,7 +928,26 @@
      "file": "img/s17_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e11/video/arx_e11_b12.mp4",
+     "caption": "Ο εμίρης Φεϊσάλ στη Δαμασκό (χρωματισμένο αντίγραφο), 1919",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e12/video/arx_e12_b10a.mp4",
+     "caption": "Η Βαγδάτη από τον Τίγρη, 1922",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
   },
   {
    "id": "s18",
@@ -1007,7 +1045,17 @@
      "file": "img/s19_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e12/video/arx_e12_b10b.mp4",
+     "caption": "Δρόμος της Βαγδάτης, 01/04/1924",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s20",
@@ -1107,7 +1155,17 @@
      "file": "img/s21_2.png"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e13/video/arx_e13_b24.mp4",
+     "caption": "Σύνοδος του Συμφώνου της Βαγδάτης (Universal Newsreel), 30/01/1958",
+     "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s22",
@@ -1264,7 +1322,17 @@
      "file": "img/s24_1.png"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e14/video/arx_e14_b01.mp4",
+     "caption": "Στρατιωτική παρέλαση για την επέτειο της επανάστασης στη Βαγδάτη, 14/07/1959",
+     "creator": "Department of Defense",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
   },
   {
    "id": "s25",
@@ -1546,7 +1614,17 @@
      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e16/img/b27_2.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e16/video/arx_e16_b27.mp4",
+     "caption": "Το καταδρομικό USS Valley Forge στον Κόλπο, 14/12/1990",
+     "creator": "Charlie Greene",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s31",
@@ -1708,7 +1786,17 @@
      "file": "img/s33_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e18/video/arx_e18_b01a.mp4",
+     "caption": "Ιρακινοί στους δρόμους της Βαγδάτης, 09/04/2003",
+     "creator": "Mike Scotti (USMC)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s34",
