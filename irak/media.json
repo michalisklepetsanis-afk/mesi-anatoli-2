@@ -204,7 +204,17 @@
      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/iran/img/s03_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kahn_koufa_1927.mp4",
+     "caption": "Βάρκες στον Ευφράτη στην Κούφα, 1927",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s03",
@@ -590,7 +600,17 @@
      "file": "img/s11_3.png"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kahn_kerbala_1927.mp4",
+     "caption": "Ο δρόμος προς το ιερό της Κερμπαλά, 1927",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
   },
   {
    "id": "s12",
@@ -673,7 +693,17 @@
      "file": "img/s13_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/irak1951_orgoma.mp4",
+     "caption": "Όργωμα με ζώα, Ιράκ, 1951",
+     "creator": "National Archives των ΗΠΑ (ταινία «Iraq», 1951)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s14",
@@ -740,6 +770,14 @@
      "note": "Αρχειακό φιλμ εποχής",
      "arx": 1,
      "dur": 16.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_vasora_1915.mp4",
+     "caption": "Η Βασόρα από τον Σατ αλ-Αράμπ, 1915",
+     "creator": "Έντυπο εποχής",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+     "dur": 8.0
     }
    ]
   },
@@ -1160,6 +1198,15 @@
      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli/tainies/e13/video/arx_e13_b24.mp4",
      "caption": "Σύνοδος του Συμφώνου της Βαγδάτης (Universal Newsreel), 30/01/1958",
      "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/irak1951_karavani.mp4",
+     "caption": "Καραβάνι σε χωματόδρομο, Ιράκ, 1951",
+     "creator": "National Archives των ΗΠΑ (ταινία «Iraq», 1951)",
      "license": "Κοινό κτήμα",
      "note": "Αρχειακό φιλμ εποχής",
      "arx": 1,
@@ -2289,7 +2336,17 @@
      "file": "img/s32_2.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kahn_tigris_voubalia_1927.mp4",
+     "caption": "Βουβάλια διασχίζουν τον Τίγρη, 1927",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s44",
@@ -2334,7 +2391,17 @@
      "file": "img/s07_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/kahn_kazimigia_1927.mp4",
+     "caption": "Πύλη ιερού στη Βαγδάτη, 1927",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   }
  ],
  "sources": [
