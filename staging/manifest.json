@@ -1,18 +1,5 @@
 {
- "ellinotourkika__media.json": "ellinotourkika/media.json",
- "iran__media.json": "iran/media.json",
- "levante__media.json": "levante/media.json",
- "palaistini__media.json": "palaistini/media.json",
  "tainies__e10__media.json": "tainies/e10/media.json",
- "tainies__e11__media.json": "tainies/e11/media.json",
- "tainies__e14__media.json": "tainies/e14/media.json",
  "tainies__perioxes__ana__media.json": "tainies/perioxes/ana/media.json",
- "tainies__perioxes__ara__media.json": "tainies/perioxes/ara/media.json",
- "tainies__perioxes__bal__media.json": "tainies/perioxes/bal/media.json",
- "tainies__perioxes__egy__media.json": "tainies/perioxes/egy/media.json",
- "tainies__perioxes__irn__media.json": "tainies/perioxes/irn/media.json",
- "tainies__perioxes__irq__media.json": "tainies/perioxes/irq/media.json",
- "tainies__perioxes__lev__media.json": "tainies/perioxes/lev/media.json",
- "tainies__perioxes__pal__media.json": "tainies/perioxes/pal/media.json",
- "tainies__perioxes__pal2__media.json": "tainies/perioxes/pal2/media.json"
+ "tainies__perioxes__lev__media.json": "tainies/perioxes/lev/media.json"
 }
