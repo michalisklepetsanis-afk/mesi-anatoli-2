@@ -1,0 +1,2714 @@
+{
+ "title": "Σελανίκ",
+ "sub": "Η Θεσσαλονίκη των τριών κοινοτήτων",
+ "years": "315 π.Χ. – 20ός αι.",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Η πόλη με τα πολλά ονόματα",
+   "r": "315 π.Χ.",
+   "hl": [
+    0
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Ρωμαϊκή και πρωτοβυζαντινή πόλη",
+   "r": "168 π.Χ. – 7ος αι.",
+   "hl": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Η δεύτερη πόλη της αυτοκρατορίας",
+   "r": "9ος – 12ος αι.",
+   "hl": [
+    2
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Λατίνοι, Ζηλωτές και η πόλη που δεν έπεσε",
+   "r": "1204 – 1355",
+   "hl": [
+    3
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Η κατάκτηση",
+   "r": "1387 – 1478",
+   "hl": [
+    4
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Σελανίκ",
+   "r": "15ος – 18ος αι.",
+   "hl": [
+    5
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Ο δέκατος ένατος αιώνας",
+   "r": "1821 – 1912",
+   "hl": [
+    6
+   ]
+  },
+  {
+   "n": "VII",
+   "t": "Η πόλη γίνεται ελληνική",
+   "r": "1912 – 1950",
+   "hl": [
+    7
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Η μνήμη των νεκρών",
+   "r": "1950 – σήμερα",
+   "hl": [
+    8
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "xr",
+   "Χριστιανοί"
+  ],
+  [
+   "mo",
+   "Μουσουλμάνοι"
+  ],
+  [
+   "ev",
+   "Εβραίοι"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "315 π.Χ.",
+   "y": -315,
+   "t": "Η πόλη του Κασσάνδρου",
+   "place": "Θεσσαλονίκη, Θερμαϊκός",
+   "pages": "Mazower κεφ. 1 · Britannica (Thessaloníki)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Πύδνα",
+     22.59,
+     40.37
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Salonica LCCN2014691076.jpg",
+     "caption": "Γενική άποψη της Θεσσαλονίκης, γύρω στο 1910",
+     "creator": "Bain News Service · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonica_LCCN2014691076.jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 1,
+   "d": "168 π.Χ. – 50 μ.Χ.",
+   "y": -146,
+   "t": "Ρωμαίοι και Παύλος",
+   "place": "Θεσσαλονίκη, Πύδνα, Εγνατία οδός",
+   "pages": "Mazower κεφ. 1 · Britannica (Thessaloníki, Via Egnatia, Thessalonians)",
+   "regs": [
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Πύδνα",
+     22.59,
+     40.37
+    ],
+    [
+     "Ρώμη",
+     12.5,
+     41.9
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Roman forum.jpg",
+     "caption": "Η ρωμαϊκή αγορά της Θεσσαλονίκης",
+     "creator": "Leandro Neumann Ciuffo",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Roman_forum.jpg",
+     "file": "img/s02_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 1,
+   "d": "περ. 298 – 311",
+   "y": 305,
+   "t": "Ο Γαλέριος: Ροτόντα και Καμάρα",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 1 · UNESCO (Paleochristian and Byzantine Monuments of Thessalonika, 1988) · Britannica (Galerius)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Arch of Galerius from the west.jpg",
+     "caption": "Η Καμάρα, η θριαμβική αψίδα του Γαλερίου, γύρω στο 300",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Arch_of_Galerius_from_the_west.jpg",
+     "file": "img/s03_1.jpg"
+    },
+    {
+     "commons": "Thessaloniki Saint George Rotunda from the Arch of Galerius.jpg",
+     "caption": "Η Ροτόντα, με τον μιναρέ της οθωμανικής εποχής",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Saint_George_Rotunda_from_the_Arch_of_Galerius.jpg",
+     "file": "img/s03_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "3ος – 5ος αι.",
+   "y": 390,
+   "t": "Ο Άγιος Δημήτριος και το 390",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 1 · Britannica (Saint Demetrius of Thessaloníki, Theodosius I)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hagios Demetrios, Thessaloniki 01-edit.jpg",
+     "caption": "Ο ναός του Αγίου Δημητρίου",
+     "creator": "DMY",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hagios_Demetrios,_Thessaloniki_01-edit.jpg",
+     "file": "img/s04_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "6ος – 7ος αι.",
+   "y": 617,
+   "t": "Σλάβοι και Άβαροι",
+   "place": "Θεσσαλονίκη, μακεδονική ενδοχώρα",
+   "pages": "Mazower κεφ. 1 · Britannica (Thessaloníki) · «Θαύματα του Αγίου Δημητρίου»",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Western and Northern Walls from Odos Agrafon.jpg",
+     "caption": "Τα δυτικά και βόρεια τείχη της Θεσσαλονίκης",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Western_and_Northern_Walls_from_Odos_Agrafon.jpg",
+     "file": "img/s05_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 2,
+   "d": "863",
+   "y": 863,
+   "t": "Κύριλλος και Μεθόδιος",
+   "place": "Θεσσαλονίκη, Μοραβία",
+   "pages": "Mazower κεφ. 1 · Britannica (Saints Cyril and Methodius)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Μοραβία",
+     17.1,
+     48.8
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Baptism of Boris Cyril & Methodius Resen.jpg",
+     "caption": "Ο Κύριλλος και ο Μεθόδιος σε τοιχογραφία του 19ου αιώνα, Ρέσεν",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "τοιχογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Baptism_of_Boris_Cyril_&_Methodius_Resen.jpg",
+     "file": "img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 2,
+   "d": "904",
+   "y": 904,
+   "t": "904: Λέων ο Τριπολίτης",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 1 · Ι. Καμινιάτης, «Εις την άλωσιν της Θεσσαλονίκης» · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Τρίπολη (Λίβανος)",
+     35.84,
+     34.44
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Byzantine wall south of Pyrgos Aliseos.jpg",
+     "caption": "Βυζαντινό τείχος της Θεσσαλονίκης",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Byzantine_wall_south_of_Pyrgos_Aliseos.jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 2,
+   "d": "11ος – 12ος αι.",
+   "y": 1100,
+   "t": "Εμπόριο και Δημήτρια",
+   "place": "Θεσσαλονίκη",
+   "pages": "A. Laiou & C. Morrisson, The Byzantine Economy (2007) · Britannica",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Παναγία Χαλκέων 3817.jpg",
+     "caption": "Η Παναγία των Χαλκέων, 1028",
+     "creator": "C messier",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Παναγία_Χαλκέων_3817.jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "1185",
+   "y": 1185,
+   "t": "1185: οι Νορμανδοί",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 1 · Ευστάθιος Θεσσαλονίκης, «Η άλωσις της Θεσσαλονίκης» · Texier & Pullan (1864)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Παλέρμο",
+     13.36,
+     38.12
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hagia Sophia of Thessaloniki, east facade.jpg",
+     "caption": "Η Αγία Σοφία της Θεσσαλονίκης",
+     "creator": "ΣΙΤ",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_of_Thessaloniki,_east_facade.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 3,
+   "d": "1204 – 1246",
+   "y": 1204,
+   "t": "Το Βασίλειο της Θεσσαλονίκης",
+   "place": "Θεσσαλονίκη, Άρτα, Νίκαια",
+   "pages": "Mazower κεφ. 1 · Britannica (Kingdom of Thessalonica, Theodore Komnenos Doukas)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Άρτα",
+     20.99,
+     39.16
+    ],
+    [
+     "Νίκαια",
+     29.72,
+     40.43
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Heptapyrgion seen from Pyrgos Aliseos.jpg",
+     "caption": "Το Επταπύργιο, η ακρόπολη της Θεσσαλονίκης",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Heptapyrgion_seen_from_Pyrgos_Aliseos.jpg",
+     "file": "img/s10_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 3,
+   "d": "14ος αι.",
+   "y": 1347,
+   "t": "Ησυχασμός και Παλαμάς",
+   "place": "Θεσσαλονίκη, Άγιον Όρος",
+   "pages": "Mazower κεφ. 1 · Britannica (Saint Gregory Palamas, Hesychasm)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Άγιον Όρος",
+     24.33,
+     40.16
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki, Greece, Feb 2023 - Church of the Holy Apostles.jpg",
+     "caption": "Οι Άγιοι Απόστολοι, εκκλησία του 14ου αιώνα",
+     "creator": "Sharon Hahn Darlin",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki,_Greece,_Feb_2023_-_Church_of_the_Holy_Apostles.jpg",
+     "file": "img/s11_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 3,
+   "d": "1342 – 1350",
+   "y": 1345,
+   "t": "Οι Ζηλωτές",
+   "place": "Θεσσαλονίκη",
+   "pages": "Britannica (Zealots) · Ίδρυμα Μείζονος Ελληνισμού",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Agios Nikolaos Orfanos - panoramio.jpg",
+     "caption": "Ο Άγιος Νικόλαος Ορφανός, εκκλησία του 14ου αιώνα",
+     "creator": "LucT",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Agios_Nikolaos_Orfanos_-_panoramio.jpg",
+     "file": "img/s12_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 3,
+   "d": "1342 – 1355",
+   "y": 1345,
+   "t": "Ο Δουσάν γύρω από την πόλη",
+   "place": "Σέρρες, Βέροια, Σκόπια",
+   "pages": "Britannica (Stefan Dušan) · Zbornik Radova Vizantološkog Instituta 41 (2004)",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300,
+    688,
+    807
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Σέρρες",
+     23.55,
+     41.09
+    ],
+    [
+     "Βέροια",
+     22.2,
+     40.52
+    ],
+    [
+     "Σκόπια",
+     21.43,
+     42.0
+    ],
+    [
+     "Καλλίπολη",
+     26.67,
+     40.41
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Map of the Serbian Empire, University of Belgrade, 1922.jpg",
+     "caption": "Το κράτος του Στεφάνου Δουσάν, χάρτης του 1922",
+     "creator": "Πανεπιστήμιο του Βελιγραδίου",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Serbian_Empire,_University_of_Belgrade,_1922.jpg",
+     "file": "img/s13_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 4,
+   "d": "1387 – 1403",
+   "y": 1387,
+   "t": "Πρώτη κατάληψη και επιστροφή",
+   "place": "Θεσσαλονίκη, Άγκυρα",
+   "pages": "Mazower κεφ. 1 · Σταματόπουλος κεφ. 3",
+   "regs": [
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Προύσα",
+     29.06,
+     40.19
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Heptapyrgion inner yard.jpg",
+     "caption": "Η αυλή του Επταπυργίου",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Heptapyrgion_inner_yard.jpg",
+     "file": "img/s14_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 4,
+   "d": "1422 – 1430",
+   "y": 1430,
+   "t": "Οι Βενετοί και το 1430",
+   "place": "Θεσσαλονίκη, Βενετία",
+   "pages": "Mazower κεφ. 1 · Σταματόπουλος κεφ. 3 · Ι. Αναγνώστης, «Διήγησις περί της τελευταίας αλώσεως της Θεσσαλονίκης»",
+   "regs": [
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Βενετία",
+     12.33,
+     45.44
+    ],
+    [
+     "Αδριανούπολη",
+     26.56,
+     41.68
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Салоники, ворота в стене цитадели у Тригониона.jpg",
+     "caption": "Πύλη στο τείχος της ακρόπολης, κοντά στον πύργο του Τριγωνίου",
+     "creator": "Nikolai Bulykin",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Салоники,_ворота_в_стене_цитадели_у_Тригониона.jpg",
+     "file": "img/s15_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 4,
+   "d": "1430 – 1478",
+   "y": 1450,
+   "t": "Η πόλη ξανακατοικείται",
+   "place": "Θεσσαλονίκη, Γιαννιτσά",
+   "pages": "Mazower κεφ. 2",
+   "regs": [
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Γιαννιτσά",
+     22.41,
+     40.79
+    ],
+    [
+     "Προύσα",
+     29.06,
+     40.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Church of the Acheiropoietos front view.jpg",
+     "caption": "Η Αχειροποίητος, το πρώτο τζαμί της πόλης μετά το 1430",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Church_of_the_Acheiropoietos_front_view.jpg",
+     "file": "img/s16_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 5,
+   "d": "15ος – 16ος αι.",
+   "y": 1480,
+   "t": "Τζαμιά, χαμάμ, βακούφια",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 2",
+   "regs": [
+    "mo",
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Bey Hamam entrance.jpg",
+     "caption": "Το Μπέη Χαμάμ, 1444",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Bey_Hamam_entrance.jpg",
+     "file": "img/s17_1.jpg"
+    },
+    {
+     "commons": "Hamza Mosque, Thessaloniki.JPG",
+     "caption": "Το Χαμζά Μπέη Τζαμί, 1468",
+     "creator": "Knop92",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hamza_Mosque,_Thessaloniki.JPG",
+     "file": "img/s17_2.jpg"
+    },
+    {
+     "commons": "Thessaloniki Alaca Imaret Mosque 5.jpg",
+     "caption": "Το Αλατζά Ιμαρέτ",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Alaca_Imaret_Mosque_5.jpg",
+     "file": "img/s17_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 5,
+   "d": "1492 – 1550",
+   "y": 1492,
+   "t": "1492: οι Σεφαρδίτες",
+   "place": "Θεσσαλονίκη, Τολέδο, Λισαβόνα",
+   "pages": "Mazower κεφ. 2–3 · Σταματόπουλος κεφ. 3 · Εβραϊκό Μουσείο Θεσσαλονίκης",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    300,
+    724,
+    620
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Τολέδο",
+     -4.02,
+     39.86
+    ],
+    [
+     "Λισαβόνα",
+     -9.14,
+     38.72
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Σαφέδ",
+     35.5,
+     32.96
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Monastir Synagogue.JPG",
+     "caption": "Η συναγωγή Μοναστηριωτών, μία από τις λίγες που σώζονται (1927)",
+     "creator": "NYC2TLV",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Monastir_Synagogue.JPG",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 5,
+   "d": "16ος αι.",
+   "y": 1550,
+   "t": "Οι ραβίνοι και το μάλλινο ύφασμα",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 3",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Βενετία",
+     12.33,
+     45.44
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "1925-1930 Carte Postale Bezesteni Thessaloniki Greece.jpg",
+     "caption": "Το Μπεζεστένι, η κλειστή αγορά, καρτ ποστάλ του 1925–1930",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:1925-1930_Carte_Postale_Bezesteni_Thessaloniki_Greece.jpg",
+     "file": "img/s19_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 5,
+   "d": "1666 →",
+   "y": 1666,
+   "t": "Σαμπετάι Σεβί και οι Ντονμέδες",
+   "place": "Θεσσαλονίκη, Σμύρνη, Αδριανούπολη",
+   "pages": "Mazower κεφ. 4 · Σταματόπουλος κεφ. 6",
+   "regs": [
+    "ev",
+    "mo"
+   ],
+   "cc": [
+    300,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Αδριανούπολη",
+     26.56,
+     41.68
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yeni Mosque, Thessaloniki.JPG",
+     "caption": "Το Γενί Τζαμί των Ντονμέδων, 1902",
+     "creator": "Knop92",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Yeni_Mosque,_Thessaloniki.JPG",
+     "file": "img/s20_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 5,
+   "d": "15ος – 19ος αι.",
+   "y": 1600,
+   "t": "Οι δερβίσηδες",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 4 · Ch. Texier & R. P. Pullan, Byzantine Architecture (1864) · μελέτες για τον μεβλεβιχανέ της Θεσσαλονίκης (Dergipark) · Γ. Μαυρομμάτης (2016)",
+   "regs": [
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessalonique-GreceLeplafonddelasalledesDerviches A2166.jpg",
+     "caption": "Το ταβάνι της αίθουσας των δερβίσηδων, 1913",
+     "creator": "Auguste Léon · Archives de la Planète",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessalonique-GreceLeplafonddelasalledesDerviches_A2166.jpg",
+     "file": "img/s21_1.jpg"
+    },
+    {
+     "commons": "Ροτόντα 1617.jpg",
+     "caption": "Η Ροτόντα και ο μιναρές της",
+     "creator": "C messier",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Ροτόντα_1617.jpg",
+     "file": "img/s21_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 5,
+   "d": "16ος – 18ος αι.",
+   "y": 1700,
+   "t": "Ορθόδοξοι: φοροεισπράκτορες και νεομάρτυρες",
+   "place": "Θεσσαλονίκη, Άγιον Όρος",
+   "pages": "Mazower κεφ. 4",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Άγιον Όρος",
+     24.33,
+     40.16
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Monastery of the Vlatades 09.jpg",
+     "caption": "Η μονή των Βλατάδων, στην Άνω Πόλη",
+     "creator": "Stolbovsky",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Monastery_of_the_Vlatades_09.jpg",
+     "file": "img/s22_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 5,
+   "d": "16ος – 19ος αι.",
+   "y": 1750,
+   "t": "Ιερή γεωγραφία: κοινά προσκυνήματα",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 4 · F. Hasluck, Christianity and Islam under the Sultans (1929)",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessalonique-GreceLestombeauxdesDervichespresdelaportedelaViaEgnatia A2167.jpg",
+     "caption": "Τάφοι δερβίσηδων κοντά στην πύλη της Εγνατίας, 1913",
+     "creator": "Auguste Léon · Archives de la Planète",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessalonique-GreceLestombeauxdesDervichespresdelaportedelaViaEgnatia_A2167.jpg",
+     "file": "img/s23_1.jpg"
+    },
+    {
+     "commons": "Replica of an Ottoman Fountain on Irodotos Street in Thessaloniki 02.jpg",
+     "caption": "Αντίγραφο οθωμανικής κρήνης στην Άνω Πόλη",
+     "creator": "Мико",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Replica_of_an_Ottoman_Fountain_on_Irodotos_Street_in_Thessaloniki_02.jpg",
+     "file": "img/s23_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 5,
+   "d": "17ος – 18ος αι.",
+   "y": 1724,
+   "t": "Γενίτσαροι, Αλβανοί, πανώλη",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 5",
+   "regs": [
+    "mo",
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Souvenir de Salonique. La Tour Blanche - DPLA - 4aa8c4e3e7cf251cd4246b11282cee65 (page 1).jpg",
+     "caption": "Ο Λευκός Πύργος, καρτ ποστάλ",
+     "creator": "Συλλογή N. Catsimpoolas",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Souvenir_de_Salonique._La_Tour_Blanche_-_DPLA_-_4aa8c4e3e7cf251cd4246b11282cee65_(page_1).jpg",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 5,
+   "d": "18ος αι.",
+   "y": 1774,
+   "t": "Το εμπόριο και οι Έλληνες έμποροι",
+   "place": "Θεσσαλονίκη, Βενετία, Οδησσός, Μασσαλία",
+   "pages": "Mazower κεφ. 6 · Σταματόπουλος κεφ. 9",
+   "regs": [
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Βενετία",
+     12.33,
+     45.44
+    ],
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Selanik 19th century.jpg",
+     "caption": "Η Σελανίκ από τη θάλασσα, 19ος αιώνας",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:Selanik_19th_century.jpg",
+     "file": "img/s25_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 6,
+   "d": "1821",
+   "y": 1821,
+   "t": "1821",
+   "place": "Θεσσαλονίκη, Χαλκιδική",
+   "pages": "Mazower κεφ. 6",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Χαλκιδική",
+     23.3,
+     40.3
+    ],
+    [
+     "Άγιον Όρος",
+     24.33,
+     40.16
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "White Tower 19th century.jpg",
+     "caption": "Ο πύργος της παραλίας, πρώτο μισό του 19ου αιώνα",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Tower_19th_century.jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 6,
+   "d": "1826",
+   "y": 1826,
+   "t": "1826: ο Πύργος",
+   "place": "Θεσσαλονίκη, Κωνσταντινούπολη",
+   "pages": "Σταματόπουλος κεφ. 9 · Mazower κεφ. 5, 7",
+   "regs": [
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Souvenir de Salonique. La Tour Blanche - DPLA - 4aa8c4e3e7cf251cd4246b11282cee65 (page 2).jpg",
+     "caption": "Ο Λευκός Πύργος, καρτ ποστάλ",
+     "creator": "Συλλογή N. Catsimpoolas",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Souvenir_de_Salonique._La_Tour_Blanche_-_DPLA_-_4aa8c4e3e7cf251cd4246b11282cee65_(page_2).jpg",
+     "file": "img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 6,
+   "d": "1839 – 1859",
+   "y": 1859,
+   "t": "Πασάδες, μπέηδες, τοκογλύφοι",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 7",
+   "regs": [
+    "mo",
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Salonique-Les quais et la Tour blanche - Van Den Brule Alfred - 1907.jpg",
+     "caption": "Η προκυμαία και ο Λευκός Πύργος, 1907",
+     "creator": "Alfred Van Den Brule",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonique-Les_quais_et_la_Tour_blanche_-_Van_Den_Brule_Alfred_-_1907.jpg",
+     "file": "img/s28_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 6,
+   "d": "1836 – 1870",
+   "y": 1852,
+   "t": "Θρησκεία στην εποχή των μεταρρυθμίσεων",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 8",
+   "regs": [
+    "xr",
+    "ev",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Saint Sophia Church, Thessaloniki (from south).jpg",
+     "caption": "Η Αγία Σοφία από τα νότια",
+     "creator": "Annatsach",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Saint_Sophia_Church,_Thessaloniki_(from_south).jpg",
+     "file": "img/s29_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 6,
+   "d": "6 Μαΐου 1876",
+   "y": 1876,
+   "t": "1876: οι πρόξενοι",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 8–9",
+   "regs": [
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Salonique-CP-0026.jpg",
+     "caption": "Τα ανατολικά τείχη και ο Πύργος της Αλύσεως, καρτ ποστάλ πριν το 1919",
+     "creator": "Visé, Παρίσι",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonique-CP-0026.jpg",
+     "file": "img/s30_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 6,
+   "d": "1830 – 1900",
+   "y": 1860,
+   "t": "Ταξιδιώτες: η πόλη στα μάτια της Ευρώπης",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 9–10",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Edward Lear - Salonica, from my Room Window, 11 Sept. 1848, after Sunset - Google Art Project.jpg",
+     "caption": "Η Θεσσαλονίκη από το παράθυρο του Έντουαρντ Λιρ, 11 Σεπτεμβρίου 1848",
+     "creator": "Edward Lear",
+     "license": "Κοινό κτήμα",
+     "kind": "σχέδιο",
+     "url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Salonica,_from_my_Room_Window,_11_Sept._1848,_after_Sunset_-_Google_Art_Project.jpg",
+     "file": "img/s31_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 6,
+   "d": "1864",
+   "y": 1864,
+   "t": "Οι «Μαγεμένες»",
+   "place": "Θεσσαλονίκη, Παρίσι",
+   "pages": "Mazower κεφ. 10 · Μουσείο του Λούβρου",
+   "regs": [
+    "ev",
+    "xr"
+   ],
+   "cc": [
+    300,
+    250
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Las Incantadas (Louvre) Leda.jpg",
+     "caption": "Οι «Μαγεμένες» στο Λούβρο: η Λήδα",
+     "creator": "Carole Raddato",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Las_Incantadas_(Louvre)_Leda.jpg",
+     "file": "img/s32_1.jpg"
+    },
+    {
+     "commons": "Las Incantadas (Louvre) Ganymede.jpg",
+     "caption": "Οι «Μαγεμένες» στο Λούβρο: ο Γανυμήδης",
+     "creator": "Carole Raddato",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Las_Incantadas_(Louvre)_Ganymede.jpg",
+     "file": "img/s32_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 6,
+   "d": "1869 – 1900",
+   "y": 1888,
+   "t": "«Αλα φράγκα»: σιδηρόδρομος, σχολεία, προκυμαία",
+   "place": "Θεσσαλονίκη, Μοναστήρι, Βελιγράδι",
+   "pages": "Mazower κεφ. 11",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Μοναστήρι",
+     21.33,
+     41.03
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Salonique-old-railway-station.jpg",
+     "caption": "Ο παλιός σιδηροδρομικός σταθμός της Θεσσαλονίκης, γύρω στο 1900",
+     "creator": "Edit. M.S.R.",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonique-old-railway-station.jpg",
+     "file": "img/s33_1.jpg"
+    },
+    {
+     "commons": "L'arc de triomphe d'Alexandre le Grand à Salonique (vue de la rue passant sous le monument) - btv1b6923600d.jpg",
+     "caption": "Η Καμάρα και η Εγνατία, 1913",
+     "creator": "Agence Rol · BnF",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:L'arc_de_triomphe_d'Alexandre_le_Grand_à_Salonique_(vue_de_la_rue_passant_sous_le_monument)_-_btv1b6923600d.jpg",
+     "file": "img/s33_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 6,
+   "d": "1870 – 1908",
+   "y": 1898,
+   "t": "Μαχαλάδες, τύπος, δημαρχία",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 11",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Salonica LCCN2014691076.jpg",
+     "caption": "Γενική άποψη της Θεσσαλονίκης, γύρω στο 1910",
+     "creator": "Bain News Service · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonica_LCCN2014691076.jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 6,
+   "d": "1870 – 1908",
+   "y": 1903,
+   "t": "Το Μακεδονικό",
+   "place": "Θεσσαλονίκη, Μακεδονία",
+   "pages": "Mazower κεφ. 12 · Σταματόπουλος κεφ. 12",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300,
+    100,
+    807
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Μοναστήρι",
+     21.33,
+     41.03
+    ],
+    [
+     "Σκόπια",
+     21.43,
+     42.0
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Museum for the Macedonian Struggle (Thessaloniki) by Joy of Museums.jpg",
+     "caption": "Το παλιό ελληνικό προξενείο, σήμερα Μουσείο Μακεδονικού Αγώνα",
+     "creator": "Joyofmuseums",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Museum_for_the_Macedonian_Struggle_(Thessaloniki)_by_Joy_of_Museums.jpg",
+     "file": "img/s35_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 6,
+   "d": "1906 – 1909",
+   "y": 1908,
+   "t": "1908: η Επανάσταση των Νεοτούρκων",
+   "place": "Θεσσαλονίκη, Μοναστήρι, Κωνσταντινούπολη",
+   "pages": "Mazower κεφ. 13 · Σταματόπουλος κεφ. 12",
+   "regs": [
+    "mo",
+    "ev",
+    "xr"
+   ],
+   "cc": [
+    300,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Μοναστήρι",
+     21.33,
+     41.03
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Eleftherias Square, Thessaloniki, late 19th century.png",
+     "caption": "Η πλατεία της προκυμαίας στα τέλη του 19ου αιώνα· το 1908 ονομάστηκε Πλατεία Ελευθερίας",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Eleftherias_Square,_Thessaloniki,_late_19th_century.png",
+     "file": "img/s36_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 6,
+   "d": "1881 – 1912",
+   "y": 1881,
+   "t": "Ο Μουσταφά Κεμάλ, παιδί της πόλης",
+   "place": "Θεσσαλονίκη, Μοναστήρι",
+   "pages": "Σταματόπουλος κεφ. 12 · Mazower κεφ. 11, 13",
+   "regs": [
+    "mo"
+   ],
+   "cc": [
+    300,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Μοναστήρι",
+     21.33,
+     41.03
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Atatürk's House Museum from the south.jpg",
+     "caption": "Το σπίτι όπου γεννήθηκε ο Μουσταφά Κεμάλ, σήμερα μουσείο",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Atatürk's_House_Museum_from_the_south.jpg",
+     "file": "img/s37_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 6,
+   "d": "1909 – 1912",
+   "y": 1909,
+   "t": "Η Φεντερασιόν: οι πρώτοι εργάτες",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 13",
+   "regs": [
+    "ev",
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Καπναποθήκη Αδελφών Εμμανουήλ, Έτος Κατασκευής 1956, Οδός Ολύμπου 12 & Γλάδστωνος 19, Θεσσαλονίκη.jpg",
+     "caption": "Καπναποθήκη στη Θεσσαλονίκη",
+     "creator": "PLAKLE",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Καπναποθήκη_Αδελφών_Εμμανουήλ,_Έτος_Κατασκευής_1956,_Οδός_Ολύμπου_12_&_Γλάδστωνος_19,_Θεσσαλονίκη.jpg",
+     "file": "img/s38_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 7,
+   "d": "26 Οκτωβρίου 1912",
+   "y": 1912,
+   "t": "Η επιστροφή του Αγίου Δημητρίου",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 14 · Σταματόπουλος κεφ. 12",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300,
+    100,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Γιαννιτσά",
+     22.41,
+     40.79
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Achille Beltrame - Greek army enters Thessaloniki.jpg",
+     "caption": "Ο ελληνικός στρατός μπαίνει στη Θεσσαλονίκη, εικονογράφηση της εποχής, 1912",
+     "creator": "Achille Beltrame",
+     "license": "Κοινό κτήμα",
+     "kind": "εικονογράφηση",
+     "url": "https://commons.wikimedia.org/wiki/File:Achille_Beltrame_-_Greek_army_enters_Thessaloniki.jpg",
+     "file": "img/s39_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s40",
+   "n": 40,
+   "ch": 7,
+   "d": "1912 – 1920",
+   "y": 1913,
+   "t": "Ο εξελληνισμός: ονόματα, σχολεία, γλώσσα",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 14, 21",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Eleftherias Square, Thessaloniki, in 1914.png",
+     "caption": "Η Πλατεία Ελευθερίας το 1914",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Eleftherias_Square,_Thessaloniki,_in_1914.png",
+     "file": "img/s40_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s41",
+   "n": 41,
+   "ch": 7,
+   "d": "1915 – 1918",
+   "y": 1916,
+   "t": "Εθνικός Διχασμός και Στρατιά της Ανατολής",
+   "place": "Θεσσαλονίκη, Ζέιτενλικ",
+   "pages": "Mazower κεφ. 15",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "La Section photographique de l'Armée d'Orient - Salonique - Médiathèque de l'architecture et du patrimoine - APOR050254.jpg",
+     "caption": "Η Θεσσαλονίκη της Στρατιάς της Ανατολής, Μάιος 1916",
+     "creator": "Frédéric Gadmer · Section photographique de l'Armée",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:La_Section_photographique_de_l'Armée_d'Orient_-_Salonique_-_Médiathèque_de_l'architecture_et_du_patrimoine_-_APOR050254.jpg",
+     "file": "img/s41_1.jpg"
+    },
+    {
+     "commons": "Graves Zeitenlik 1.jpg",
+     "caption": "Το συμμαχικό νεκροταφείο του Ζέιτενλικ",
+     "creator": "Ωριγένης",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Graves_Zeitenlik_1.jpg",
+     "file": "img/s41_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s42",
+   "n": 42,
+   "ch": 7,
+   "d": "18 Αυγούστου 1917",
+   "y": 1917,
+   "t": "1917: η Μεγάλη Πυρκαγιά",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 16 · Αρχαιολογικό Μουσείο Θεσσαλονίκης, «Οι Εβραίοι στη Θεσσαλονίκη» (2012)",
+   "regs": [
+    "ev",
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Aftermath of the Thessaloniki Fire of 1917.jpg",
+     "caption": "Το κέντρο της πόλης μετά την πυρκαγιά του 1917",
+     "creator": "Agence Rol",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Aftermath_of_the_Thessaloniki_Fire_of_1917.jpg",
+     "file": "img/s42_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s43",
+   "n": 43,
+   "ch": 7,
+   "d": "1918 – 1930",
+   "y": 1918,
+   "t": "Το σχέδιο Εμπράρ: μια νέα πόλη πάνω στις στάχτες",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 16",
+   "regs": [
+    "ev",
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki Aristotelous Square from Mitropoleous up.jpg",
+     "caption": "Η πλατεία Αριστοτέλους, κομμάτι του σχεδίου Εμπράρ",
+     "creator": "Ymblanter",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_Aristotelous_Square_from_Mitropoleous_up.jpg",
+     "file": "img/s43_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s44",
+   "n": 44,
+   "ch": 7,
+   "d": "1912 – 1924",
+   "y": 1923,
+   "t": "Η έξοδος των μουσουλμάνων",
+   "place": "Θεσσαλονίκη, Σμύρνη, Λωζάννη",
+   "pages": "Mazower κεφ. 17 · Συρίγος, Ελληνοτουρκικές σχέσεις 1922–2015",
+   "regs": [
+    "mo"
+   ],
+   "cc": [
+    300,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Λωζάννη",
+     6.63,
+     46.52
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Le cimetière turc et le port de Thessalonique - A16471.jpg",
+     "caption": "Το τουρκικό νεκροταφείο και το λιμάνι, 1918",
+     "creator": "Fernand Cuville · Section photographique de l'Armée",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Le_cimetière_turc_et_le_port_de_Thessalonique_-_A16471.jpg",
+     "file": "img/s44_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s45",
+   "n": 45,
+   "ch": 7,
+   "d": "1924 – 1930",
+   "y": 1925,
+   "t": "Η πόλη χωρίς μουσουλμάνους",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 17",
+   "regs": [
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Αλκαζάρ Θεσσαλονίκης 3843.jpg",
+     "caption": "Το Χαμζά Μπέη Τζαμί, που επέζησε ως κινηματογράφος «Αλκαζάρ»",
+     "creator": "C messier",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Αλκαζάρ_Θεσσαλονίκης_3843.jpg",
+     "file": "img/s45_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s46",
+   "n": 46,
+   "ch": 7,
+   "d": "1922 – 1930",
+   "y": 1923,
+   "t": "Πόλη των προσφύγων",
+   "place": "Θεσσαλονίκη, Σμύρνη, Πόντος",
+   "pages": "Mazower κεφ. 18 · Συρίγος",
+   "regs": [
+    "xr"
+   ],
+   "cc": [
+    300,
+    792
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki, Greece - 1930.jpg",
+     "caption": "Η Θεσσαλονίκη γύρω στο 1930",
+     "creator": "gichristof",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki,_Greece_-_1930.jpg",
+     "file": "img/s46_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s47",
+   "n": 47,
+   "ch": 7,
+   "d": "1920 – 1940",
+   "y": 1930,
+   "t": "Παράγκες και συνοικισμοί",
+   "place": "Θεσσαλονίκη, Τούμπα, Καλαμαριά",
+   "pages": "Mazower κεφ. 18",
+   "regs": [
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Καλαμαριά",
+     22.95,
+     40.58
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Toumba-Stadium7.jpg",
+     "caption": "Η Τούμπα, συνοικισμός προσφύγων· εδώ το γήπεδο του ΠΑΟΚ",
+     "creator": "Salonica84",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Toumba-Stadium7.jpg",
+     "file": "img/s47_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s48",
+   "n": 48,
+   "ch": 7,
+   "d": "Μάιος 1936",
+   "y": 1936,
+   "t": "Μάης 1936",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 19",
+   "regs": [
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sculpture commemorating 1936 general strike in Thessaloniki.jpg",
+     "caption": "Το μνημείο για την απεργία του Μαΐου 1936",
+     "creator": "Zdravko",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Sculpture_commemorating_1936_general_strike_in_Thessaloniki.jpg",
+     "file": "img/s48_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s49",
+   "n": 49,
+   "ch": 7,
+   "d": "1920 – 1940",
+   "y": 1935,
+   "t": "Ταγκό και ρεμπέτικο",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 20",
+   "regs": [
+    "xr",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki, Greece - 1930.jpg",
+     "caption": "Η Θεσσαλονίκη γύρω στο 1930",
+     "creator": "gichristof",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki,_Greece_-_1930.jpg",
+     "file": "img/s46_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s50",
+   "n": 50,
+   "ch": 7,
+   "d": "1912 – 1940",
+   "y": 1928,
+   "t": "Έλληνες και Εβραίοι",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 21",
+   "regs": [
+    "ev",
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Coloured photograph of Eleftherias Square, Thessaloniki, in 1914.png",
+     "caption": "Η Πλατεία Ελευθερίας, έγχρωμη φωτογραφία του 1914",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Coloured_photograph_of_Eleftherias_Square,_Thessaloniki,_in_1914.png",
+     "file": "img/s50_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s51",
+   "n": 51,
+   "ch": 7,
+   "d": "Ιούνιος 1931",
+   "y": 1931,
+   "t": "Κάμπελ 1931",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 21",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s52",
+   "n": 52,
+   "ch": 7,
+   "d": "1941 – 1942",
+   "y": 1942,
+   "t": "Κατοχή: τα πρώτα μέτρα",
+   "place": "Θεσσαλονίκη, Πλατεία Ελευθερίας",
+   "pages": "Mazower κεφ. 22 · Εβραϊκό Μουσείο Θεσσαλονίκης, «Το χρονικό του διωγμού στη Θεσσαλονίκη»",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    300,
+    276
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Eleftherias Square, Thessaloniki, in 1914.png",
+     "caption": "Η Πλατεία Ελευθερίας το 1914",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Eleftherias_Square,_Thessaloniki,_in_1914.png",
+     "file": "img/s40_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s53",
+   "n": 53,
+   "ch": 7,
+   "d": "Μάρτιος – Αύγουστος 1943",
+   "y": 1943,
+   "t": "Τα γκέτο και τα τρένα",
+   "place": "Θεσσαλονίκη, Άουσβιτς",
+   "pages": "Mazower κεφ. 22 · Εβραϊκό Μουσείο Θεσσαλονίκης · Yad Vashem · USHMM",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    300,
+    616
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Άουσβιτς",
+     19.2,
+     50.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Салоники, товарная станция (2).jpg",
+     "caption": "Ο παλιός εμπορικός σταθμός, απ' όπου ξεκίνησαν τα τρένα του 1943",
+     "creator": "Nikolai Bulykin",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Салоники,_товарная_станция_(2).jpg",
+     "file": "img/s53_1.jpg"
+    },
+    {
+     "commons": "Salonique-old-railway-station.jpg",
+     "caption": "Ο παλιός σιδηροδρομικός σταθμός της Θεσσαλονίκης, γύρω στο 1900",
+     "creator": "Edit. M.S.R.",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonique-old-railway-station.jpg",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s54",
+   "n": 54,
+   "ch": 7,
+   "d": "1943 – 1944",
+   "y": 1943,
+   "t": "Όσοι γλίτωσαν",
+   "place": "Θεσσαλονίκη, Αθήνα, Χαλκιδική",
+   "pages": "Mazower κεφ. 22",
+   "regs": [
+    "ev",
+    "xr"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Χαλκιδική",
+     23.3,
+     40.3
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Athos Chalkidiki 2016 (215380329).jpeg",
+     "caption": "Τα βουνά της Χαλκιδικής",
+     "creator": "Joachim Jung",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Athos_Chalkidiki_2016_(215380329).jpeg",
+     "file": "img/s54_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s55",
+   "n": 55,
+   "ch": 7,
+   "d": "1944 – 1950",
+   "y": 1946,
+   "t": "Μετά τον πόλεμο: επιζώντες και περιουσίες",
+   "place": "Θεσσαλονίκη",
+   "pages": "Mazower κεφ. 23 · Yad Vashem",
+   "regs": [
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Άουσβιτς",
+     19.2,
+     50.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Jewish museum thessaloniki sign.jpg",
+     "caption": "Το Εβραϊκό Μουσείο Θεσσαλονίκης",
+     "creator": "Sam. SALTIEL",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Jewish_museum_thessaloniki_sign.jpg",
+     "file": "img/s55_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s56",
+   "n": 56,
+   "ch": 8,
+   "d": "2000 – σήμερα",
+   "y": 2013,
+   "t": "Η μνήμη στον 21ο αιώνα",
+   "place": "Θεσσαλονίκη",
+   "pages": "Εβραϊκό Μουσείο Θεσσαλονίκης · Yad Vashem · ειδησεογραφία (AP, AFP, Greek Reporter, JTA, 2013–2026)",
+   "regs": [
+    "ev",
+    "xr",
+    "mo"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Салоники, товарная станция (1).jpg",
+     "caption": "Ο παλιός σταθμός, όπου χτίζεται το Μουσείο Ολοκαυτώματος Ελλάδος",
+     "creator": "Nikolai Bulykin",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Салоники,_товарная_станция_(1).jpg",
+     "file": "img/s56_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s57",
+   "n": 57,
+   "ch": 8,
+   "d": "σήμερα",
+   "y": 2026,
+   "t": "Επίλογος: η μνήμη των νεκρών",
+   "place": "Θεσσαλονίκη, Ροτόντα",
+   "pages": "Mazower, Συμπέρασμα · Συρίγος · UNESCO",
+   "regs": [
+    "xr",
+    "mo",
+    "ev"
+   ],
+   "cc": [
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Thessaloniki - Rotunda und Minarett.jpg",
+     "caption": "Η Ροτόντα και ο μιναρές της",
+     "creator": "Elke Brüser",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Thessaloniki_-_Rotunda_und_Minarett.jpg",
+     "file": "img/s57_1.jpg"
+    },
+    {
+     "commons": "Salonique, un coin des remparts - btv1b9044318c.jpg",
+     "caption": "Τα βυζαντινά τείχη της Θεσσαλονίκης, 1916",
+     "creator": "Agence Meurisse · BnF",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonique,_un_coin_des_remparts_-_btv1b9044318c.jpg",
+     "file": "img/s57_2.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "M. Mazower, Salonica, City of Ghosts: Christians, Muslims and Jews 1430–1950, Vintage, 2006 (ελλ. μτφρ.: Θεσσαλονίκη, πόλη των φαντασμάτων, Αλεξάνδρεια, 2006)",
+  "Δ. Σταματόπουλος, κεφάλαια 3, 6, 9 και 12 για την Οθωμανική Αυτοκρατορία και τα Βαλκάνια",
+  "Α. Συρίγος, Ελληνοτουρκικές σχέσεις 1922–2015, Πατάκης, 2015",
+  "Ch. Texier & R. P. Pullan, Byzantine Architecture, 1864 · Ι. Καμινιάτης · Ευστάθιος Θεσσαλονίκης · Ι. Αναγνώστης",
+  "Encyclopaedia Britannica · UNESCO (Paleochristian and Byzantine Monuments of Thessalonika, 1988) · A. Laiou & C. Morrisson, The Byzantine Economy, 2007",
+  "Εβραϊκό Μουσείο Θεσσαλονίκης (jmth.gr), «Το χρονικό του διωγμού στη Θεσσαλονίκη» · Yad Vashem (Deportation Database) · USHMM",
+  "ΕΡΤ, «Ιστορικοί Περίπατοι – Οι Εβραίοι της Θεσσαλονίκης», 2018 · ειδησεογραφία για τη μνήμη του Ολοκαυτώματος (AP, AFP, JTA, Greek Reporter)"
+ ],
+ "music": {
+  "start": "nastelbom_606731.mp3",
+  "ch": [
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "echobrainz_624236.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_419364.mp3",
+   "nastelbom_606731.mp3"
+  ],
+  "end": "nastelbom_606731.mp3",
+  "quiet": [
+   "s04",
+   "s07",
+   "s09",
+   "s12",
+   "s15",
+   "s24",
+   "s26",
+   "s27",
+   "s30",
+   "s35",
+   "s48",
+   "s51",
+   "s52",
+   "s53",
+   "s54"
+  ],
+  "credits": [
+   "nastelbom, atlasaudio, echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 606731 (nastelbom) · 631190 (atlasaudio) · 624236, 637050 (echobrainz) · 400916, 419364 (ikoliks_aj)"
+  ]
+ }
+}
