@@ -1321,13 +1321,13 @@
    "map": null,
    "imgs": [
     {
-     "commons": "Souvenir de Salonique. La Tour Blanche - DPLA - 4aa8c4e3e7cf251cd4246b11282cee65 (page 2).jpg",
-     "caption": "Ο Λευκός Πύργος, καρτ ποστάλ",
-     "creator": "Συλλογή N. Catsimpoolas",
+     "commons": "White Tower 19th century.jpg",
+     "caption": "Ο πύργος της παραλίας, πρώτο μισό του 19ου αιώνα",
+     "creator": "Άγνωστος δημιουργός",
      "license": "Κοινό κτήμα",
-     "kind": "φωτογραφία",
-     "url": "https://commons.wikimedia.org/wiki/File:Souvenir_de_Salonique._La_Tour_Blanche_-_DPLA_-_4aa8c4e3e7cf251cd4246b11282cee65_(page_2).jpg",
-     "file": "img/s27_1.jpg"
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:White_Tower_19th_century.jpg",
+     "file": "img/s26_1.jpg"
     }
    ],
    "clips": []
@@ -1881,13 +1881,13 @@
    "map": null,
    "imgs": [
     {
-     "commons": "Achille Beltrame - Greek army enters Thessaloniki.jpg",
-     "caption": "Ο ελληνικός στρατός μπαίνει στη Θεσσαλονίκη, εικονογράφηση της εποχής, 1912",
-     "creator": "Achille Beltrame",
+     "commons": "Salonique-La tour blanche 1919.jpg",
+     "caption": "Ο Λευκός Πύργος, 1919",
+     "creator": "Άγνωστος δημιουργός",
      "license": "Κοινό κτήμα",
-     "kind": "εικονογράφηση",
-     "url": "https://commons.wikimedia.org/wiki/File:Achille_Beltrame_-_Greek_army_enters_Thessaloniki.jpg",
-     "file": "img/s39_1.jpg"
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Salonique-La_tour_blanche_1919.jpg",
+     "file": "img/s39_2.jpg"
     }
    ],
    "clips": []
