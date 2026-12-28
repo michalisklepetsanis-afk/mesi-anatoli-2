@@ -1103,7 +1103,7 @@
    "y": 1941,
    "t": "Πραξικοπήματα, 1941 και το Φαρχούντ",
    "place": "Βαγδάτη",
-   "pages": "GD κεφ. 15 · Britannica (Rashid Ali al-Gaylani) · United States Holocaust Memorial Museum (Farhud)",
+   "pages": "GD κεφ. 15 · Britannica (Rashid Ali al-Gaylani) · United States Holocaust Memorial Museum (Farhud) · Wikipedia (1936 Iraqi coup d'état) · EBSCO (Simele massacre)",
    "regs": [
     "bg"
    ],
@@ -1389,7 +1389,7 @@
    "y": 1968,
    "t": "Μπάαθ: 1963 και 1968",
    "place": "Βαγδάτη, Τικρίτ",
-   "pages": "HOU σ. 404–405 · GD κεφ. 18 · Britannica (Baʿth Party)",
+   "pages": "HOU σ. 404–405 · GD κεφ. 18 · Britannica (Baʿth Party) · Library of Congress, Iraq: A Country Study (1988) · Wikipedia (Fuad al-Rikabi, 17 July Revolution)",
    "regs": [
     "bg"
    ],
@@ -1474,7 +1474,7 @@
    "y": 1979,
    "t": "Ο Σαντάμ Χουσεΐν στην εξουσία",
    "place": "Βαγδάτη",
-   "pages": "HOU σ. 461–462 · GD κεφ. 19 · Samir al-Khalil, Republic of Fear (1989)",
+   "pages": "HOU σ. 461–462 · GD κεφ. 19 · Samir al-Khalil, Republic of Fear (1989) · Minority Rights Group (Feyli Kurds) · Ketuly, Review of Middle East Studies (2023) · Aziz, IJMES (1993)",
    "regs": [
     "bg"
    ],
@@ -2430,6 +2430,7 @@
   "quiet": [
    "s08",
    "s20",
+   "s27",
    "s28",
    "s29",
    "s35",
