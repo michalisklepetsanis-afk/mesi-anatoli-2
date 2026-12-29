@@ -6,7 +6,7 @@ on:
         description: Φάκελος της ταινίας
         required: true
         type: choice
-        options: [koinotites, meionotites, irak, selanik]
+        options: [koinotites, meionotites, irak, selanik, geopolitiki]
 permissions:
   contents: write
 concurrency:
