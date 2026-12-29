@@ -1,0 +1,3508 @@
+{
+ "title": "Γεωπολιτική",
+ "sub": "Θεωρίες, μύθοι και σύνορα στη Μέση Ανατολή",
+ "years": "1774 – σήμερα",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Μια λέξη για μια περιοχή",
+   "r": "1900 – 1902",
+   "hl": [
+    0
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Το κράτος ως οργανισμός",
+   "r": "1897 – 1907",
+   "hl": [
+    1
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Θάλασσα και ξηρά",
+   "r": "1869 – 1919",
+   "hl": [
+    1
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Η σκοτεινή πλευρά",
+   "r": "1924 – 1976",
+   "hl": [
+    2
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Σύνορα στην άμμο",
+   "r": "1774 – 2014",
+   "hl": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Νερό, στενά, πετρέλαιο",
+   "r": "1901 – 1973",
+   "hl": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Η Τουρκία, τα Στενά και η Ρωσία",
+   "r": "1774 – 1946",
+   "hl": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": "VII",
+   "t": "Σπάικμαν και ο Ψυχρός Πόλεμος",
+   "r": "1942 – 1980",
+   "hl": [
+    3
+   ]
+  },
+  {
+   "n": "VIII",
+   "t": "Η επάνοδος της «μεγάλης θεωρίας»",
+   "r": "1989 – 2003",
+   "hl": [
+    4
+   ]
+  },
+  {
+   "n": "IX",
+   "t": "Κριτική γεωπολιτική",
+   "r": "1978 – 1999",
+   "hl": [
+    4
+   ]
+  },
+  {
+   "n": "X",
+   "t": "Αφηγήσεις για τη Μέση Ανατολή",
+   "r": "1991 – 2014",
+   "hl": [
+    4,
+    5
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Ο χάρτης δεν είναι η περιοχή",
+   "r": "2010 – σήμερα",
+   "hl": [
+    5
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "th",
+   "Θεωρίες"
+  ],
+  [
+   "ma",
+   "Μέση Ανατολή"
+  ],
+  [
+   "kr",
+   "Κριτική ματιά"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "1900 – 1902",
+   "y": 1902,
+   "t": "Μια λέξη για μια περιοχή",
+   "place": "Λονδίνο · Περσικός Κόλπος",
+   "pages": "Encyclopaedia Iranica, «Gordon, Thomas Edward» · Mahan 1902 · Χουλιαράς 2004, σ. 13–14",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    826,
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Persian problem; an examination of the rival positions of Russia and Great Britain in Persia, with some account of the Persian gulf and the Bagdad railway (1903) (14577084720).jpg",
+     "caption": "Από το βιβλίο «The Persian Problem», 1903, για τον ανταγωνισμό Ρωσίας και Βρετανίας στην Περσία και τον Κόλπο",
+     "creator": "H. J. Whigham, The Persian Problem (1903) · Internet Archive",
+     "license": "Κοινό κτήμα",
+     "kind": "εικονογράφηση",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Persian_problem;_an_examination_of_the_rival_positions_of_Russia_and_Great_Britain_in_Persia,_with_some_account_of_the_Persian_gulf_and_the_Bagdad_railway_(1903)_(14577084720).jpg",
+     "file": "img/s01_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 1,
+   "d": "1897 – 1901",
+   "y": 1899,
+   "t": "Ράτσελ: το κράτος ως ζωντανός οργανισμός",
+   "place": "Λειψία",
+   "pages": "Χουλιαράς 2004, σ. 11–12, 26",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    276
+   ],
+   "pts": [
+    [
+     "Λειψία",
+     12.37,
+     51.34
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Imperial Federation, map of the world showing the extent of the British Empire in 1886.jpg",
+     "caption": "Ο κόσμος των αυτοκρατοριών: χάρτης της Βρετανικής Αυτοκρατορίας, 1886",
+     "creator": "Norman B. Leventhal Map Center (BPL)",
+     "license": "CC BY 2.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Imperial_Federation,_map_of_the_world_showing_the_extent_of_the_British_Empire_in_1886.jpg",
+     "file": "img/s02_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 1,
+   "d": "1899",
+   "y": 1899,
+   "t": "Κιέλεν: η γέννηση της λέξης",
+   "place": "Ουψάλα",
+   "pages": "Χουλιαράς 2004, σ. 12 · Ó Tuathail, Dalby & Routledge, The Geopolitics Reader",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    752
+   ],
+   "pts": [
+    [
+     "Ουψάλα",
+     17.64,
+     59.86
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "19ος αι. – 1907",
+   "y": 1907,
+   "t": "Το Μεγάλο Παιχνίδι",
+   "place": "Περσία, Αφγανιστάν, Καύκασος",
+   "pages": "Goldschmidt & Davidson, A Concise History of the Middle East · Hourani, A History of the Arab Peoples",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    364,
+    4,
+    643,
+    826
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ],
+    [
+     "Τιφλίδα",
+     44.79,
+     41.72
+    ],
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Russo-British Pact in 1907.jpg",
+     "caption": "Οι ζώνες της αγγλορωσικής συμφωνίας του 1907 στην Περσία",
+     "creator": "E. G. Browne / W. M. Shuster",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Russo-British_Pact_in_1907.jpg",
+     "file": "img/s04_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 2,
+   "d": "1890",
+   "y": 1890,
+   "t": "Μάχαν: η δύναμη της θάλασσας",
+   "place": "Ωκεανοί · Μεσόγειος",
+   "pages": "Χουλιαράς 2004, σ. 13–14",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    840,
+    826
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Influence of Sea Power Upon History 1890.jpg",
+     "caption": "«Η επιρροή της ναυτικής ισχύος στην ιστορία», 1890",
+     "creator": "A. T. Mahan",
+     "license": "Κοινό κτήμα",
+     "kind": "βιβλίο",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Influence_of_Sea_Power_Upon_History_1890.jpg",
+     "file": "img/s05_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 2,
+   "d": "1902",
+   "y": 1902,
+   "t": "Μάχαν και ο Περσικός Κόλπος",
+   "place": "Περσικός Κόλπος",
+   "pages": "Mahan, «The Persian Gulf and International Relations», National Review, Σεπτ. 1902 · Wilson Center Digital Archive",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    364,
+    368,
+    414,
+    512
+   ],
+   "pts": [
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ],
+    [
+     "Στενά του Ορμούζ",
+     56.45,
+     26.57
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Persian Gulf (MODIS 2016-09-29).jpg",
+     "caption": "Ο Περσικός Κόλπος από δορυφόρο",
+     "creator": "NASA GSFC, MODIS",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Persian_Gulf_(MODIS_2016-09-29).jpg",
+     "file": "img/s06_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 2,
+   "d": "25/01/1904",
+   "y": 1904,
+   "t": "Μακίντερ: ο γεωγραφικός άξονας",
+   "place": "Λονδίνο · Ευρασία",
+   "pages": "Mackinder, «The Geographical Pivot of History», Geographical Journal 1904 · Χουλιαράς 2004, σ. 14–16",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    826,
+    643
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Heartland-Mackinder-map.jpg",
+     "caption": "Το σχήμα του Μακίντερ: ο «άξονας» και οι ζώνες γύρω του",
+     "creator": "σάρωση από βιβλίο",
+     "license": "CC BY-SA 4.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Heartland-Mackinder-map.jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 2,
+   "d": "1919",
+   "y": 1919,
+   "t": "Η Καρδιά της Γης",
+   "place": "Ανατολική Ευρώπη · Ευρασία",
+   "pages": "Mackinder, Democratic Ideals and Reality (1919) · Χουλιαράς 2004, σ. 15–16, 27",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    643,
+    276
+   ],
+   "pts": [
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ],
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Democratic Ideals and Reality, 1919 Fig 25 p 137.jpg",
+     "caption": "Χάρτης από το βιβλίο του Μακίντερ «Democratic Ideals and Reality», 1919",
+     "creator": "H. Mackinder, 1919",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Democratic_Ideals_and_Reality,_1919_Fig_25_p_137.jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "1869 – 1882",
+   "y": 1882,
+   "t": "Η γέφυρα: το Σουέζ και ο δρόμος της Ινδίας",
+   "place": "Διώρυγα του Σουέζ",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 16",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    818,
+    826
+   ],
+   "pts": [
+    [
+     "Πορτ Σάιντ",
+     32.3,
+     31.26
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Opening of the Suez Canal, Port Said, 1869.jpg",
+     "caption": "Τα εγκαίνια της διώρυγας του Σουέζ στο Πορτ Σάιντ, 1869",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Suez_Canal,_Port_Said,_1869.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 3,
+   "d": "1924 – 1945",
+   "y": 1924,
+   "t": "Χαουσχόφερ και η Geopolitik",
+   "place": "Μόναχο",
+   "pages": "Χουλιαράς 2004, σ. 16–19",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    276
+   ],
+   "pts": [
+    [
+     "Μόναχο",
+     11.58,
+     48.14
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 3,
+   "d": "1930s",
+   "y": 1935,
+   "t": "Οι «πανπεριοχές»",
+   "place": "Χάρτης του κόσμου",
+   "pages": "Χουλιαράς 2004, σ. 17–18 (Χάρτης 2)",
+   "regs": [
+    "th",
+    "kr"
+   ],
+   "cc": [
+    276,
+    392,
+    840
+   ],
+   "pts": [
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 3,
+   "d": "1945 – 1976",
+   "y": 1950,
+   "t": "Η «πτώση» της γεωπολιτικής",
+   "place": "Ευρώπη · Λατινική Αμερική · Γαλλία",
+   "pages": "Χουλιαράς 2004, σ. 19–23",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    276,
+    250
+   ],
+   "pts": [
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 4,
+   "d": "1774 – 1878",
+   "y": 1856,
+   "t": "Το Ανατολικό Ζήτημα",
+   "place": "Οθωμανική Αυτοκρατορία",
+   "pages": "Hourani, κεφ. 16 · Goldschmidt & Davidson",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    792,
+    643,
+    826,
+    250
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Σεβαστούπολη",
+     33.52,
+     44.62
+    ],
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "A Plan of Constantinople, Places Adjacent and Canal of the Black Sea. (IA dr a-plan-of-constantinople-places-adjacent-and-canal-of-the-black-sea-10657000).jpg",
+     "caption": "Η Κωνσταντινούπολη και ο Βόσπορος σε παλιό χάρτη",
+     "creator": "John Bayly",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:A_Plan_of_Constantinople,_Places_Adjacent_and_Canal_of_the_Black_Sea._(IA_dr_a-plan-of-constantinople-places-adjacent-and-canal-of-the-black-sea-10657000).jpg",
+     "file": "img/s13_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 4,
+   "d": "16/05/1916",
+   "y": 1916,
+   "t": "Σάικς – Πικό",
+   "place": "Συρία, Μεσοποταμία, Παλαιστίνη",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 17 · D. Fromkin, A Peace to End All Peace (1989)",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    760,
+    368,
+    422,
+    400,
+    376
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg",
+     "caption": "Ο χάρτης της συμφωνίας Σάικς – Πικό, με τις υπογραφές τους, 8 Μαΐου 1916",
+     "creator": "Royal Geographical Society · M. Sykes & F. Georges-Picot",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
+     "file": "img/s14_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 4,
+   "d": "02/11/1917",
+   "y": 1917,
+   "t": "Η Διακήρυξη Μπάλφουρ",
+   "place": "Λονδίνο · Παλαιστίνη",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 17",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    376,
+    275,
+    826
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Balfour declaration unmarked.jpg",
+     "caption": "Η επιστολή Μπάλφουρ, 2 Νοεμβρίου 1917",
+     "creator": "Βρετανική κυβέρνηση",
+     "license": "Κοινό κτήμα",
+     "kind": "έγγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg",
+     "file": "img/s15_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 4,
+   "d": "1920 – 1926",
+   "y": 1920,
+   "t": "Σαν Ρέμο, Εντολές, Λωζάννη",
+   "place": "Μέση Ανατολή",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 18",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    760,
+    368,
+    422,
+    400,
+    376,
+    792
+   ],
+   "pts": [
+    [
+     "Σαν Ρέμο",
+     7.78,
+     43.82
+    ],
+    [
+     "Λωζάννη",
+     6.63,
+     46.52
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Treaty of Sèvres Middle East fr.png",
+     "caption": "Η Μέση Ανατολή κατά τη Συνθήκη των Σεβρών, 1920",
+     "creator": "L'histoire.fr",
+     "license": "CC BY-SA 4.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Sèvres_Middle_East_fr.png",
+     "file": "img/s16_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 4,
+   "d": "1916 – 2014",
+   "y": 2014,
+   "t": "Ο μύθος των «τεχνητών συνόρων»",
+   "place": "Συρία – Ιράκ",
+   "pages": "Χουλιαράς 2004, σ. 85–87 · S. Pursley, «Lines Drawn on an Empty Map», Jadaliyya 2015",
+   "regs": [
+    "ma",
+    "kr"
+   ],
+   "cc": [
+    760,
+    368
+   ],
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Ράκα",
+     39.01,
+     35.95
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Middle East as seen by Envisat.jpg",
+     "caption": "Η Μέση Ανατολή από δορυφόρο: η γη δεν έχει γραμμές",
+     "creator": "ESA · Envisat",
+     "license": "CC BY-SA 3.0 IGO",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Middle_East_as_seen_by_Envisat.jpg",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 5,
+   "d": "1990 – σήμερα",
+   "y": 1990,
+   "t": "Νερό: τα ποτάμια της διαφωνίας",
+   "place": "Τίγρης – Ευφράτης, Νείλος, Ιορδάνης",
+   "pages": "Goldschmidt & Davidson · World Bank, Beyond Scarcity: Water Security in the Middle East and North Africa (2018)",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    792,
+    760,
+    368,
+    818,
+    729,
+    231,
+    400,
+    376
+   ],
+   "pts": [
+    [
+     "Φράγμα Ατατούρκ",
+     38.32,
+     37.48
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ασουάν",
+     32.88,
+     24.09
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ποταμός Ιορδάνης",
+     35.55,
+     32.3
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Iraq Reservoirs Plunge to Low Levels (154874 - 00906 lrg).jpg",
+     "caption": "Ταμιευτήρες του Ιράκ σε χαμηλή στάθμη",
+     "creator": "NASA Earth Observatory",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Iraq_Reservoirs_Plunge_to_Low_Levels_(154874_-_00906_lrg).jpg",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 5,
+   "d": "σήμερα",
+   "y": 2024,
+   "t": "Στενά και πέρασμα",
+   "place": "Βόσπορος, Σουέζ, Μπαμπ ελ-Μαντέμπ, Ορμούζ",
+   "pages": "U.S. Energy Information Administration, World Oil Transit Chokepoints · Mahan 1902",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    792,
+    818,
+    887,
+    262,
+    364,
+    512
+   ],
+   "pts": [
+    [
+     "Βόσπορος",
+     29.06,
+     41.12
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Μπαμπ ελ-Μαντέμπ",
+     43.42,
+     12.58
+    ],
+    [
+     "Στενά του Ορμούζ",
+     56.45,
+     26.57
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Strait of Hormuz (MODIS 2020-12-04).jpg",
+     "caption": "Τα στενά του Ορμούζ",
+     "creator": "NASA GSFC, MODIS",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+     "file": "img/s19_1.jpg"
+    },
+    {
+     "commons": "Bab el Mandeb NASA.jpg",
+     "caption": "Το στενό Μπαμπ ελ-Μαντέμπ",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Bab_el_Mandeb_NASA.jpg",
+     "file": "img/s19_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 5,
+   "d": "1901 – 1909",
+   "y": 1908,
+   "t": "Ο Ντ' Άρσι και το πρώτο πετρέλαιο",
+   "place": "Μασγκέντ Σολεϊμάν, Περσία",
+   "pages": "Goldschmidt & Davidson · Encyclopaedia Iranica, «D'Arcy Concession»",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Μασγκέντ Σολεϊμάν",
+     49.29,
+     31.94
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Well number one of Iran 1.jpg",
+     "caption": "Το «πηγάδι αριθμός ένα» στο Μασγκέντ Σολεϊμάν",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Well_number_one_of_Iran_1.jpg",
+     "file": "img/s20_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 5,
+   "d": "1912 – 1914",
+   "y": 1913,
+   "t": "Ο στόλος περνά στο πετρέλαιο",
+   "place": "Λονδίνο · Αμπαντάν",
+   "pages": "Goldschmidt & Davidson · D. Yergin, The Prize (1991)",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    826,
+    364
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Μασγκέντ Σολεϊμάν",
+     49.29,
+     31.94
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "HMS Queen Elizabeth Lemnos 1915 AWM H12931 clipped.jpeg",
+     "caption": "Το HMS Queen Elizabeth, από τα πρώτα θωρηκτά με πετρέλαιο, 1915",
+     "creator": "Australian War Memorial",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:HMS_Queen_Elizabeth_Lemnos_1915_AWM_H12931_clipped.jpeg",
+     "file": "img/s21_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 5,
+   "d": "31/07/1928 – 1945",
+   "y": 1928,
+   "t": "Η «Κόκκινη Γραμμή»",
+   "place": "Ιράκ · Αραβική Χερσόνησος",
+   "pages": "Goldschmidt & Davidson · D. Yergin, The Prize (1991)",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    368,
+    682,
+    48,
+    840
+   ],
+   "pts": [
+    [
+     "Κιρκούκ",
+     44.39,
+     35.47
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Νταχράν",
+     50.1,
+     26.29
+    ],
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ],
+    [
+     "Μανάμα",
+     50.59,
+     26.23
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Arabia- the cradle of Islam - studies in the geography, people and politics of the peninsula, with an account of Islam and mission work (1900) (14764348212).jpg",
+     "caption": "Η Αραβική Χερσόνησος σε βιβλίο του 1900",
+     "creator": "S. Zwemer, Arabia (1900) · Internet Archive",
+     "license": "Κοινό κτήμα",
+     "kind": "εικονογράφηση",
+     "url": "https://commons.wikimedia.org/wiki/File:Arabia-_the_cradle_of_Islam_-_studies_in_the_geography,_people_and_politics_of_the_peninsula,_with_an_account_of_Islam_and_mission_work_(1900)_(14764348212).jpg",
+     "file": "img/s22_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 5,
+   "d": "17/10/1973",
+   "y": 1973,
+   "t": "Το όπλο του πετρελαίου",
+   "place": "Κόλπος · Δύση",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 25",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    682,
+    368,
+    414,
+    784,
+    840,
+    528
+   ],
+   "pts": [
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "\"NO GAS\" SIGNS WERE A COMMON SIGHT IN OREGON DURING THE FALL OF 1973, SUCH AS AT THIS STATION IN LINCOLN CITY ALONG... - NARA - 555416.jpg",
+     "caption": "Πρατήριο χωρίς βενζίνη στις ΗΠΑ, φθινόπωρο 1973",
+     "creator": "David Falconer · NARA",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:\"NO_GAS\"_SIGNS_WERE_A_COMMON_SIGHT_IN_OREGON_DURING_THE_FALL_OF_1973,_SUCH_AS_AT_THIS_STATION_IN_LINCOLN_CITY_ALONG..._-_NARA_-_555416.jpg",
+     "file": "img/s23_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 6,
+   "d": "21/07/1774",
+   "y": 1774,
+   "t": "Η Ρωσία και οι «θερμές θάλασσες»",
+   "place": "Μαύρη Θάλασσα · Στενά",
+   "pages": "Hourani, κεφ. 15 · Goldschmidt & Davidson · Σύμβαση του Λονδίνου για τα Στενά (1841)",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    643,
+    792
+   ],
+   "pts": [
+    [
+     "Κιουτσούκ Καϊναρτζή",
+     27.7,
+     44.04
+    ],
+    [
+     "Σεβαστούπολη",
+     33.52,
+     44.62
+    ],
+    [
+     "Βόσπορος",
+     29.06,
+     41.12
+    ],
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Andrew Dury. Present seat of war between the russians, poles and turks. 1770.jpg",
+     "caption": "Ο ρωσοτουρκικός πόλεμος στη Μαύρη Θάλασσα, χάρτης του 1770",
+     "creator": "Andrew Dury",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Andrew_Dury._Present_seat_of_war_between_the_russians,_poles_and_turks._1770.jpg",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 6,
+   "d": "Αύγ. – Νοέμ. 1914",
+   "y": 1914,
+   "t": "1914: Γκέμπεν και Μπρεσλάου",
+   "place": "Δαρδανέλια · Μαύρη Θάλασσα",
+   "pages": "Goldschmidt & Davidson · Encyclopedia 1914-1918-Online",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    792,
+    276,
+    643
+   ],
+   "pts": [
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Σεβαστούπολη",
+     33.52,
+     44.62
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bundesarchiv Bild 134-B0025, Stenia, Bosporus, Kreuzer Goeben im Hafen.jpg",
+     "caption": "Το Γκέμπεν στον Βόσπορο",
+     "creator": "Bundesarchiv",
+     "license": "CC BY-SA 3.0 DE",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_134-B0025,_Stenia,_Bosporus,_Kreuzer_Goeben_im_Hafen.jpg",
+     "file": "img/s25_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 6,
+   "d": "18/03/1915 – 1916",
+   "y": 1915,
+   "t": "Η Συμφωνία της Κωνσταντινούπολης και η Καλλίπολη",
+   "place": "Κωνσταντινούπολη · Καλλίπολη",
+   "pages": "Encyclopedia 1914-1918-Online, «Constantinople Agreement» · Goldschmidt & Davidson",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    792,
+    643,
+    826,
+    250
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Καλλίπολη",
+     26.67,
+     40.41
+    ],
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Map of the Dardanelles Campaign 1915 Withtwentyninthd00creirich 0002.jpg",
+     "caption": "Χάρτης της εκστρατείας των Δαρδανελίων, 1915",
+     "creator": "O. Creighton · Internet Archive",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Dardanelles_Campaign_1915_Withtwentyninthd00creirich_0002.jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 6,
+   "d": "1923 – 1936",
+   "y": 1936,
+   "t": "Από τη Λωζάννη στο Μοντρέ",
+   "place": "Στενά",
+   "pages": "Σύμβαση του Μοντρέ για το καθεστώς των Στενών, 20/07/1936 (κείμενο) · Goldschmidt & Davidson",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Λωζάννη",
+     6.63,
+     46.52
+    ],
+    [
+     "Μοντρέ",
+     6.91,
+     46.43
+    ],
+    [
+     "Βόσπορος",
+     29.06,
+     41.12
+    ],
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2004 satellite picture of Istanbul and the Bosphorus.jpg",
+     "caption": "Η Κωνσταντινούπολη και ο Βόσπορος από δορυφόρο",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:2004_satellite_picture_of_Istanbul_and_the_Bosphorus.jpg",
+     "file": "img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 6,
+   "d": "1939 – 23/02/1945",
+   "y": 1941,
+   "t": "Η ενεργητική ουδετερότητα",
+   "place": "Άγκυρα",
+   "pages": "Α. Κλάψης, «Το Δωδεκανησιακό ζήτημα και η τουρκική εξωτερική πολιτική κατά τη διάρκεια του Β΄ Παγκοσμίου Πολέμου», Η Δέλτος 2 (2018), σ. 97–113 · F. G. Weber, The Evasive Neutral (1979) · S. Deringil, Turkish Foreign Policy during the Second World War (1989)",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    792,
+    826,
+    250,
+    276,
+    300
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Ρόδος",
+     28.22,
+     36.43
+    ],
+    [
+     "Άδανα",
+     35.32,
+     37.0
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yavuz (Goeben) battlecruiser Istanbul April 1946 cropped.jpg",
+     "caption": "Το Γιαβούζ, το πρώην Γκέμπεν, ναυαρχίδα του τουρκικού στόλου, 1946",
+     "creator": "Dewey Wrigley, U.S. Navy",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Yavuz_(Goeben)_battlecruiser_Istanbul_April_1946_cropped.jpg",
+     "file": "img/s28_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 6,
+   "d": "1940 – 07/08/1946",
+   "y": 1946,
+   "t": "Μόσχα, Καρς και Στενά",
+   "place": "Βερολίνο · Καρς – Αρνταχάν · Στενά",
+   "pages": "Foreign Relations of the United States 1945 (Potsdam) και 1946, τ. VII · B. Özkan, «The 1945 Turkish-Soviet Crisis»",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    792,
+    643,
+    840
+   ],
+   "pts": [
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ],
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ],
+    [
+     "Καρς",
+     43.1,
+     40.6
+    ],
+    [
+     "Αρνταχάν",
+     42.7,
+     41.11
+    ],
+    [
+     "Βόσπορος",
+     29.06,
+     41.12
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "USS Missouri (BB-63), USS Power (DD-839) and TCG Yavuz (B-70) off Istanbul on 5 April 1946.jpg",
+     "caption": "Το θωρηκτό Μιζούρι στην Κωνσταντινούπολη, 5 Απριλίου 1946",
+     "creator": "U.S. Navy",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:USS_Missouri_(BB-63),_USS_Power_(DD-839)_and_TCG_Yavuz_(B-70)_off_Istanbul_on_5_April_1946.jpg",
+     "file": "img/s29_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 7,
+   "d": "1942 – 1944",
+   "y": 1942,
+   "t": "Σπάικμαν: η «Στεφάνη»",
+   "place": "Ευρασία",
+   "pages": "Χουλιαράς 2004, σ. 21–22, 85",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    840
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Καράτσι",
+     67.01,
+     24.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Spykman's Rimland-map.jpg",
+     "caption": "Η «Στεφάνη» του Σπάικμαν γύρω από την Καρδιά της Γης",
+     "creator": "σάρωση από βιβλίο",
+     "license": "CC BY-SA 4.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Spykman's_Rimland-map.jpg",
+     "file": "img/s30_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 7,
+   "d": "1946 – 1947",
+   "y": 1946,
+   "t": "Κέναν: η ανάσχεση",
+   "place": "Μόσχα · Ουάσιγκτον",
+   "pages": "Χουλιαράς 2004, σ. 111–113 · Ó Tuathail, Dalby & Routledge, The Geopolitics Reader",
+   "regs": [
+    "th",
+    "kr"
+   ],
+   "cc": [
+    840,
+    643
+   ],
+   "pts": [
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 7,
+   "d": "12/03/1947 – 1952",
+   "y": 1947,
+   "t": "Το Δόγμα Τρούμαν: Ελλάδα και Τουρκία",
+   "place": "Αθήνα · Άγκυρα · Στενά",
+   "pages": "Goldschmidt & Davidson · Foreign Relations of the United States 1947",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    300,
+    792,
+    840
+   ],
+   "pts": [
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Βόσπορος",
+     29.06,
+     41.12
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2011 satellite picture of Istanbul and the Bosphorus.jpg",
+     "caption": "Τα Στενά του Βοσπόρου από δορυφόρο",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:2011_satellite_picture_of_Istanbul_and_the_Bosphorus.jpg",
+     "file": "img/s32_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 7,
+   "d": "1953 – 1959",
+   "y": 1955,
+   "t": "Η «Βόρεια Βαθμίδα» και το Σύμφωνο της Βαγδάτης",
+   "place": "Τουρκία – Ιράκ – Ιράν – Πακιστάν",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 23",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    792,
+    368,
+    364,
+    586,
+    826
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Καράτσι",
+     67.01,
+     24.86
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 7,
+   "d": "05/01/1957",
+   "y": 1957,
+   "t": "Το Δόγμα Αϊζενχάουερ",
+   "place": "Ουάσιγκτον · Λίβανος",
+   "pages": "Goldschmidt & Davidson · Hourani, κεφ. 23",
+   "regs": [
+    "ma"
+   ],
+   "cc": [
+    840,
+    422,
+    818
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Foxhole - Lebanon - Beirut - July 1958.jpg",
+     "caption": "Αμερικανοί πεζοναύτες στη Βηρυτό, Ιούλιος 1958",
+     "creator": "T. J. O'Halloran · U.S. News & World Report",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Foxhole_-_Lebanon_-_Beirut_-_July_1958.jpg",
+     "file": "img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 7,
+   "d": "1947 – 1954",
+   "y": 1954,
+   "t": "Η θεωρία του ντόμινο",
+   "place": "Από την Ελλάδα ως το Ιράν",
+   "pages": "Χουλιαράς 2004, σ. 112–113",
+   "regs": [
+    "th",
+    "kr"
+   ],
+   "cc": [
+    300,
+    364,
+    840
+   ],
+   "pts": [
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 7,
+   "d": "1963",
+   "y": 1963,
+   "t": "Κόεν: η «ζώνη θραύσης»",
+   "place": "Μέση Ανατολή",
+   "pages": "Χουλιαράς 2004, σ. 22–23 · S. B. Cohen, Geography and Politics in a World Divided (1963)",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    368,
+    364,
+    760,
+    818,
+    682
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Middle East as seen by Envisat.jpg",
+     "caption": "Η Μέση Ανατολή από δορυφόρο: η γη δεν έχει γραμμές",
+     "creator": "ESA · Envisat",
+     "license": "CC BY-SA 3.0 IGO",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Middle_East_as_seen_by_Envisat.jpg",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 7,
+   "d": "23/01/1980",
+   "y": 1980,
+   "t": "Το Δόγμα Κάρτερ",
+   "place": "Περσικός Κόλπος",
+   "pages": "Goldschmidt & Davidson",
+   "regs": [
+    "ma",
+    "th"
+   ],
+   "cc": [
+    840,
+    364,
+    4,
+    682
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Στενά του Ορμούζ",
+     56.45,
+     26.57
+    ],
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Strait of Hormuz connects the Gulf of Oman with the Persian Gulf.jpg",
+     "caption": "Ο Κόλπος και τα στενά του Ορμούζ από το διάστημα",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Strait_of_Hormuz_connects_the_Gulf_of_Oman_with_the_Persian_Gulf.jpg",
+     "file": "img/s37_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 8,
+   "d": "1970s – 2001",
+   "y": 2001,
+   "t": "Ο Κίσινγκερ επαναφέρει τη λέξη",
+   "place": "Ουάσιγκτον",
+   "pages": "Ó Tuathail, Dalby & Routledge, The Geopolitics Reader · Χουλιαράς 2004, σ. 53–54",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    840
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 8,
+   "d": "1989 – 1992",
+   "y": 1989,
+   "t": "Φουκουγιάμα: το «τέλος της ιστορίας»",
+   "place": "Ουάσιγκτον",
+   "pages": "Χουλιαράς 2004, σ. 32–35",
+   "regs": [
+    "th"
+   ],
+   "cc": [
+    840
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "BerlinWall-BrandenburgGate.jpg",
+     "caption": "Το Τείχος του Βερολίνου μπροστά στην Πύλη του Βρανδεμβούργου, Νοέμβριος 1989",
+     "creator": "Sue Ream",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+     "file": "img/s39_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s40",
+   "n": 40,
+   "ch": 8,
+   "d": "1993 – 1996",
+   "y": 1993,
+   "t": "Χάντινγκτον: η «σύγκρουση των πολιτισμών»",
+   "place": "Ο κόσμος σε πολιτισμούς",
+   "pages": "Χουλιαράς 2004, σ. 37–41 (Χάρτης 3)",
+   "regs": [
+    "th",
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    840,
+    792
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Clash of Civilizations map.png",
+     "caption": "Οι «πολιτισμοί» του Χάντινγκτον σε χάρτη",
+     "creator": "Kyle Cronan",
+     "license": "CC BY-SA 3.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Clash_of_Civilizations_map.png",
+     "file": "img/s40_1.png"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s41",
+   "n": 41,
+   "ch": 8,
+   "d": "1997",
+   "y": 1997,
+   "t": "Μπρεζίνσκι: η «Μεγάλη Σκακιέρα»",
+   "place": "Ευρασία · Καύκασος · Κεντρική Ασία",
+   "pages": "Χουλιαράς 2004, σ. 45–50",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    792,
+    364,
+    31,
+    804,
+    410
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Μπακού",
+     49.87,
+     40.41
+    ],
+    [
+     "Κίεβο",
+     30.52,
+     50.45
+    ],
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Turkey at night September 2014.jpg",
+     "caption": "Η Τουρκία τη νύχτα από τον Διεθνή Διαστημικό Σταθμό",
+     "creator": "Reid Wiseman · NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkey_at_night_September_2014.jpg",
+     "file": "img/s41_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s42",
+   "n": 42,
+   "ch": 8,
+   "d": "1990 – 2006",
+   "y": 1990,
+   "t": "Λούτβακ: από τη γεωπολιτική στη γεωοικονομία",
+   "place": "Κασπία – Μεσόγειος",
+   "pages": "Χουλιαράς 2004, σ. 43–45 · BP, Baku–Tbilisi–Ceyhan pipeline",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    31,
+    268,
+    792
+   ],
+   "pts": [
+    [
+     "Μπακού",
+     49.87,
+     40.41
+    ],
+    [
+     "Τιφλίδα",
+     44.79,
+     41.72
+    ],
+    [
+     "Τζεϊχάν",
+     35.82,
+     37.03
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Btc pipeline route.png",
+     "caption": "Η διαδρομή του αγωγού Μπακού – Τιφλίδα – Τζεϊχάν",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Btc_pipeline_route.png",
+     "file": "img/s42_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s43",
+   "n": 43,
+   "ch": 8,
+   "d": "1996",
+   "y": 1996,
+   "t": "Τα «κομβικά κράτη»",
+   "place": "Αίγυπτος · Τουρκία · Αλγερία · Πακιστάν",
+   "pages": "Chase, Hill & Kennedy, «Pivotal States and U.S. Strategy», Foreign Affairs 1996 · Χουλιαράς 2004, σ. 50–53",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    818,
+    792,
+    12,
+    586
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Nile River Delta at Night cropped.JPG",
+     "caption": "Ο Νείλος και το Δέλτα τη νύχτα: η Αίγυπτος από το διάστημα",
+     "creator": "ISS Expedition 25",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nile_River_Delta_at_Night_cropped.JPG",
+     "file": "img/s43_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s44",
+   "n": 44,
+   "ch": 8,
+   "d": "1994",
+   "y": 1994,
+   "t": "Κέιπλαν: η «επερχόμενη αναρχία»",
+   "place": "Δυτική Αφρική · Μέση Ανατολή",
+   "pages": "R. Kaplan, «The Coming Anarchy», The Atlantic, Φεβρ. 1994 · Χουλιαράς 2004, σ. 34–37",
+   "regs": [
+    "th",
+    "kr"
+   ],
+   "cc": [
+    840
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Winter Blast of Dust in the Middle East (153716).jpg",
+     "caption": "Αμμοθύελλα πάνω από τη Μέση Ανατολή",
+     "creator": "NASA Earth Observatory",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Winter_Blast_of_Dust_in_the_Middle_East_(153716).jpg",
+     "file": "img/s44_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s45",
+   "n": 45,
+   "ch": 8,
+   "d": "2002 – 2003",
+   "y": 2003,
+   "t": "Κέιγκαν: Άρης και Αφροδίτη",
+   "place": "Ουάσιγκτον · Ευρώπη · Ιράκ",
+   "pages": "Χουλιαράς 2004, σ. 57–61",
+   "regs": [
+    "th",
+    "ma"
+   ],
+   "cc": [
+    840,
+    250,
+    276,
+    368
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Venus and Mars National Gallery.jpg",
+     "caption": "Ο Μποτιτσέλι, «Αφροδίτη και Άρης», περ. 1485",
+     "creator": "Sandro Botticelli",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:Venus_and_Mars_National_Gallery.jpg",
+     "file": "img/s45_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s46",
+   "n": 46,
+   "ch": 9,
+   "d": "1989 – 1992",
+   "y": 1992,
+   "t": "Η γεωπολιτική ως λόγος",
+   "place": "Συρακούσες, Νέα Υόρκη",
+   "pages": "Ó Tuathail & Agnew, «Geopolitics and Discourse», Political Geography 1992 · Χουλιαράς 2004, σ. 85–92",
+   "regs": [
+    "kr",
+    "th"
+   ],
+   "cc": [
+    840
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "1482 Ulm Ptolemy World Map.jpg",
+     "caption": "Ο κόσμος του Πτολεμαίου, έκδοση του 1482",
+     "creator": "κατά τον Πτολεμαίο, έκδοση Ουλμ 1482",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:1482_Ulm_Ptolemy_World_Map.jpg",
+     "file": "img/s46_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s47",
+   "n": 47,
+   "ch": 9,
+   "d": "1999",
+   "y": 1999,
+   "t": "Τέσσερις μορφές γεωπολιτικής",
+   "place": "Θεωρία",
+   "pages": "Χουλιαράς 2004, σ. 91–92 (Πίνακας 2, κατά Ó Tuathail 1999)",
+   "regs": [
+    "kr",
+    "th"
+   ],
+   "cc": [],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "T and O map Guntherus Ziner 1472.jpg",
+     "caption": "Μεσαιωνικός χάρτης «Τ και Ο»: ο κόσμος σε τρεις ηπείρους",
+     "creator": "Ισίδωρος της Σεβίλλης, έκδοση 1472",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:T_and_O_map_Guntherus_Ziner_1472.jpg",
+     "file": "img/s47_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s48",
+   "n": 48,
+   "ch": 9,
+   "d": "1978",
+   "y": 1978,
+   "t": "Σαΐντ: ο Οριενταλισμός",
+   "place": "Νέα Υόρκη · «Ανατολή»",
+   "pages": "E. Said, Orientalism (1978) · Χουλιαράς 2004, σ. 121–124",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    840,
+    376,
+    818
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Jean-Léon Gérôme - Le charmeur de serpents.jpg",
+     "caption": "Ο Ζερόμ, «Ο γητευτής των φιδιών», περ. 1879: η «Ανατολή» της ευρωπαϊκής φαντασίας",
+     "creator": "Jean-Léon Gérôme",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακας",
+     "url": "https://commons.wikimedia.org/wiki/File:Jean-Léon_Gérôme_-_Le_charmeur_de_serpents.jpg",
+     "file": "img/s48_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  },
+  {
+   "id": "s49",
+   "n": 49,
+   "ch": 9,
+   "d": "1997",
+   "y": 1997,
+   "t": "Επτά «Δύσεις», τέσσερις «Ανατολές»",
+   "place": "Νοητοί χάρτες",
+   "pages": "Χουλιαράς 2004, σ. 124–127 (Χάρτες 7–8, κατά Lewis & Wigen 1997) · M. Todorova, Imagining the Balkans (1997)",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    792,
+    300
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Europe As A Queen Sebastian Munster 1570.jpg",
+     "caption": "Η Ευρώπη ως βασίλισσα, χάρτης του 1570",
+     "creator": "Sebastian Münster",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Europe_As_A_Queen_Sebastian_Munster_1570.jpg",
+     "file": "img/s49_1.jpg"
+    },
+    {
+     "commons": "Middle East (definitions).png",
+     "caption": "Οι διαφορετικοί ορισμοί της «Μέσης Ανατολής»",
+     "creator": "Iktsokh",
+     "license": "CC BY-SA 4.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Middle_East_(definitions).png",
+     "file": "img/s49_2.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s50",
+   "n": 50,
+   "ch": 10,
+   "d": "02/08/1990 – 1991",
+   "y": 1991,
+   "t": "1991: ο «Χίτλερ της Βαγδάτης»",
+   "place": "Κουβέιτ · Ιράκ",
+   "pages": "Χουλιαράς 2004, σ. 118–119",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    368,
+    414,
+    840
+   ],
+   "pts": [
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Oil well fires, south of Kuwait City, 1991.jpg",
+     "caption": "Πετρελαιοπηγές στις φλόγες νότια της πόλης του Κουβέιτ, 1991",
+     "creator": "EdJF",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Oil_well_fires,_south_of_Kuwait_City,_1991.jpg",
+     "file": "img/s50_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s51",
+   "n": 51,
+   "ch": 10,
+   "d": "29/01/2002",
+   "y": 2002,
+   "t": "Ο «άξονας του κακού»",
+   "place": "Ουάσιγκτον · Ιράν · Ιράκ",
+   "pages": "G. W. Bush, State of the Union, 29/01/2002 · Χουλιαράς 2004, κεφ. 3",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    840,
+    364,
+    368,
+    408
+   ],
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s52",
+   "n": 52,
+   "ch": 10,
+   "d": "06/2004 – 2006",
+   "y": 2004,
+   "t": "Η «Ευρύτερη Μέση Ανατολή»",
+   "place": "Από το Μαρόκο ως το Πακιστάν",
+   "pages": "G8, Partnership for Progress… Broader Middle East and North Africa (Sea Island, 06/2004) · K. Harris, NLR 101 (2016)",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    504,
+    12,
+    818,
+    682,
+    364,
+    4,
+    586
+   ],
+   "pts": [
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Middle east map in full.png",
+     "caption": "Η «Μέση Ανατολή» με την ευρεία της έννοια",
+     "creator": "Justinian-of-Byzantium",
+     "license": "CC BY-SA 3.0",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Middle_east_map_in_full.png",
+     "file": "img/s52_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s53",
+   "n": 53,
+   "ch": 10,
+   "d": "08/12/2004",
+   "y": 2004,
+   "t": "Η «σιιτική ημισέληνος»",
+   "place": "Ιράν – Ιράκ – Συρία – Λίβανος",
+   "pages": "Washington Post, 08/12/2004 · M. Ma'oz, «The Shi'i Crescent: Myth and Reality», Brookings 2007",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    364,
+    368,
+    760,
+    422,
+    400
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Night lights of Iran.jpg",
+     "caption": "Τα φώτα του Ιράν τη νύχτα",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "CC BY-SA 3.0",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Night_lights_of_Iran.jpg",
+     "file": "img/s53_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s54",
+   "n": 54,
+   "ch": 10,
+   "d": "20ός – 21ος αι.",
+   "y": 2020,
+   "t": "Ο μύθος της «μονιμότητας» του πετρελαίου",
+   "place": "Κόλπος",
+   "pages": "Χουλιαράς 2004, σ. 87–88",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    682,
+    364,
+    368,
+    414,
+    784,
+    634,
+    840
+   ],
+   "pts": [
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ],
+    [
+     "Νταχράν",
+     50.1,
+     26.29
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Ντόχα",
+     51.53,
+     25.29
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Riyadh, Saudi Arabia at Night (ISS006-E-42625).jpg",
+     "caption": "Το Ριάντ τη νύχτα από τον Διεθνή Διαστημικό Σταθμό",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Riyadh,_Saudi_Arabia_at_Night_(ISS006-E-42625).jpg",
+     "file": "img/s54_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s55",
+   "n": 55,
+   "ch": 10,
+   "d": "1989 – 2002",
+   "y": 2001,
+   "t": "Πού είναι οι γυναίκες;",
+   "place": "Από τις βάσεις ως το Αφγανιστάν",
+   "pages": "C. Enloe, Bananas, Beaches and Bases (1989) · L. Abu-Lughod, «Do Muslim Women Really Need Saving?», American Anthropologist 2002 · Χουλιαράς 2004, σ. 150–155",
+   "regs": [
+    "kr"
+   ],
+   "cc": [
+    4,
+    840
+   ],
+   "pts": [
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ],
+    [
+     "Κανταχάρ",
+     65.71,
+     31.61
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.91
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s56",
+   "n": 56,
+   "ch": 10,
+   "d": "1990 – 2019",
+   "y": 2014,
+   "t": "Δίκτυα και κίνδυνοι χωρίς σύνορα",
+   "place": "Από το Αφγανιστάν ως τη Ράκα",
+   "pages": "Χουλιαράς 2004, κεφ. 4 (σ. 167–190, Πίνακας 3)",
+   "regs": [
+    "kr",
+    "ma"
+   ],
+   "cc": [
+    4,
+    368,
+    760
+   ],
+   "pts": [
+    [
+     "Κανταχάρ",
+     65.71,
+     31.61
+    ],
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Ράκα",
+     39.01,
+     35.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "City Lights of Asia and Middle East 2016.png",
+     "caption": "Τα φώτα της Ασίας και της Μέσης Ανατολής, 2016",
+     "creator": "NASA Earth Observatory",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:City_Lights_of_Asia_and_Middle_East_2016.png",
+     "file": "img/s56_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s57",
+   "n": 57,
+   "ch": 11,
+   "d": "17/12/2010 – σήμερα",
+   "y": 2011,
+   "t": "Νέοι χάρτες",
+   "place": "Μέση Ανατολή",
+   "pages": "Goldschmidt & Davidson · Hourani, επίλογος",
+   "regs": [
+    "ma",
+    "kr"
+   ],
+   "cc": [
+    788,
+    818,
+    434,
+    760,
+    887,
+    682,
+    364,
+    792,
+    156
+   ],
+   "pts": [
+    [
+     "Σίντι Μπουζίντ",
+     9.48,
+     35.04
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ],
+    [
+     "Ριάντ",
+     46.68,
+     24.71
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Πεκίνο",
+     116.4,
+     39.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tahrir Square 29 January 2011 - \"The people and the army are one hand\" (40339040312).jpg",
+     "caption": "Η πλατεία Ταχρίρ του Καΐρου, 29 Ιανουαρίου 2011",
+     "creator": "Alisdare Hickson",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_29_January_2011_-_\"The_people_and_the_army_are_one_hand\"_(40339040312).jpg",
+     "file": "img/s57_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s58",
+   "n": 58,
+   "ch": 11,
+   "d": "1569 – σήμερα",
+   "y": 2025,
+   "t": "Ο χάρτης δεν είναι η περιοχή",
+   "place": "Ο κόσμος σε προβολή",
+   "pages": "Χουλιαράς 2004, σ. 175–176 (Χάρτης 11) και 186–190",
+   "regs": [
+    "kr",
+    "th"
+   ],
+   "cc": [],
+   "pts": [
+    [
+     "Ντούισμπουργκ",
+     6.76,
+     51.43
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mercator 1569 world map composite.jpg",
+     "caption": "Ο παγκόσμιος χάρτης του Μερκάτορα, 1569",
+     "creator": "Gerardus Mercator",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Mercator_1569_world_map_composite.jpg",
+     "file": "img/s58_1.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λισαβόνα",
+     -9,
+     38
+    ],
+    [
+     "Μόσχα",
+     37.6,
+     55.7
+    ],
+    [
+     "Καμπούλ",
+     69,
+     34.5
+    ],
+    [
+     "Άντεν",
+     45,
+     12.8
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  "Α. Χουλιαράς, Γεωγραφικοί μύθοι της διεθνούς πολιτικής. Μια εισαγωγή στη θεωρία της Κριτικής Γεωπολιτικής, Ροές, Αθήνα 2004 (ηλεκτρ. έκδ. 2014)",
+  "G. Ó Tuathail, S. Dalby & P. Routledge (επιμ.), The Geopolitics Reader, Routledge · G. Ó Tuathail & J. Agnew, «Geopolitics and Discourse», Political Geography, 1992",
+  "H. J. Mackinder, «The Geographical Pivot of History», 1904 · Democratic Ideals and Reality, 1919 · A. T. Mahan, The Influence of Sea Power upon History, 1890 · «The Persian Gulf and International Relations», 1902",
+  "A. Hourani, A History of the Arab Peoples · A. Goldschmidt & L. Davidson, A Concise History of the Middle East · D. Fromkin, A Peace to End All Peace · D. Yergin, The Prize",
+  "Α. Κλάψης, «Το Δωδεκανησιακό ζήτημα και η τουρκική εξωτερική πολιτική κατά τη διάρκεια του Β΄ Παγκοσμίου Πολέμου», Η Δέλτος 2 (2018) · F. G. Weber, The Evasive Neutral · S. Deringil, Turkish Foreign Policy during the Second World War · Σύμβαση του Μοντρέ (1936)",
+  "Foreign Relations of the United States (1945–1947) · Encyclopaedia Iranica · Encyclopedia 1914-1918-Online · U.S. EIA, World Oil Transit Chokepoints",
+  "S. B. Cohen, Geography and Politics in a World Divided (1963) · E. Said, Orientalism (1978) · C. Enloe, Bananas, Beaches and Bases (1989) · L. Abu-Lughod (2002) · M. Lewis & K. Wigen, The Myth of Continents (1997) · M. Todorova, Imagining the Balkans (1997)",
+  "K. Harris, «Making and Unmaking of the Greater Middle East», NLR 101 (2016) · M. Ma'oz, «The Shi'i Crescent: Myth and Reality», Brookings (2007) · S. Pursley, «Lines Drawn on an Empty Map», Jadaliyya (2015)"
+ ],
+ "music": {
+  "start": "nastelbom_606731.mp3",
+  "ch": [
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "echobrainz_624236.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_419364.mp3",
+   "atlasaudio_631190.mp3",
+   "echobrainz_624236.mp3",
+   "nastelbom_606731.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_400916.mp3",
+   "nastelbom_606731.mp3"
+  ],
+  "end": "nastelbom_606731.mp3",
+  "quiet": [
+   "s10",
+   "s26",
+   "s50",
+   "s56"
+  ],
+  "credits": [
+   "nastelbom, atlasaudio, echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 606731 (nastelbom) · 631190 (atlasaudio) · 624236, 637050 (echobrainz) · 400916, 419364 (ikoliks_aj)"
+  ]
+ }
+}
