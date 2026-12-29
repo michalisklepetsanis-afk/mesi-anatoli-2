@@ -220,7 +220,7 @@ function stripHTML(hl){
   let s=`<div class="strip">`;CHRONO.forEach(([nm,dt,col],i)=>{s+=`<div class="${hl.includes(i)?"on":""}" style="background:${col};color:${col}" title="${esc(nm)} · ${esc(dt)}"></div>`});
   const a=CHRONO[hl[0]],b=CHRONO[hl[hl.length-1]];
   const lab=hl.length===1?`<b>${esc(a[0])}</b> · ${esc(a[1])}`:`<b>${esc(a[0])}</b> … <b>${esc(b[0])}</b>`;
-  return s+`</div><div class="strip-l"><span>622</span><span>${lab}</span><span>2026</span></div>`;
+  return s+`</div><div class="strip-l"><span>1774</span><span>${lab}</span><span>2026</span></div>`;
 }
 
 {const st=document.createElement("style");st.textContent=CHRONO_CSS;document.head.appendChild(st)}
