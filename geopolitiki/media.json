@@ -643,7 +643,7 @@
      "caption": "Τα εγκαίνια της διώρυγας του Σουέζ στο Πορτ Σάιντ, 1869",
      "creator": "Άγνωστος δημιουργός",
      "license": "Κοινό κτήμα",
-     "kind": "χαρακτικό",
+     "kind": "φωτογραφία",
      "url": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Suez_Canal,_Port_Said,_1869.jpg",
      "file": "img/s09_1.jpg"
     }
@@ -657,6 +657,14 @@
      "note": "Αρχειακό φιλμ εποχής",
      "arx": 1,
      "dur": 14.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_souez_1869.mp4",
+     "caption": "Τα εγκαίνια της διώρυγας του Σουέζ στο Πορτ Σάιντ, 1869",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία του 1869 · όχι αρχειακό φιλμ",
+     "dur": 8.0
     }
    ]
   },
@@ -1315,7 +1323,16 @@
      "file": "img/s21_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_queen_elizabeth_1915.mp4",
+     "caption": "Το θωρηκτό HMS Queen Elizabeth, 1915",
+     "creator": "Australian War Memorial",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία του 1915 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s22",
@@ -1547,7 +1564,16 @@
      "file": "img/s25_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_goeben_vosporos.mp4",
+     "caption": "Το Γκέμπεν στον Βόσπορο",
+     "creator": "Bundesarchiv",
+     "license": "CC BY-SA 3.0 DE",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία των αρχών του 20ού αιώνα · όχι αρχειακό φιλμ",
+     "dur": 6.3
+    }
+   ]
   },
   {
    "id": "s26",
@@ -1723,7 +1749,16 @@
      "file": "img/s28_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_giavouz_1946.mp4",
+     "caption": "Το Γιαβούζ, το πρώην Γκέμπεν, μπροστά στην Κωνσταντινούπολη, 1946",
+     "creator": "Dewey Wrigley, U.S. Navy",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία του 1946 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s29",
