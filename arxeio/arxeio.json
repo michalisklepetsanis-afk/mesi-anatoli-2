@@ -62,5 +62,14 @@
  "koin_hebron1913": "The Life of the Jews in Palestine - Hebron segment (1913).webm",
  "koin_ierousalim_treno": "Train departing Jerusalem 1897.webm",
  "koin_giafa1897": "Porte de Jaffa, côté est, 1897.webm",
- "koin_vieux_quartiers": "Les vieux quartiers - AI36321.webm"
+ "koin_vieux_quartiers": "Les vieux quartiers - AI36321.webm",
+ "geo_suez": "Canal de Suez Egypte, 1928.webm",
+ "geo_bosfor": {
+  "f": "Panorama des rives du Bosphore 1897.webm",
+  "step": 1
+ },
+ "geo_kuwait": {
+  "f": "Kuwait Oil Field in 1940's.webm",
+  "step": 1
+ }
 }
