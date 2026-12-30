@@ -648,7 +648,17 @@
      "file": "img/s09_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/suez_1928.mp4",
+     "caption": "Πλοίο στη διώρυγα του Σουέζ, 1928",
+     "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s10",
@@ -1474,7 +1484,17 @@
      "file": "img/s24_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/vosporos_1897.mp4",
+     "caption": "Πανόραμα των ακτών του Βοσπόρου, Απρίλιος 1897",
+     "creator": "Alexandre Promio · Lumière",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s25",
@@ -1628,7 +1648,17 @@
      "file": "img/s27_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/galatas_1922.mp4",
+     "caption": "Η γέφυρα του Γαλατά, Νοέμβριος 1922",
+     "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s28",
